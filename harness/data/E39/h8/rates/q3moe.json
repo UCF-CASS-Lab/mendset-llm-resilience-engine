@@ -1,0 +1,32 @@
+{
+  "schema": "e39.h8.capacity_rates.v1",
+  "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+  "arm": "C0",
+  "workload": "sharegpt",
+  "capacity_req_s": 21.33213023083413,
+  "n": 1,
+  "host": "node",
+  "case_key": "sharegpt_tp|Qwen/Qwen3-30B-A3B-Instruct-2507|c1952b23ddf667e0|C0|topology=h8_q3moe_v18e_unarmed_graphs_1node|kv=327680|tier=none|nofault|b19caaa903892e00b8c71f3bd8bf8e5d5732926e28c03f7e3dd2a7cfa5e7e447|1e641c0723c7d556bd505844bfd2f8e7c9b23f59be4009e0b6d7e708b6129858|client=99945f7a660ba3d7637418de66c6af8ee1e81edb1dd98c81811e8ba02788a507",
+  "rates": {
+    "low": "5.333033",
+    "medium": "10.666065",
+    "high": "15.999098"
+  },
+  "source": [
+    {
+      "path": "${MENDSET_ROOT}/runs/drills/drill_V18_H8Q3MCAPC0_01_h8e5r2/backend/C0/capacity/CR-CAP_sharegpt_tp_r1",
+      "rate": 21.33213023083413,
+      "case_key": "sharegpt_tp|Qwen/Qwen3-30B-A3B-Instruct-2507|c1952b23ddf667e0|C0|topology=h8_q3moe_v18e_unarmed_graphs_1node|kv=327680|tier=none|nofault|b19caaa903892e00b8c71f3bd8bf8e5d5732926e28c03f7e3dd2a7cfa5e7e447|1e641c0723c7d556bd505844bfd2f8e7c9b23f59be4009e0b6d7e708b6129858|client=99945f7a660ba3d7637418de66c6af8ee1e81edb1dd98c81811e8ba02788a507",
+      "host": "node",
+      "start_epoch": 1791968862.0611196,
+      "sha256": {
+        "${MENDSET_ROOT}/runs/drills/drill_V18_H8Q3MCAPC0_01_h8e5r2/backend/C0/capacity/CR-CAP_sharegpt_tp_r1/cap.START": "0dfecd9f287db88d39bf9a52ac5b861236d24d658e5e09993113d106f5ff126a",
+        "${MENDSET_ROOT}/runs/drills/drill_V18_H8Q3MCAPC0_01_h8e5r2/backend/C0/capacity/CR-CAP_sharegpt_tp_r1/cap.DONE": "0bce076d704b20a4458ec23506e6f7ab9428012bb8ce9037fb1e14840746a2c1",
+        "${MENDSET_ROOT}/runs/drills/drill_V18_H8Q3MCAPC0_01_h8e5r2/backend/C0/capacity/CR-CAP_sharegpt_tp_r1/CR-CAP_sharegpt_tp_r1.jsonl": "3918d16fb56726dcb47ba68b78816ef579295e861b6333b7d1c85224b8f91d52",
+        "${MENDSET_ROOT}/runs/drills/drill_V18_H8Q3MCAPC0_01_h8e5r2/backend/C0/capacity/CR-CAP_sharegpt_tp_r1/CR-CAP_sharegpt_tp_r1.expected.json": "e2b3de7ae80a9b4b5d7d322d91a674b822d438774419ebcfef3e41e16880f442"
+      }
+    }
+  ],
+  "measured": true,
+  "model_key": "q3moe"
+}

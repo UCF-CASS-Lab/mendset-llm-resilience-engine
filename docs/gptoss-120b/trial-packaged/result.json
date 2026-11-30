@@ -1,0 +1,48 @@
+{
+  "survivor_pids": [
+    859,
+    860,
+    862
+  ],
+  "replacement_pid": 80,
+  "verified_idle_slots_per_rank": 8192,
+  "dead_pid": 861,
+  "delivered_tokens": 128,
+  "verdict": {
+    "gen": 1,
+    "phase": 1,
+    "dead_cp_rank": 2,
+    "dead_tp_rank": 2,
+    "role": "active",
+    "pid": 861,
+    "hostname": "node-a.example",
+    "t_verdict_ms": 1796016666114.4102,
+    "detect_ms": 1365.127295255661,
+    "device_status": "reachable",
+    "worker_status": "exited",
+    "gpu_uuid": "GPU-00000000-0000-0000-0000-000000000002",
+    "via": "fast_death",
+    "report_evidence": {
+      "launch_id": "packaged",
+      "cp_rank": 2,
+      "pid": 861,
+      "starttime": 926330372,
+      "observed_state": "zombie",
+      "evidence": {
+        "observed_state": "zombie"
+      },
+      "watcher_host": "node-a",
+      "watcher_pid": 828,
+      "t_registered_wall": 1796016659.1733468,
+      "t_death_wall": 1796016665.149259
+    },
+    "instance": "X",
+    "model": "X",
+    "chosen_instance": "SX",
+    "chosen_cp_rank": 6,
+    "model_to_load": "X",
+    "chosen_tier": "hot",
+    "reason": "model match (X); parked_ready; weights pinned; tier hot",
+    "rejected": []
+  }
+}

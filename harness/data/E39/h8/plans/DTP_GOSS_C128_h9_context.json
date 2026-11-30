@@ -1,0 +1,49 @@
+{
+ "case": "DTP_GOSS_C128",
+ "case_index": 142,
+ "control": "none",
+ "flags": "off",
+ "headroom": 256,
+ "max_new": 3584,
+ "params_sha256": "27aaa2ffad0234942e77d1c94e4b74e774f680a6d38ac3aac128ba632c2d0bae",
+ "ranks": [
+  1,
+  2,
+  3
+ ],
+ "schema": "e39.random_stop_plan.h9_context.v1",
+ "seed": "3366532",
+ "slots": [
+  {
+   "rank": 2,
+   "slot": 1,
+   "stop_token": 2351
+  },
+  {
+   "rank": 3,
+   "slot": 2,
+   "stop_token": 2950
+  },
+  {
+   "rank": 1,
+   "slot": 3,
+   "stop_token": 2612
+  },
+  {
+   "rank": 2,
+   "slot": 4,
+   "stop_token": 2624
+  },
+  {
+   "rank": 3,
+   "slot": 5,
+   "stop_token": 2525
+  }
+ ],
+ "stop_lead_s": 2.0,
+ "stop_tokens": [
+  2300,
+  3000
+ ],
+ "tp": 4
+}

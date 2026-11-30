@@ -1,0 +1,49 @@
+{
+ "case": "DTP_Q235_C256",
+ "case_index": 138,
+ "control": "none",
+ "flags": "off",
+ "headroom": 256,
+ "max_new": 2560,
+ "params_sha256": "15d58c375b608a50ae96486ed8d3d4f0c7b23eb1826997e7e06ff80e50468ca5",
+ "ranks": [
+  1,
+  2,
+  3
+ ],
+ "schema": "e39.random_stop_plan.h9_context.v1",
+ "seed": "3366532",
+ "slots": [
+  {
+   "rank": 1,
+   "slot": 1,
+   "stop_token": 2023
+  },
+  {
+   "rank": 2,
+   "slot": 2,
+   "stop_token": 1397
+  },
+  {
+   "rank": 3,
+   "slot": 3,
+   "stop_token": 1573
+  },
+  {
+   "rank": 1,
+   "slot": 4,
+   "stop_token": 1266
+  },
+  {
+   "rank": 2,
+   "slot": 5,
+   "stop_token": 2031
+  }
+ ],
+ "stop_lead_s": 2.0,
+ "stop_tokens": [
+  1200,
+  2100
+ ],
+ "tp": 4
+}

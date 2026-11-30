@@ -1,0 +1,27 @@
+{
+  "schema": "e39.h10.cleanup.profile.v1",
+  "samples": [
+    {
+      "bytes": 16777216,
+      "write_s": 0.33309870096854866,
+      "remove_s": 0.006477907998487353
+    },
+    {
+      "bytes": 16777216,
+      "write_s": 0.2406116359634325,
+      "remove_s": 0.006123422994278371
+    },
+    {
+      "bytes": 16777216,
+      "write_s": 0.20056541298981756,
+      "remove_s": 0.0064007899491116405
+    }
+  ],
+  "group_bytes_per_second": 2589912669.9418426,
+  "fixed_seconds": 142.7329029738903,
+  "largest_group_bytes": 842211231744,
+  "multiplier": 3,
+  "qualified_compute_tmpfs": false,
+  "source": "Three actual 16 MiB filesystem removal measurements plus the slowest write/fsync metadata rate.",
+  "metadata_bytes_per_second": 49406276.98425668
+}

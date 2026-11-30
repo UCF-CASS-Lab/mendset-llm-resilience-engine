@@ -1,0 +1,36 @@
+{
+  "case": "AGX_FL",
+  "case_index": 34,
+  "control": "none",
+  "flags": "admit",
+  "params_sha256": "134d1b910ddaa56237c4005ade5be2c143d9b05388bb9c3dc2d2d27aab6bf88d",
+  "ranks": [
+    1,
+    2,
+    3
+  ],
+  "schema": "e39.random_stop_plan.v2",
+  "seed": "3366532",
+  "slots": [
+    {
+      "rank": 2,
+      "slot": 1,
+      "stop_token": 343
+    },
+    {
+      "rank": 3,
+      "slot": 2,
+      "stop_token": 496
+    },
+    {
+      "rank": 1,
+      "slot": 3,
+      "stop_token": 520
+    }
+  ],
+  "stop_tokens": [
+    200,
+    700
+  ],
+  "tp": 4
+}

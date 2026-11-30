@@ -1,0 +1,57 @@
+{
+  "schema": "e39.b4mx_cell.v1",
+  "cell": "FL.LB1MH.B4MX.R9",
+  "method": "B4",
+  "topology": "configs/baseline_flash_b4_c0.json",
+  "topology_sha256": "@TOPOLOGY_SHA256@",
+  "build": "v18rc9e5a",
+  "srt": "24e827689fd775b4",
+  "launch_env": {
+    "PYTHONPATH": "@MENDSET_BUILDS@/v18rc9/python",
+    "NCCL_DEBUG": "INFO"
+  },
+  "seed": 3366532,
+  "traffic_seed": 1,
+  "slot": 1,
+  "stop_rank": 3,
+  "at_token": 64,
+  "max_new": 24576,
+  "headroom": 256,
+  "prompt_repeat": 0,
+  "workload": "agentx",
+  "duration_s": 1440,
+  "warmup_s": 300,
+  "ranks": [
+    0,
+    1,
+    2,
+    3,
+    3
+  ],
+  "stop_window": {
+    "profile": "FL.long",
+    "peak_decode_tok_s": 109.62152735290589,
+    "source": "record draw draw_V18_H8FLC32B4_01 streams.json",
+    "source_sha256": "53756c2e3079f444ba00861ad9c87933d8dcceb4155acbc05fc4e9fe90e8afb1",
+    "decode_tok_s": 140,
+    "selection_s": 1.5,
+    "minimum_max_new": 2648
+  },
+  "agentx_client": "harness/lib/h11_longload.py",
+  "load": "lb11:1",
+  "point": "LBL",
+  "subset": "harness/data/E39/h12/loads/lb_fl_1m_r4.json",
+  "registered": "harness/data/E39/h12/loads/REGISTERED.sha256",
+  "agentx_client_sha256": "@AGENTX_CLIENT_SHA256@",
+  "long_min_tokens": 786432,
+  "reroute": "full",
+  "mixed": {
+    "schema": "e39.b4mx.mixed.v1",
+    "selector": "mixed:430080",
+    "committed_tokens": 430080,
+    "fraction_max": 0.8,
+    "prefill_tok_s": 4469.157,
+    "prefill_source": "record draw_V18_H13FLLB1MHB4R9H13_01/streams.json stream 0: 860394 prompt tokens, A send to first token 192.518 s, no anchor in flight",
+    "traffic_after_s": 20
+  }
+}

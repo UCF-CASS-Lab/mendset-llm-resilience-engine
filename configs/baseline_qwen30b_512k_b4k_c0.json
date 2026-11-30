@@ -1,0 +1,38 @@
+{
+ "name": "h11_b4k_q30s512_c0",
+ "tp": 4,
+ "gpus_per_node": 4,
+ "ingest_rank": 0,
+ "cp_port": 29800,
+ "relay_port": 8000,
+ "instances": [
+  {
+   "name": "X",
+   "model": "${MENDSET_MODELS}/Qwen3-30B-A3B-Instruct-2507-yarn1m",
+   "node_index": 0,
+   "port": 30000,
+   "cp_base": 0,
+   "env_prefix": "${MENDSET_ENV}",
+   "mem_fraction": 0.85,
+   "max_total_tokens": 524288,
+   "readiness_timeout_s": 1800,
+   "arch_allowlist": [
+    "Qwen3MoeForCausalLM"
+   ],
+   "launch_cmd": "env -u GHOSTSERVE_DENSE_TP_RECOVER_KV -u GHOSTSERVE_DENSE_TP_ALLOW_INCR_NOAUDIT GHOSTSERVE_MARLIN_EP_ZERO=1 NCCL_CUMEM_ENABLE=0 LIBRARY_PATH=${MENDSET_CUDA_LIB} HF_HUB_CACHE=${HF_HUB_CACHE} HF_HUB_OFFLINE=1 'NCCL_PROTO=^LL128' sglang serve --model-path '{model}' --tp '{tp}' --nnodes '{nnodes}' --node-rank '{node_rank}' --dist-init-addr '{dist_init_addr}' --ep-size 4 --moe-a2a-backend none --attention-backend flashinfer --watchdog-timeout 3600 --mem-fraction-static '{mem_fraction}' --max-total-tokens '{max_total_tokens}' --host 0.0.0.0 --port '{port}' --page-size 64 --hicache-storage-backend file --hicache-write-policy write_through --hicache-storage-prefetch-policy wait_complete --hicache-io-backend kernel --hicache-mem-layout page_first --hicache-ratio 2.0 --served-model-name ${MENDSET_MODELS}/Qwen3-30B-A3B-Instruct-2507-yarn1m --hicache-storage-backend-extra-config '{\"prefetch_threshold\":64,\"enable_metadata_cache\":false}' --enable-hierarchical-cache",
+   "span": [
+    {
+     "node_index": 0,
+     "gpus": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "tokenizer": "${MENDSET_MODELS}/Qwen3-30B-A3B-Instruct-2507-yarn1m"
+  }
+ ],
+ "spares": []
+}

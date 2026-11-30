@@ -1,0 +1,1346 @@
+[
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.C32.M.H9",
+    "cell": "FL.C32.M.H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 10500,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.C32.M.H9",
+    "rows": [
+      [
+        "V18_H9FLC32M_01",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_C32_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc6e5a",
+        "shape=C32"
+      ],
+      [
+        "V18_H9FLC32M_02",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_C32_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc6e5a",
+        "shape=C32",
+        "lead=1.5"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc6e5a",
+    "launcher": "harness/data/E39/prep/launch_v18_e5_draw.sh",
+    "launcher_sha256": "b8cbffbd63e7329c38223b7bc07b1bb3393d0da0c41978cb1703ba6c7f22c8f1",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc6",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "none",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.C32.B3.H9",
+    "cell": "FL.C32.B3.H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 10500,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.C32.B3.H9",
+    "rows": [
+      [
+        "V18_H9FLC32B3_01",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_C32B3_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc6e5a",
+        "shape=C32",
+        "arm=b3"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc6e5a",
+    "launcher": "harness/data/E39/prep/launch_v18_e5_draw.sh",
+    "launcher_sha256": "b8cbffbd63e7329c38223b7bc07b1bb3393d0da0c41978cb1703ba6c7f22c8f1",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc6",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "none",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.C8.M.H9",
+    "cell": "FL.C8.M.H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 9600,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.C8.M.H9",
+    "rows": [
+      [
+        "V18_H9FLC8M_01",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_C8_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc6e5a",
+        "shape=C8",
+        "lead=1.5"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc6e5a",
+    "launcher": "harness/data/E39/prep/launch_v18_e5_draw.sh",
+    "launcher_sha256": "b8cbffbd63e7329c38223b7bc07b1bb3393d0da0c41978cb1703ba6c7f22c8f1",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc6",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "none",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.C8.B3.H9",
+    "cell": "FL.C8.B3.H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 9600,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.C8.B3.H9",
+    "rows": [
+      [
+        "V18_H9FLC8B3_01",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_C8B3_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc6e5a",
+        "shape=C8",
+        "arm=b3",
+        "lead=1.5"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc6e5a",
+    "launcher": "harness/data/E39/prep/launch_v18_e5_draw.sh",
+    "launcher_sha256": "b8cbffbd63e7329c38223b7bc07b1bb3393d0da0c41978cb1703ba6c7f22c8f1",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc6",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "none",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.W4.M.H9",
+    "cell": "FL.W4.M.H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 12300,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.W4.M.H9",
+    "rows": [
+      [
+        "V18_H9FLW4M_01",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_W4_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc6e5a",
+        "shape=W4",
+        "lead=1.5"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc6e5a",
+    "launcher": "harness/data/E39/prep/launch_v18_e5_draw.sh",
+    "launcher_sha256": "b8cbffbd63e7329c38223b7bc07b1bb3393d0da0c41978cb1703ba6c7f22c8f1",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc6",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "none",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.W4.B3.H9",
+    "cell": "FL.W4.B3.H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 12300,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.W4.B3.H9",
+    "rows": [
+      [
+        "V18_H9FLW4B3_01",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_W4B3_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc6e5a",
+        "shape=W4",
+        "arm=b3",
+        "lead=1.5"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc6e5a",
+    "launcher": "harness/data/E39/prep/launch_v18_e5_draw.sh",
+    "launcher_sha256": "b8cbffbd63e7329c38223b7bc07b1bb3393d0da0c41978cb1703ba6c7f22c8f1",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc6",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "none",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.SGH.M.H9",
+    "cell": "FL.SGH.M.H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 7200,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.SGH.M.H9",
+    "rows": [
+      [
+        "V18_H9FLSGHM_01",
+        "G",
+        "harness/data/E39/h8/plans/OLK_W1_SG2p972125_H2_h8_measured.json",
+        "1",
+        "admit",
+        "build=v18rc6e5a",
+        "load=sharegpt:2.972125",
+        "h2=on",
+        "shape=W1"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc6e5a",
+    "launcher": "harness/data/E39/prep/launch_v18_e5_draw.sh",
+    "launcher_sha256": "b8cbffbd63e7329c38223b7bc07b1bb3393d0da0c41978cb1703ba6c7f22c8f1",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc6",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "high",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.SGH.B3.H9",
+    "cell": "FL.SGH.B3.H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 7200,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.SGH.B3.H9",
+    "rows": [
+      [
+        "V18_H9FLSGHB3_01",
+        "G",
+        "harness/data/E39/h8/plans/OLK_W1B3_SG2p972125_H2_h8_measured.json",
+        "1",
+        "admit",
+        "build=v18rc6e5a",
+        "load=sharegpt:2.972125",
+        "h2=on",
+        "shape=W1",
+        "arm=b3"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc6e5a",
+    "launcher": "harness/data/E39/prep/launch_v18_e5_draw.sh",
+    "launcher_sha256": "b8cbffbd63e7329c38223b7bc07b1bb3393d0da0c41978cb1703ba6c7f22c8f1",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc6",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "high",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.SGM.M.H9",
+    "cell": "FL.SGM.M.H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 7200,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.SGM.M.H9",
+    "rows": [
+      [
+        "V18_H9FLSGMM_01",
+        "G",
+        "harness/data/E39/h8/plans/OLK_W1_SG1p981417_H2_h8_measured.json",
+        "1",
+        "admit",
+        "build=v18rc6e5a",
+        "load=sharegpt:1.981417",
+        "h2=on",
+        "shape=W1"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc6e5a",
+    "launcher": "harness/data/E39/prep/launch_v18_e5_draw.sh",
+    "launcher_sha256": "b8cbffbd63e7329c38223b7bc07b1bb3393d0da0c41978cb1703ba6c7f22c8f1",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc6",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "medium",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.SGM.B3.H9",
+    "cell": "FL.SGM.B3.H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 7200,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.SGM.B3.H9",
+    "rows": [
+      [
+        "V18_H9FLSGMB3_01",
+        "G",
+        "harness/data/E39/h8/plans/OLK_W1B3_SG1p981417_H2_h8_measured.json",
+        "1",
+        "admit",
+        "build=v18rc6e5a",
+        "load=sharegpt:1.981417",
+        "h2=on",
+        "shape=W1",
+        "arm=b3"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc6e5a",
+    "launcher": "harness/data/E39/prep/launch_v18_e5_draw.sh",
+    "launcher_sha256": "b8cbffbd63e7329c38223b7bc07b1bb3393d0da0c41978cb1703ba6c7f22c8f1",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc6",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "medium",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.SGL.M.H9",
+    "cell": "FL.SGL.M.H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 7200,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.SGL.M.H9",
+    "rows": [
+      [
+        "V18_H9FLSGLM_01",
+        "G",
+        "harness/data/E39/h8/plans/OLK_W1_SG0p990708_H2_h8_measured.json",
+        "1",
+        "admit",
+        "build=v18rc6e5a",
+        "load=sharegpt:0.990708",
+        "h2=on",
+        "shape=W1"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc6e5a",
+    "launcher": "harness/data/E39/prep/launch_v18_e5_draw.sh",
+    "launcher_sha256": "b8cbffbd63e7329c38223b7bc07b1bb3393d0da0c41978cb1703ba6c7f22c8f1",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc6",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "low",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.SGL.B3.H9",
+    "cell": "FL.SGL.B3.H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 7200,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.SGL.B3.H9",
+    "rows": [
+      [
+        "V18_H9FLSGLB3_01",
+        "G",
+        "harness/data/E39/h8/plans/OLK_W1B3_SG0p990708_H2_h8_measured.json",
+        "1",
+        "admit",
+        "build=v18rc6e5a",
+        "load=sharegpt:0.990708",
+        "h2=on",
+        "shape=W1",
+        "arm=b3"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc6e5a",
+    "launcher": "harness/data/E39/prep/launch_v18_e5_draw.sh",
+    "launcher_sha256": "b8cbffbd63e7329c38223b7bc07b1bb3393d0da0c41978cb1703ba6c7f22c8f1",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc6",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "low",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.C32.M.H9R9",
+    "cell": "FL.C32.M.H9R9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 10500,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.C32.M.H9R9",
+    "rows": [
+      [
+        "V18_H9FLC32MR9_01",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_C32_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "shape=C32",
+        "lead=1.5"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc9e5a",
+    "launcher": "harness/data/E39/prep/launch_v18r9_e5_draw.sh",
+    "launcher_sha256": "1aa953e462b7f529383f85c8ee4ca8185ede2ae31a3d0ee91dd31f93347c895e",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc9",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "none",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.C32.B3.H9R9",
+    "cell": "FL.C32.B3.H9R9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 10500,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.C32.B3.H9R9",
+    "rows": [
+      [
+        "V18_H9FLC32B3R9_01",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_C32B3_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "shape=C32",
+        "arm=b3",
+        "lead=1.5"
+      ],
+      [
+        "V18_H9FLC32B3R9_02",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_C32B3_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "shape=C32",
+        "arm=b3",
+        "lead=1.5"
+      ],
+      [
+        "V18_H9FLC32B3R9_03",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_C32B3_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "shape=C32",
+        "arm=b3",
+        "lead=1.5"
+      ],
+      [
+        "V18_H9FLC32B3R9_04",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_C32B3_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "shape=C32",
+        "arm=b3",
+        "lead=1.5"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc9e5a",
+    "launcher": "harness/data/E39/prep/launch_v18r9_e5_draw.sh",
+    "launcher_sha256": "1aa953e462b7f529383f85c8ee4ca8185ede2ae31a3d0ee91dd31f93347c895e",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc9",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "none",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.C8.M.H9R9",
+    "cell": "FL.C8.M.H9R9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 9600,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.C8.M.H9R9",
+    "rows": [
+      [
+        "V18_H9FLC8MR9_01",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_C8_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "shape=C8",
+        "lead=1.5"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc9e5a",
+    "launcher": "harness/data/E39/prep/launch_v18r9_e5_draw.sh",
+    "launcher_sha256": "1aa953e462b7f529383f85c8ee4ca8185ede2ae31a3d0ee91dd31f93347c895e",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc9",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "none",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.C8.B3.H9R9",
+    "cell": "FL.C8.B3.H9R9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 9600,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.C8.B3.H9R9",
+    "rows": [
+      [
+        "V18_H9FLC8B3R9_01",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_C8B3_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "shape=C8",
+        "arm=b3",
+        "lead=1.5"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc9e5a",
+    "launcher": "harness/data/E39/prep/launch_v18r9_e5_draw.sh",
+    "launcher_sha256": "1aa953e462b7f529383f85c8ee4ca8185ede2ae31a3d0ee91dd31f93347c895e",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc9",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "none",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.W4.M.H9R9",
+    "cell": "FL.W4.M.H9R9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 12300,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.W4.M.H9R9",
+    "rows": [
+      [
+        "V18_H9FLW4MR9_01",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_W4_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "shape=W4",
+        "lead=1.5"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc9e5a",
+    "launcher": "harness/data/E39/prep/launch_v18r9_e5_draw.sh",
+    "launcher_sha256": "1aa953e462b7f529383f85c8ee4ca8185ede2ae31a3d0ee91dd31f93347c895e",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc9",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "none",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.W4.B3.H9R9",
+    "cell": "FL.W4.B3.H9R9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 12300,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.W4.B3.H9R9",
+    "rows": [
+      [
+        "V18_H9FLW4B3R9_01",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_W4B3_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "shape=W4",
+        "arm=b3",
+        "lead=1.5"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc9e5a",
+    "launcher": "harness/data/E39/prep/launch_v18r9_e5_draw.sh",
+    "launcher_sha256": "1aa953e462b7f529383f85c8ee4ca8185ede2ae31a3d0ee91dd31f93347c895e",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc9",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "none",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.SGH.M.H9R9",
+    "cell": "FL.SGH.M.H9R9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 7200,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.SGH.M.H9R9",
+    "rows": [
+      [
+        "V18_H9FLSGHMR9_01",
+        "G",
+        "harness/data/E39/h8/plans/OLK_W1_SG2p972125_H2_h8_measured.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "load=sharegpt:2.972125",
+        "h2=on",
+        "shape=W1"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc9e5a",
+    "launcher": "harness/data/E39/prep/launch_v18r9_e5_draw.sh",
+    "launcher_sha256": "1aa953e462b7f529383f85c8ee4ca8185ede2ae31a3d0ee91dd31f93347c895e",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc9",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "high",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.SGH.B3.H9R9",
+    "cell": "FL.SGH.B3.H9R9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 7200,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.SGH.B3.H9R9",
+    "rows": [
+      [
+        "V18_H9FLSGHB3R9_01",
+        "G",
+        "harness/data/E39/h8/plans/OLK_W1B3_SG2p972125_H2_h8_measured.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "load=sharegpt:2.972125",
+        "h2=on",
+        "shape=W1",
+        "arm=b3"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc9e5a",
+    "launcher": "harness/data/E39/prep/launch_v18r9_e5_draw.sh",
+    "launcher_sha256": "1aa953e462b7f529383f85c8ee4ca8185ede2ae31a3d0ee91dd31f93347c895e",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc9",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "high",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.SGM.M.H9R9",
+    "cell": "FL.SGM.M.H9R9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 7200,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.SGM.M.H9R9",
+    "rows": [
+      [
+        "V18_H9FLSGMMR9_01",
+        "G",
+        "harness/data/E39/h8/plans/OLK_W1_SG1p981417_H2_h8_measured.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "load=sharegpt:1.981417",
+        "h2=on",
+        "shape=W1"
+      ],
+      [
+        "V18_H9FLSGMMR9_02",
+        "G",
+        "harness/data/E39/h8/plans/OLK_W1_SG1p981417_H2_h8_measured.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "load=sharegpt:1.981417",
+        "h2=on",
+        "shape=W1"
+      ],
+      [
+        "V18_H9FLSGMMR9_03",
+        "G",
+        "harness/data/E39/h8/plans/OLK_W1_SG1p981417_H2_h8_measured.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "load=sharegpt:1.981417",
+        "h2=on",
+        "shape=W1",
+        "lead=3.4"
+      ],
+      [
+        "V18_H9FLSGMMR9_04",
+        "G",
+        "harness/data/E39/h8/plans/OLK_W1_SG1p981417_H2_h8_measured.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "load=sharegpt:1.981417",
+        "h2=on",
+        "shape=W1",
+        "lead=3.4"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc9e5a",
+    "launcher": "harness/data/E39/prep/launch_v18r9_e5_draw.sh",
+    "launcher_sha256": "1aa953e462b7f529383f85c8ee4ca8185ede2ae31a3d0ee91dd31f93347c895e",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc9",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "medium",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.SGM.B3.H9R9",
+    "cell": "FL.SGM.B3.H9R9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 7200,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.SGM.B3.H9R9",
+    "rows": [
+      [
+        "V18_H9FLSGMB3R9_01",
+        "G",
+        "harness/data/E39/h8/plans/OLK_W1B3_SG1p981417_H2_h8_measured.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "load=sharegpt:1.981417",
+        "h2=on",
+        "shape=W1",
+        "arm=b3"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc9e5a",
+    "launcher": "harness/data/E39/prep/launch_v18r9_e5_draw.sh",
+    "launcher_sha256": "1aa953e462b7f529383f85c8ee4ca8185ede2ae31a3d0ee91dd31f93347c895e",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc9",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "medium",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.SGL.M.H9R9",
+    "cell": "FL.SGL.M.H9R9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 7200,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.SGL.M.H9R9",
+    "rows": [
+      [
+        "V18_H9FLSGLMR9_01",
+        "G",
+        "harness/data/E39/h8/plans/OLK_W1_SG0p990708_H2_h8_measured.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "load=sharegpt:0.990708",
+        "h2=on",
+        "shape=W1"
+      ],
+      [
+        "V18_H9FLSGLMR9_02",
+        "G",
+        "harness/data/E39/h8/plans/OLK_W1_SG0p990708_H2_h8_measured.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "load=sharegpt:0.990708",
+        "h2=on",
+        "shape=W1",
+        "lead=3.2"
+      ],
+      [
+        "V18_H9FLSGLMR9_03",
+        "G",
+        "harness/data/E39/h8/plans/OLK_W1_SG0p990708_H2_h8_measured.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "load=sharegpt:0.990708",
+        "h2=on",
+        "shape=W1",
+        "lead=5.0"
+      ],
+      [
+        "V18_H9FLSGLMR9_04",
+        "G",
+        "harness/data/E39/h8/plans/OLK_W1_SG0p990708_H2_h8_measured.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "load=sharegpt:0.990708",
+        "h2=on",
+        "shape=W1",
+        "lead=0",
+        "stop_policy=harness/data/E39/h9/stop_policies_h9stop/FL.SGL.M.H9R9.json"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc9e5a",
+    "launcher": "harness/data/E39/prep/launch_v18r9_e5_draw_h9stop.sh",
+    "launcher_sha256": "83d7cc344a5ce38174c02582a5d207364ae1b8efbd50881441a49739a9de5b68",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc9",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "low",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9,
+    "stop_driver": "v18r9_e5_draw_h9stop.sh",
+    "stop_policy": "harness/data/E39/h9/stop_policies_h9stop/FL.SGL.M.H9R9.json",
+    "stop_protocol": {
+      "schema": "e39.h9.calibrated_stop.v1",
+      "driver_sha256": "010c8a23ad21c7c3e951a9ca81f2d6a57970d8c78fc1a43856539acd3ee9c2cd",
+      "controller_sha256": "e96e99d7c206af41da63646bf9d98148e146fe528769190494eea64049683d00",
+      "requested_lead_s": 0,
+      "received_floor_tokens": 208,
+      "upper_tokens": 760,
+      "rule": "planned estimate or last safe upper boundary",
+      "comparison": "Compare M and B3 only when both use this protocol. Do not pool earlier drivers."
+    }
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.SGL.B3.H9R9",
+    "cell": "FL.SGL.B3.H9R9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 7200,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.SGL.B3.H9R9",
+    "rows": [
+      [
+        "V18_H9FLSGLB3R9_01",
+        "G",
+        "harness/data/E39/h8/plans/OLK_W1B3_SG0p990708_H2_h8_measured.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "load=sharegpt:0.990708",
+        "h2=on",
+        "shape=W1",
+        "arm=b3"
+      ],
+      [
+        "V18_H9FLSGLB3R9_02",
+        "G",
+        "harness/data/E39/h8/plans/OLK_W1B3_SG0p990708_H2_h8_measured.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "load=sharegpt:0.990708",
+        "h2=on",
+        "shape=W1",
+        "arm=b3",
+        "lead=3.4"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc9e5a",
+    "launcher": "harness/data/E39/prep/launch_v18r9_e5_draw.sh",
+    "launcher_sha256": "1aa953e462b7f529383f85c8ee4ca8185ede2ae31a3d0ee91dd31f93347c895e",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc9",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "low",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.W4L.M.H9R9",
+    "cell": "FL.W4L.M.H9R9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 4500,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.W4L.M.H9R9",
+    "rows": [
+      [
+        "V18_H9FLW4LMR9_01",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_W4_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "shape=W4",
+        "lead=1.5"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc9e5a",
+    "launcher": "harness/data/E39/prep/launch_v18r9_e5_draw_lc.sh",
+    "launcher_sha256": "fc3fef70dc03908b7d034a23222adf7869155c40b927cda05908f1aaa5a90666",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc9",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "none",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "FL.W4X.M.H9R9",
+    "cell": "FL.W4X.M.H9R9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 2900,
+    "eligible": [
+      "Q"
+    ],
+    "group": "FL.W4X.M.H9R9",
+    "rows": [
+      [
+        "V18_H9FLW4XMR9_01",
+        "Q",
+        "harness/data/E39/h8/plans/CORE0_W4_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "shape=W4",
+        "lead=1.5"
+      ],
+      [
+        "V18_H11FLW4XMR9_01",
+        "R",
+        "harness/data/E39/h8/plans/CORE0_W4_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "shape=W4",
+        "lead=1.5"
+      ],
+      [
+        "V18_H11FLW4XMR9_02",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_W4_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "shape=W4",
+        "lead=1.5"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc9e5a",
+    "launcher": "harness/data/E39/prep/launch_v18r9_e5_draw_lc1m.sh",
+    "launcher_sha256": "2a77cf73e5a1bba642e9b4eb27ca66e46f5e16f1382a17f49ca8b7915d01e761",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc9",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "none",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "FL.W4H.M.H9R9",
+    "cell": "FL.W4H.M.H9R9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 2900,
+    "eligible": [
+      "R"
+    ],
+    "group": "FL.W4H.M.H9R9",
+    "rows": [
+      [
+        "V18_H9FLW4HMR9_01",
+        "R",
+        "harness/data/E39/h8/plans/CORE0_W4_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "shape=W4",
+        "lead=1.5"
+      ],
+      [
+        "V18_H11FLW4HMR9_01",
+        "R",
+        "harness/data/E39/h8/plans/CORE0_W4_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "shape=W4",
+        "lead=1.5"
+      ],
+      [
+        "V18_H11FLW4HMR9_02",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_W4_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "shape=W4",
+        "lead=1.5"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc9e5a",
+    "launcher": "harness/data/E39/prep/launch_v18r9_e5_draw_lc512k.sh",
+    "launcher_sha256": "d85e604f99e009b2da5248cd24686d19a688fef2b601a55fd276d93c6f88fbbb",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc9",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "none",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.W4K.M.H9R9",
+    "cell": "FL.W4K.M.H9R9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 2900,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.W4K.M.H9R9",
+    "rows": [
+      [
+        "V18_H9FLW4KMR9_01",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_W4_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "shape=W4",
+        "lead=1.5"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc9e5a",
+    "launcher": "harness/data/E39/prep/launch_v18r9_e5_draw_lc.sh",
+    "launcher_sha256": "fc3fef70dc03908b7d034a23222adf7869155c40b927cda05908f1aaa5a90666",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc9",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "none",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "G",
+    "plan_entry": "FL.W4K.B3.H9R9",
+    "cell": "FL.W4K.B3.H9R9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 2000,
+    "eligible": [
+      "G"
+    ],
+    "group": "FL.W4K.B3.H9R9",
+    "rows": [
+      [
+        "V18_H9FLW4KB3R9_01",
+        "G",
+        "harness/data/E39/h8/plans/CORE0_W4B3_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "shape=W4",
+        "arm=b3",
+        "lead=1.5"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc9e5a",
+    "launcher": "harness/data/E39/prep/launch_v18r9_e5_draw_lc.sh",
+    "launcher_sha256": "fc3fef70dc03908b7d034a23222adf7869155c40b927cda05908f1aaa5a90666",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc9",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "none",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "FL.W4H.B3.H9R9",
+    "cell": "FL.W4H.B3.H9R9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 2000,
+    "eligible": [
+      "R"
+    ],
+    "group": "FL.W4H.B3.H9R9",
+    "rows": [
+      [
+        "V18_H9FLW4HB3R9_01",
+        "R",
+        "harness/data/E39/h8/plans/CORE0_W4B3_h8r4.json",
+        "1",
+        "admit",
+        "build=v18rc9e5a",
+        "shape=W4",
+        "arm=b3",
+        "lead=1.5"
+      ]
+    ],
+    "model": "flash",
+    "build": "v18rc9e5a",
+    "launcher": "harness/data/E39/prep/launch_v18r9_e5_draw_lc512k.sh",
+    "launcher_sha256": "d85e604f99e009b2da5248cd24686d19a688fef2b601a55fd276d93c6f88fbbb",
+    "evidence_class": "DEV",
+    "runtime_build": "v18rc9",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "none",
+    "capacity_reference_build": "v18rc6",
+    "hold": 9
+  }
+]

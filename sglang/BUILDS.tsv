@@ -1,0 +1,12 @@
+build	tag_used_by_the_harness	base_srt_hash_of_the_paper_runs
+flash-mendset	v18rc10eh13c1	6a4be28674bdbb39
+flash-mendset-prefill	v18rc10eh13c2	6a4be28674bdbb39
+flash-mendset-keepprefix	v18rc10eh13k1	6a4be28674bdbb39
+flash-mendset-survivorkeep	v18rc10eh13s1	6a4be28674bdbb39
+flash-baselines	v18rc9	bbcb5cf33a704693
+dense-mendset	v19d8ch13c1	6882a1b7cf59d2d0
+dense-mendset-keepprefix	v19d8ch13k1	6882a1b7cf59d2d0
+dense-baselines-tier	v18e	54784df1ced185a1
+dense-baselines	v19d3	5a7d1c1cae9a0332
+gptoss-mendset	v19d8cgo1	6882a1b7cf59d2d0
+gptoss-mendset-poolcheck	v19d8cgo1pc1	6882a1b7cf59d2d0

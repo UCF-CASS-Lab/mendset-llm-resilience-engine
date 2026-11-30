@@ -1,0 +1,28 @@
+{
+ "schema": "e39.h13.nfspare.v1",
+ "case": "Q30.AX.1M.ONE",
+ "cell": "Q30.AX1MONE.NFM.D13KR3H14",
+ "arm": "M",
+ "lane": "Q",
+ "role": "active",
+ "build": "v19d8ch13k1",
+ "config": "configs/h11_q30_tp4_armed_graphs_recover_v19d8ch13k1_dram_prot_1node.json",
+ "config_sha256": "7ae2675d3b1bdbc25a7594e9e4a63a2536ff0c77e42e3aec71b158c46d4caedc",
+ "subset": "harness/data/E39/h12/loads/ax_q30_1m.json",
+ "registered": "harness/data/E39/h12/loads/REGISTERED.sha256",
+ "sessions_per_rank": 1,
+ "slot": 1,
+ "level": "low",
+ "ranks": 4,
+ "warm_s": 300,
+ "arrivals_s": 600,
+ "extra_env": [
+  "GHOSTSERVE_DSV4_PARITY_LOG_MB=20480",
+  "GHOSTSERVE_LOAD_BARRIER_TIMEOUT_S=900"
+ ],
+ "expected_s": 6354,
+ "pair_with": "Q30.AX1MONE.NFC0.D13KR3H14",
+ "srt": "cec8ab4126209d5f",
+ "draw_id": "V18_H14Q30AX1MONENFMD13K_03",
+ "record_config_sha256": "30052e28faa644b0ac7f9ec1dd305931ecb30c75db9eb262368d413598d04729"
+}

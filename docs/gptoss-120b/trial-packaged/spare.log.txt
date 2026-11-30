@@ -1,0 +1,4 @@
+[2026-11-30 00:31:11 TP2 EP2] [E39_SPLIT] spare slot=2 rank-order gate [0, 1, 2, 3]
+[2026-11-30 00:31:12 TP2 EP2] [E39_KV_GATE] PASS role=spare tag=2 records=72 agreed=72 mismatched=0 reference_epoch=520 reference_read_by=0
+[2026-11-30 00:31:13 TP2 EP2] [E39_PHASE] phase=resume_loop role=spare tp_rank=2 gen=1 t_ns=1796016673904526487 running=1
+[2026-11-30 00:31:18 TP2 EP2] [MENDSET_IDLE_POOL] rank=2 verified_slots=8192

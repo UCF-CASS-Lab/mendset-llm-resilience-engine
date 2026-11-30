@@ -1,0 +1,7 @@
+cell_id	model	kind	script	arguments	draw_of_record	measured_minutes	minutes_source
+smoke02	DeepSeek-V4-Flash	B4F reroute with a host-memory KV tier, standard stop	harness/baseline/run_cell.sh	FL.AX1MH.B4F.R9H13-s1.json G	V18_H13FLAX1MHB4FR9H13_01	35.4	record draw: queue start to queue done
+smoke03	DeepSeek-V4-Flash	B4 reroute and recompute, standard stop	harness/baseline/run_cell.sh	FL.AX1MH.B4.R9H12-s1.json G	V18_H13FLAX1MHB4R9H13_01	33.6	record draw: queue start to queue done
+smoke04	DeepSeek-V4-Flash	B4K reroute with a file KV tier, standard stop	harness/baseline/run_cell.sh	FL.AX1MH.B4K.R9H12-s1.json G	V18_H12FLAX1MHB4KR9H12_01	33.2	record draw: queue start to queue done
+smoke05	DeepSeek-V4-Flash	RB restart on the same node, standard stop	harness/baseline/run_cell.sh	FL.AX1MH.RB.R9H12-s1.json R	V18_H13FLAX1MHRBR9H13_01	34.6	record draw: queue start to queue done
+smoke07	Qwen3-30B-A3B-Instruct-2507	B4F reroute with a host-memory KV tier, standard stop	harness/baseline/run_cell.sh	Q30.AX1MONE.B4F.EH13-s1.json Q	V18_H13Q30AX1MONEB4FEH13_01	33.0	record draw: queue start to queue done
+smoke15	DeepSeek-V4-Flash	B4F reroute with a host-memory KV tier, mixed stop (failure during prefill)	harness/baseline/run_cell.sh	FL.AX1MH.B4FMX.R9H13-s1.json G	V18_H13FLAX1MHMIXBR9H13_01	33.2	record draw: queue start to queue done

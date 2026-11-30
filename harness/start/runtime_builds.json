@@ -1,0 +1,1425 @@
+{
+  "v18rc10g": {
+    "base": "v18rc9e5a",
+    "base_tree": "not shipped",
+    "base_srt": "d66e0fc6aad03f84",
+    "runtime": "v18rc10g",
+    "tag": "R10G",
+    "srt": "79dfb42d18777b50",
+    "patch": "harness/start/runtime/flash_mg.patch",
+    "patch_sha256": "245b6188e7849a3a967168f02874ee198896313ed8a3302704240d0b49e72a4e",
+    "strip": 2,
+    "pin_patches": [
+      {
+        "path": "harness/start/runtime/flash_mg.patch",
+        "strip": 2
+      }
+    ],
+    "backend": "gpu_encode_host_store",
+    "arm": "MG",
+    "model_family": "flash",
+    "record_verify_every": 0
+  },
+  "v19d5g": {
+    "base": "v19d3",
+    "base_tree": "not shipped",
+    "base_srt": "d65733d2fdcef07e",
+    "runtime": "v19d5g",
+    "tag": "D5G",
+    "srt": "295a516c880da088",
+    "patch": "harness/start/runtime/dense_mg.patch",
+    "patch_sha256": "0091dac2b76084f293d74c96cc86a8dc2b7d4122754faad16196907fb4a9e00e",
+    "strip": 2,
+    "pin_patches": [
+      {
+        "path": "harness/start/runtime/dense_mg.patch",
+        "strip": 2
+      }
+    ],
+    "backend": "gpu_encode_host_store",
+    "arm": "MG",
+    "model_family": "dense",
+    "record_verify_every": 0
+  },
+  "v18rc10c": {
+    "base": "v18rc9e5a",
+    "base_tree": "not shipped",
+    "base_srt": "4f64ad8eb1680f0a",
+    "runtime": "v18rc10c",
+    "tag": "R10C",
+    "srt": "4f64ad8eb1680f0a",
+    "patch": "harness/start/runtime/fold_bound.patch",
+    "patch_sha256": "ad97b96485237dc8632808c1b1be954a1055cb698a90d80803a3dc5964841549",
+    "strip": 2,
+    "pin_patches": [],
+    "backend": "dram_cpu_service",
+    "arm": "MC",
+    "model_family": "flash",
+    "record_verify_every": 0,
+    "size_defaults": {
+      "chunk": 32,
+      "deadline_s": 60,
+      "fold_epochs": 8,
+      "journal_bytes": 2147483648,
+      "lag_epochs": 128,
+      "log_bytes_rule": "MiB ceiling of the registered retained interval, at least four maximum steps. Long prompts reserve a full 128-epoch prefill interval.",
+      "metadata_bytes": 16777216,
+      "min_publish_cpus": 16,
+      "numa_reserve_bytes": 4294967296,
+      "poll_s": 0.01,
+      "tile_bytes": 67108864,
+      "tile_count": 2,
+      "workspace_bytes": 4294967296,
+      "workspace_bytes_rule": "eight times a 512 MiB bounded batch of complete four-rank epochs, scratch bank carried across batches"
+    }
+  },
+  "v19d6c": {
+    "base": "v19d3",
+    "base_tree": "not shipped",
+    "base_srt": "14853e4366342e91",
+    "runtime": "v19d6c",
+    "tag": "D6C",
+    "srt": "14853e4366342e91",
+    "patch": "harness/start/runtime/dense_mc.patch",
+    "patch_sha256": "282823950a149244647b5a1ee087aa0cb7f16c3ed1059a30e48494e6cd09ba50",
+    "strip": 2,
+    "pin_patches": [],
+    "backend": "dram_cpu_service",
+    "arm": "MC",
+    "model_family": "dense",
+    "record_verify_every": 0,
+    "size_defaults": {
+      "Llama": {
+        "advance_budget_s": 30,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "fold_budget_s": 8,
+        "log_mib": 32768,
+        "log_slots": 8064,
+        "max_unpublished_s": 96,
+        "publish_timeout_s": 45,
+        "qualification": "computed sizing, rates and fold budgets are registrations, not measurements",
+        "retention_step_hz": 56,
+        "tile_bytes": 67108864,
+        "tile_count": 3
+      },
+      "Qwen": {
+        "advance_budget_s": 22,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "fold_budget_s": 4,
+        "log_mib": 20480,
+        "log_slots": 11264,
+        "max_unpublished_s": 70,
+        "publish_timeout_s": 33,
+        "qualification": "computed sizing, rates and fold budgets are registrations, not measurements",
+        "retention_step_hz": 157,
+        "tile_bytes": 67108864,
+        "tile_count": 3
+      },
+      "rule": "max_step_log_bytes = raw * step_tokens, max_unpublished_bytes = log_bytes - max_step_log_bytes, publish_trigger_bytes = max_step_log_bytes // 2, retained_steps = chunk_epochs + ceil(max_unpublished_s * retention_step_hz) + 2 <= log_slots",
+      "GLM": {
+        "advance_budget_s": 22,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "fold_budget_s": 4,
+        "log_mib": 20480,
+        "log_slots": 11264,
+        "max_unpublished_s": 70,
+        "publish_timeout_s": 33,
+        "qualification": "Provisional byte and age bounds using the registered dense service policy.",
+        "retention_step_hz": 157,
+        "tile_bytes": 67108864,
+        "tile_count": 3
+      }
+    }
+  },
+  "v19d8c": {
+    "base": "v19d3",
+    "base_tree": "${MENDSET_BUILDS}/v19d6c",
+    "base_srt": "14853e4366342e91",
+    "runtime": "v19d8c",
+    "tag": "D8C",
+    "srt": "6882a1b7cf59d2d0",
+    "patch": "harness/start/runtime/dense_mc_v19d8c.patch",
+    "patch_sha256": "82a73ecf36ce96c3ba0098baac751794b380257c99f8fd37f4c2a81cd2b5f313",
+    "strip": 2,
+    "pin_patches": [
+      {
+        "path": "harness/start/runtime/dense_mc_v19d8c.patch",
+        "strip": 2
+      }
+    ],
+    "backend": "dram_cpu_service",
+    "arm": "MC",
+    "model_family": "dense",
+    "record_verify_every": 0,
+    "size_defaults": {
+      "Llama": {
+        "advance_budget_s": 30,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          72,
+          73,
+          144,
+          145,
+          216,
+          217
+        ],
+        "fold_budget_s": 8,
+        "log_mib": 32768,
+        "log_slots": 8064,
+        "max_unpublished_s": 96,
+        "publish_timeout_s": 45,
+        "qualification": "CPU service runtime. Effective launch cpuset chooses two service cores on each bank node.",
+        "retention_step_hz": 56,
+        "tile_bytes": 67108864,
+        "tile_count": 3,
+        "advance_max_epochs": 128,
+        "advance_max_bytes": 681836544
+      },
+      "Qwen": {
+        "advance_budget_s": 22,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          72,
+          73,
+          144,
+          145,
+          216,
+          217
+        ],
+        "fold_budget_s": 4,
+        "log_mib": 20480,
+        "log_slots": 11264,
+        "max_unpublished_s": 70,
+        "publish_timeout_s": 33,
+        "qualification": "CPU service runtime. Effective launch cpuset chooses two service cores on each bank node.",
+        "retention_step_hz": 157,
+        "tile_bytes": 67108864,
+        "tile_count": 3,
+        "advance_max_epochs": 128,
+        "advance_max_bytes": 207880192
+      },
+      "rule": "max_step_log_bytes = raw * step_tokens, max_unpublished_bytes = log_bytes - max_step_log_bytes, publish_trigger_bytes = max_step_log_bytes // 2, retained_steps = chunk_epochs + ceil(max_unpublished_s * retention_step_hz) + 2 <= log_slots",
+      "GLM": {
+        "advance_budget_s": 22,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          72,
+          73,
+          144,
+          145,
+          216,
+          217
+        ],
+        "fold_budget_s": 4,
+        "log_mib": 20480,
+        "log_slots": 11264,
+        "max_unpublished_s": 70,
+        "publish_timeout_s": 33,
+        "qualification": "CPU service runtime. Effective launch cpuset chooses two service cores on each bank node.",
+        "retention_step_hz": 157,
+        "tile_bytes": 67108864,
+        "tile_count": 3,
+        "advance_max_epochs": 128,
+        "advance_max_bytes": 396623872
+      }
+    }
+  },
+  "v18rc10o": {
+    "base": "v18rc9e5a",
+    "base_tree": "${MENDSET_BUILDS}/v18rc10g",
+    "base_srt": "79dfb42d18777b50",
+    "runtime": "v18rc10o",
+    "tag": "R10O",
+    "srt": "19eea47067c75d5d",
+    "patch": "harness/start/runtime/flash_opt.patch",
+    "patch_sha256": "c6e74d7b9ea5d39fee23d55bc9a0ca157ec276b42d8838e1fac5861c7dace300",
+    "strip": 2,
+    "pin_patches": [
+      {
+        "path": "harness/start/runtime/flash_opt.patch",
+        "strip": 2
+      }
+    ],
+    "backend": "gpu_encode_host_store",
+    "arm": "MG",
+    "model_family": "flash",
+    "record_verify_every": 0,
+    "runtime_review": "none",
+    "gpu_staging_bytes_per_gpu": 1287243584
+  },
+  "v19d9g": {
+    "base": "v19d3",
+    "base_tree": "${MENDSET_BUILDS}/v19d5g",
+    "base_srt": "295a516c880da088",
+    "runtime": "v19d9g",
+    "tag": "D9G",
+    "srt": "fb8240df02c6148c",
+    "patch": "harness/start/runtime/dense_speed.patch",
+    "patch_sha256": "b2142b622a43677b8849c7e3ac51a859e357055964df5228f3f1c79df8c8556e",
+    "strip": 2,
+    "pin_patches": [
+      {
+        "path": "harness/start/runtime/dense_speed.patch",
+        "strip": 2
+      }
+    ],
+    "backend": "gpu_checkpoint_cpu_store",
+    "arm": "MG",
+    "model_family": "dense",
+    "record_verify_every": 0,
+    "runtime_review": "none",
+    "lowoh": {
+      "K": 32,
+      "on_mismatch": "park",
+      "keeper": "rank0_cpu",
+      "workspace_bytes_per_rank": 41785728,
+      "supported_model": "l70b",
+      "g45a_pending": true
+    }
+  },
+  "v18rc10d": {
+    "base": "v18rc9e5a",
+    "base_tree": "${MENDSET_BUILDS}/v18rc10c",
+    "base_srt": "4f64ad8eb1680f0a",
+    "runtime": "v18rc10d",
+    "tag": "R10D",
+    "srt": "4abf8b374ac5f82e",
+    "patch": "harness/start/runtime/v18rc10d.patch",
+    "patch_sha256": "2ba8b2db1560adb4762488b50aebebf0d16fd6be88a5802c5b70ec008093a922",
+    "strip": 1,
+    "pin_patches": [
+      {
+        "path": "harness/start/runtime/v18rc10d_fold_parallel.patch",
+        "strip": 1,
+        "sha256": "979fae305cf13fd967ca6bd52f25c882dcf4d859da4f3c41dcbe17ec1f99df90"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10d_numa_reclaim.patch",
+        "strip": 1,
+        "sha256": "61664d0156ab7a2d21a194bfeddd900c15df64b9edd22c9af2d1f52fb98383b5"
+      }
+    ],
+    "backend": "dram_cpu_service",
+    "arm": "MC",
+    "model_family": "flash",
+    "record_verify_every": 0,
+    "size_defaults": {
+      "chunk": 32,
+      "deadline_s": 60,
+      "fold_epochs": 8,
+      "journal_bytes": 2147483648,
+      "lag_epochs": 128,
+      "log_bytes_rule": "MiB ceiling of the registered retained interval, at least four maximum steps. Long prompts reserve a full 128-epoch prefill interval.",
+      "metadata_bytes": 16777216,
+      "min_publish_cpus": 16,
+      "numa_reserve_bytes": 4294967296,
+      "poll_s": 0.01,
+      "tile_bytes": 67108864,
+      "tile_count": 2,
+      "workspace_bytes": 4294967296,
+      "workspace_bytes_rule": "eight times a 512 MiB bounded batch of complete four-rank epochs, scratch bank carried across batches"
+    },
+    "flags": {
+      "GHOSTSERVE_DSV4_PARITY_DRAM_FOLD_PARALLEL": "1",
+      "GHOSTSERVE_DSV4_PARITY_DRAM_NUMA_RECLAIM": "1"
+    },
+    "runtime_review": "the pin manifest of ${MENDSET_BUILDS}/v18rc10d"
+  },
+  "v18rc10e": {
+    "base": "v18rc9e5a",
+    "base_tree": "${MENDSET_BUILDS}/v18rc10d",
+    "base_srt": "4abf8b374ac5f82e",
+    "runtime": "v18rc10e",
+    "tag": "R10E",
+    "srt": "9f3f17d4cdcedf30",
+    "patch": "harness/start/runtime/v18rc10e.patch",
+    "patch_sha256": "ce20d2a5a7fb128c2d665ff7601f3f23711a50b9eb985dbff16897d20be3ac1e",
+    "strip": 1,
+    "pin_patches": [
+      {
+        "path": "harness/start/runtime/v18rc10e.patch",
+        "strip": 1,
+        "sha256": "ce20d2a5a7fb128c2d665ff7601f3f23711a50b9eb985dbff16897d20be3ac1e"
+      }
+    ],
+    "backend": "dram_cpu_service",
+    "arm": "MC",
+    "model_family": "flash",
+    "record_verify_every": 0,
+    "size_defaults": {
+      "chunk": 32,
+      "deadline_s": 60,
+      "fold_epochs": 8,
+      "journal_bytes": 2147483648,
+      "lag_epochs": 128,
+      "log_bytes_rule": "MiB ceiling of the registered retained interval, at least four maximum steps. Long prompts reserve a full 128-epoch prefill interval.",
+      "metadata_bytes": 16777216,
+      "min_publish_cpus": 16,
+      "numa_reserve_bytes": 4294967296,
+      "poll_s": 0.01,
+      "tile_bytes": 67108864,
+      "tile_count": 2,
+      "workspace_bytes": 4294967296,
+      "workspace_bytes_rule": "eight times a 512 MiB bounded batch of complete four-rank epochs, scratch bank carried across batches"
+    },
+    "flags": {
+      "GHOSTSERVE_DSV4_PARITY_DRAM_FOLD_PARALLEL": "1",
+      "GHOSTSERVE_DSV4_PARITY_DRAM_NUMA_RECLAIM": "1"
+    },
+    "runtime_review": "the pin manifest of ${MENDSET_BUILDS}/v18rc10e"
+  },
+  "v18rc10eh12f36": {
+    "base": "v18rc9e5a",
+    "base_tree": "${MENDSET_BUILDS}/v18rc10e",
+    "base_srt": "9f3f17d4cdcedf30",
+    "runtime": "v18rc10eh12f36",
+    "tag": "F36",
+    "srt": "515e49b1f9d65afa",
+    "patch": "harness/start/runtime/v18rc10eh12f36.patch",
+    "patch_sha256": "f36551423e803ac330a35c71259db6941fdd1842e3e10bd26b9cd5cfee49f945",
+    "strip": 1,
+    "pin_patches": [
+      {
+        "path": "harness/start/runtime/v18rc10eh12f36.patch",
+        "strip": 1,
+        "sha256": "f36551423e803ac330a35c71259db6941fdd1842e3e10bd26b9cd5cfee49f945"
+      }
+    ],
+    "backend": "dram_cpu_service",
+    "arm": "MC",
+    "model_family": "flash",
+    "record_verify_every": 0,
+    "size_defaults": {
+      "chunk": 32,
+      "deadline_s": 60,
+      "fold_epochs": 8,
+      "journal_bytes": 2147483648,
+      "lag_epochs": 128,
+      "log_bytes_rule": "MiB ceiling of the registered retained interval, at least four maximum steps. Long prompts reserve a full 128-epoch prefill interval.",
+      "metadata_bytes": 16777216,
+      "min_publish_cpus": 16,
+      "numa_reserve_bytes": 4294967296,
+      "poll_s": 0.01,
+      "tile_bytes": 67108864,
+      "tile_count": 2,
+      "workspace_bytes": 4294967296,
+      "workspace_bytes_rule": "eight times a 512 MiB bounded batch of complete four-rank epochs, scratch bank carried across batches"
+    },
+    "flags": {
+      "GHOSTSERVE_DSV4_PARITY_DRAM_FOLD_PARALLEL": "1",
+      "GHOSTSERVE_DSV4_PARITY_DRAM_NUMA_RECLAIM": "1"
+    },
+    "runtime_review": "the pin manifest of ${MENDSET_BUILDS}/v18rc10eh12f36 (parent v18rc10e)"
+  },
+  "v18rc10eh12r14": {
+    "base": "v18rc9e5a",
+    "base_tree": "${MENDSET_BUILDS}/v18rc10eh12f36",
+    "base_srt": "515e49b1f9d65afa",
+    "runtime": "v18rc10eh12r14",
+    "tag": "R14",
+    "srt": "bc3450b4f9fb7f2a",
+    "patch": "harness/start/runtime/v18rc10eh12r14.patch",
+    "patch_sha256": "18ef6c393b823783ec8549b382e2a761dcc3ea25b909d2b550654bd119988009",
+    "strip": 2,
+    "pin_patches": [
+      {
+        "path": "harness/start/runtime/v18rc10eh12r14.patch",
+        "strip": 2,
+        "sha256": "18ef6c393b823783ec8549b382e2a761dcc3ea25b909d2b550654bd119988009"
+      }
+    ],
+    "backend": "dram_cpu_service",
+    "arm": "MC",
+    "model_family": "flash",
+    "record_verify_every": 0,
+    "size_defaults": {
+      "chunk": 32,
+      "deadline_s": 60,
+      "fold_epochs": 8,
+      "journal_bytes": 2147483648,
+      "lag_epochs": 128,
+      "log_bytes_rule": "MiB ceiling of the registered retained interval, at least four maximum steps. Long prompts reserve a full 128-epoch prefill interval.",
+      "metadata_bytes": 16777216,
+      "min_publish_cpus": 16,
+      "numa_reserve_bytes": 4294967296,
+      "poll_s": 0.01,
+      "tile_bytes": 67108864,
+      "tile_count": 2,
+      "workspace_bytes": 4294967296,
+      "workspace_bytes_rule": "eight times a 512 MiB bounded batch of complete four-rank epochs, scratch bank carried across batches"
+    },
+    "flags": {
+      "GHOSTSERVE_DSV4_PARITY_DRAM_FOLD_PARALLEL": "1",
+      "GHOSTSERVE_DSV4_PARITY_DRAM_NUMA_RECLAIM": "1"
+    },
+    "runtime_review": "the pin manifest of ${MENDSET_BUILDS}/v18rc10eh12r14 (parent v18rc10eh12f36)"
+  },
+  "v18rc10eh12r15": {
+    "base": "v18rc9e5a",
+    "base_tree": "${MENDSET_BUILDS}/v18rc10eh12f36",
+    "base_srt": "515e49b1f9d65afa",
+    "runtime": "v18rc10eh12r15",
+    "tag": "R15",
+    "srt": "6a4be28674bdbb39",
+    "patch": "harness/start/runtime/v18rc10eh12r15.patch",
+    "patch_sha256": "fce0682585de0bd3416a8964fa61a02e1f998cc9c274cd35c73beede62094e14",
+    "strip": 2,
+    "pin_patches": [
+      {
+        "path": "harness/start/runtime/v18rc10eh12r15.patch",
+        "strip": 2,
+        "sha256": "fce0682585de0bd3416a8964fa61a02e1f998cc9c274cd35c73beede62094e14"
+      }
+    ],
+    "backend": "dram_cpu_service",
+    "arm": "MC",
+    "model_family": "flash",
+    "record_verify_every": 0,
+    "size_defaults": {
+      "chunk": 32,
+      "deadline_s": 60,
+      "fold_epochs": 8,
+      "journal_bytes": 2147483648,
+      "lag_epochs": 128,
+      "log_bytes_rule": "MiB ceiling of the registered retained interval, at least four maximum steps. Long prompts reserve a full 128-epoch prefill interval.",
+      "metadata_bytes": 16777216,
+      "min_publish_cpus": 16,
+      "numa_reserve_bytes": 4294967296,
+      "poll_s": 0.01,
+      "tile_bytes": 67108864,
+      "tile_count": 2,
+      "workspace_bytes": 4294967296,
+      "workspace_bytes_rule": "eight times a 512 MiB bounded batch of complete four-rank epochs, scratch bank carried across batches"
+    },
+    "flags": {
+      "GHOSTSERVE_DSV4_PARITY_DRAM_FOLD_PARALLEL": "1",
+      "GHOSTSERVE_DSV4_PARITY_DRAM_NUMA_RECLAIM": "1"
+    },
+    "runtime_review": "the pin manifest of ${MENDSET_BUILDS}/v18rc10eh12r15 (the v18rc10eh12r14 record, sibling on the v18rc10eh12f36 base)"
+  },
+  "v18rc10eh13": {
+    "base": "v18rc9e5a",
+    "base_tree": "${MENDSET_BUILDS}/v18rc10eh12r15",
+    "base_srt": "6a4be28674bdbb39",
+    "runtime": "v18rc10eh13",
+    "tag": "F13",
+    "srt": "6a4be28674bdbb39",
+    "patch": "harness/start/runtime/v18rc10eh13.patch",
+    "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "strip": 2,
+    "pin_patches": [],
+    "backend": "dram_cpu_service",
+    "arm": "MC",
+    "model_family": "flash",
+    "record_verify_every": 0,
+    "size_defaults": {
+      "chunk": 32,
+      "deadline_s": 60,
+      "fold_epochs": 8,
+      "journal_bytes": 2147483648,
+      "lag_epochs": 128,
+      "log_bytes_rule": "MiB ceiling of the registered retained interval, at least four maximum steps. Long prompts reserve a full 128-epoch prefill interval.",
+      "metadata_bytes": 16777216,
+      "min_publish_cpus": 16,
+      "numa_reserve_bytes": 4294967296,
+      "poll_s": 0.01,
+      "tile_bytes": 67108864,
+      "tile_count": 2,
+      "workspace_bytes": 4294967296,
+      "workspace_bytes_rule": "eight times a 512 MiB bounded batch of complete four-rank epochs, scratch bank carried across batches"
+    },
+    "flags": {
+      "GHOSTSERVE_DSV4_PARITY_DRAM_FOLD_PARALLEL": "1",
+      "GHOSTSERVE_DSV4_PARITY_DRAM_NUMA_RECLAIM": "1"
+    },
+    "runtime_review": "the pin manifest of ${MENDSET_BUILDS}/v18rc10eh13 (0 patch(es) on the v18rc10eh12r15 pin)"
+  },
+  "v19d8ch13": {
+    "base": "v19d3",
+    "base_tree": "${MENDSET_BUILDS}/v19d8c",
+    "base_srt": "6882a1b7cf59d2d0",
+    "runtime": "v19d8ch13",
+    "tag": "D13",
+    "srt": "6882a1b7cf59d2d0",
+    "patch": "harness/start/runtime/v19d8ch13.patch",
+    "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "strip": 2,
+    "pin_patches": [],
+    "backend": "dram_cpu_service",
+    "arm": "MC",
+    "model_family": "dense",
+    "record_verify_every": 0,
+    "size_defaults": {
+      "Llama": {
+        "advance_budget_s": 30,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          72,
+          73,
+          144,
+          145,
+          216,
+          217
+        ],
+        "fold_budget_s": 8,
+        "log_mib": 32768,
+        "log_slots": 8064,
+        "max_unpublished_s": 96,
+        "publish_timeout_s": 45,
+        "qualification": "CPU service runtime. Effective launch cpuset chooses two service cores on each bank node.",
+        "retention_step_hz": 56,
+        "tile_bytes": 67108864,
+        "tile_count": 3,
+        "advance_max_epochs": 128,
+        "advance_max_bytes": 681836544
+      },
+      "Qwen": {
+        "advance_budget_s": 22,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          72,
+          73,
+          144,
+          145,
+          216,
+          217
+        ],
+        "fold_budget_s": 4,
+        "log_mib": 20480,
+        "log_slots": 11264,
+        "max_unpublished_s": 70,
+        "publish_timeout_s": 33,
+        "qualification": "CPU service runtime. Effective launch cpuset chooses two service cores on each bank node.",
+        "retention_step_hz": 157,
+        "tile_bytes": 67108864,
+        "tile_count": 3,
+        "advance_max_epochs": 128,
+        "advance_max_bytes": 207880192
+      },
+      "rule": "max_step_log_bytes = raw * step_tokens, max_unpublished_bytes = log_bytes - max_step_log_bytes, publish_trigger_bytes = max_step_log_bytes // 2, retained_steps = chunk_epochs + ceil(max_unpublished_s * retention_step_hz) + 2 <= log_slots",
+      "GLM": {
+        "advance_budget_s": 22,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          72,
+          73,
+          144,
+          145,
+          216,
+          217
+        ],
+        "fold_budget_s": 4,
+        "log_mib": 20480,
+        "log_slots": 11264,
+        "max_unpublished_s": 70,
+        "publish_timeout_s": 33,
+        "qualification": "CPU service runtime. Effective launch cpuset chooses two service cores on each bank node.",
+        "retention_step_hz": 157,
+        "tile_bytes": 67108864,
+        "tile_count": 3,
+        "advance_max_epochs": 128,
+        "advance_max_bytes": 396623872
+      }
+    },
+    "runtime_review": "the pin manifest of ${MENDSET_BUILDS}/v19d8ch13 (0 patch(es) on the v19d8c pin)"
+  },
+  "v19d8ch13c1": {
+    "base": "v19d3",
+    "base_tree": "${MENDSET_BUILDS}/v19d8c",
+    "base_srt": "6882a1b7cf59d2d0",
+    "runtime": "v19d8ch13c1",
+    "tag": "D13C",
+    "srt": "5c83c00540f8ea22",
+    "patch": "harness/start/runtime/v19d8ch13c1.patch",
+    "patch_sha256": "4b6defbd97713e8539da8c3683fca0a7badf471caaeb8d2124de204de26f4181",
+    "strip": 2,
+    "pin_patches": [
+      {
+        "path": "harness/start/runtime/v19d8ch13c1_p01.patch",
+        "strip": 2,
+        "sha256": "f58eb5a48049359ba3de8aaf07aca6d17f6a41ac3419f8d6e5ccad930dc238f9"
+      },
+      {
+        "path": "harness/start/runtime/v19d8ch13c1_p02.patch",
+        "strip": 1,
+        "sha256": "09e7f3fed82984485aba8bbb1a31b2abb17989d8da75687e3972187268081072"
+      }
+    ],
+    "backend": "dram_cpu_service",
+    "arm": "MC",
+    "model_family": "dense",
+    "record_verify_every": 0,
+    "size_defaults": {
+      "Llama": {
+        "advance_budget_s": 30,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          72,
+          73,
+          144,
+          145,
+          216,
+          217
+        ],
+        "fold_budget_s": 8,
+        "log_mib": 32768,
+        "log_slots": 8064,
+        "max_unpublished_s": 96,
+        "publish_timeout_s": 45,
+        "qualification": "CPU service runtime. Effective launch cpuset chooses two service cores on each bank node.",
+        "retention_step_hz": 56,
+        "tile_bytes": 67108864,
+        "tile_count": 3,
+        "advance_max_epochs": 128,
+        "advance_max_bytes": 681836544
+      },
+      "Qwen": {
+        "advance_budget_s": 22,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          72,
+          73,
+          144,
+          145,
+          216,
+          217
+        ],
+        "fold_budget_s": 4,
+        "log_mib": 20480,
+        "log_slots": 11264,
+        "max_unpublished_s": 70,
+        "publish_timeout_s": 33,
+        "qualification": "CPU service runtime. Effective launch cpuset chooses two service cores on each bank node.",
+        "retention_step_hz": 157,
+        "tile_bytes": 67108864,
+        "tile_count": 3,
+        "advance_max_epochs": 128,
+        "advance_max_bytes": 207880192
+      },
+      "rule": "max_step_log_bytes = raw * step_tokens, max_unpublished_bytes = log_bytes - max_step_log_bytes, publish_trigger_bytes = max_step_log_bytes // 2, retained_steps = chunk_epochs + ceil(max_unpublished_s * retention_step_hz) + 2 <= log_slots",
+      "GLM": {
+        "advance_budget_s": 22,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          72,
+          73,
+          144,
+          145,
+          216,
+          217
+        ],
+        "fold_budget_s": 4,
+        "log_mib": 20480,
+        "log_slots": 11264,
+        "max_unpublished_s": 70,
+        "publish_timeout_s": 33,
+        "qualification": "CPU service runtime. Effective launch cpuset chooses two service cores on each bank node.",
+        "retention_step_hz": 157,
+        "tile_bytes": 67108864,
+        "tile_count": 3,
+        "advance_max_epochs": 128,
+        "advance_max_bytes": 396623872
+      }
+    },
+    "runtime_review": "the pin manifest of ${MENDSET_BUILDS}/v19d8ch13c1 (2 patch(es) on the v19d8c pin)"
+  },
+  "v18rc10eh13c1": {
+    "base": "v18rc9e5a",
+    "base_tree": "${MENDSET_BUILDS}/v18rc10eh12r15",
+    "base_srt": "6a4be28674bdbb39",
+    "runtime": "v18rc10eh13c1",
+    "tag": "F13C",
+    "srt": "16b7d22faddb926e",
+    "patch": "harness/start/runtime/v18rc10eh13c1.patch",
+    "patch_sha256": "f87afca135620cc518f271b00a6d70945469d4601b2643c30695d17f050a6613",
+    "strip": 2,
+    "pin_patches": [
+      {
+        "path": "harness/start/runtime/v18rc10eh13c1_p01.patch",
+        "strip": 2,
+        "sha256": "dec0af2038b14882ed534897aaaa41cffd995ee22e55cf1c15dadbfc2ead7f61"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13c1_p02.patch",
+        "strip": 1,
+        "sha256": "afe2353c5445df50877ff12e2ddb7c72f0a26b9143f979122b0b7c6586c741ef"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13c1_p03.patch",
+        "strip": 1,
+        "sha256": "defabe487fa32ae8aa3f2bc7a4a833efb55825fd20401f645fbfb568e680b02e"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13c1_p04.patch",
+        "strip": 1,
+        "sha256": "cd71436b19858d32644993ebcbbbc4d38cd1c260ea071de466fd0e3e6150c67b"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13c1_p05.patch",
+        "strip": 2,
+        "sha256": "84249f873e6b22415a62377287c84cd7f76a5df77a5c8c22a2610f804db7ae3e"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13c1_p06.patch",
+        "strip": 1,
+        "sha256": "95a6b7b0ca30d1bb936b1935e564bf97d848f87f1d31b958a17c3a89c544d471"
+      }
+    ],
+    "backend": "dram_cpu_service",
+    "arm": "MC",
+    "model_family": "flash",
+    "record_verify_every": 0,
+    "size_defaults": {
+      "chunk": 32,
+      "deadline_s": 60,
+      "fold_epochs": 8,
+      "journal_bytes": 2147483648,
+      "lag_epochs": 128,
+      "log_bytes_rule": "MiB ceiling of the registered retained interval, at least four maximum steps. Long prompts reserve a full 128-epoch prefill interval.",
+      "metadata_bytes": 16777216,
+      "min_publish_cpus": 16,
+      "numa_reserve_bytes": 4294967296,
+      "poll_s": 0.01,
+      "tile_bytes": 67108864,
+      "tile_count": 2,
+      "workspace_bytes": 4294967296,
+      "workspace_bytes_rule": "eight times a 512 MiB bounded batch of complete four-rank epochs, scratch bank carried across batches"
+    },
+    "flags": {
+      "GHOSTSERVE_DSV4_PARITY_DRAM_FOLD_PARALLEL": "1",
+      "GHOSTSERVE_DSV4_PARITY_DRAM_NUMA_RECLAIM": "1"
+    },
+    "runtime_review": "the pin manifest of ${MENDSET_BUILDS}/v18rc10eh13c1 (6 patch(es) on the v18rc10eh12r15 pin)"
+  },
+  "v18rc10eh13c2": {
+    "base": "v18rc9e5a",
+    "base_tree": "${MENDSET_BUILDS}/v18rc10eh12r15",
+    "base_srt": "6a4be28674bdbb39",
+    "runtime": "v18rc10eh13c2",
+    "tag": "F13P",
+    "srt": "d27235a196559f26",
+    "patch": "harness/start/runtime/v18rc10eh13c2.patch",
+    "patch_sha256": "dadece5a2681ccd83634c86b5be0f2fc8d6a58761cd49293b34ba6d14b13044d",
+    "strip": 2,
+    "pin_patches": [
+      {
+        "path": "harness/start/runtime/v18rc10eh13c2_p01.patch",
+        "strip": 2,
+        "sha256": "dec0af2038b14882ed534897aaaa41cffd995ee22e55cf1c15dadbfc2ead7f61"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13c2_p02.patch",
+        "strip": 1,
+        "sha256": "afe2353c5445df50877ff12e2ddb7c72f0a26b9143f979122b0b7c6586c741ef"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13c2_p03.patch",
+        "strip": 1,
+        "sha256": "defabe487fa32ae8aa3f2bc7a4a833efb55825fd20401f645fbfb568e680b02e"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13c2_p04.patch",
+        "strip": 1,
+        "sha256": "cd71436b19858d32644993ebcbbbc4d38cd1c260ea071de466fd0e3e6150c67b"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13c2_p05.patch",
+        "strip": 2,
+        "sha256": "84249f873e6b22415a62377287c84cd7f76a5df77a5c8c22a2610f804db7ae3e"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13c2_p06.patch",
+        "strip": 1,
+        "sha256": "95a6b7b0ca30d1bb936b1935e564bf97d848f87f1d31b958a17c3a89c544d471"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13c2_p07.patch",
+        "strip": 1,
+        "sha256": "4cc764167d68bf443426d48a2999173cfb9b2f80f6963130b66bb789be1cb2e4"
+      }
+    ],
+    "backend": "dram_cpu_service",
+    "arm": "MC",
+    "model_family": "flash",
+    "record_verify_every": 0,
+    "size_defaults": {
+      "chunk": 32,
+      "deadline_s": 60,
+      "fold_epochs": 8,
+      "journal_bytes": 2147483648,
+      "lag_epochs": 128,
+      "log_bytes_rule": "MiB ceiling of the registered retained interval, at least four maximum steps. Long prompts reserve a full 128-epoch prefill interval.",
+      "metadata_bytes": 16777216,
+      "min_publish_cpus": 16,
+      "numa_reserve_bytes": 4294967296,
+      "poll_s": 0.01,
+      "tile_bytes": 67108864,
+      "tile_count": 2,
+      "workspace_bytes": 4294967296,
+      "workspace_bytes_rule": "eight times a 512 MiB bounded batch of complete four-rank epochs, scratch bank carried across batches"
+    },
+    "flags": {
+      "GHOSTSERVE_DSV4_PARITY_DRAM_FOLD_PARALLEL": "1",
+      "GHOSTSERVE_DSV4_PARITY_DRAM_NUMA_RECLAIM": "1"
+    },
+    "runtime_review": "the pin manifest of ${MENDSET_BUILDS}/v18rc10eh13c2 (7 patch(es) on the v18rc10eh12r15 pin)"
+  },
+  "v18rc10eh13k1": {
+    "base": "v18rc9e5a",
+    "base_tree": "${MENDSET_BUILDS}/v18rc10eh12r15",
+    "base_srt": "6a4be28674bdbb39",
+    "runtime": "v18rc10eh13k1",
+    "tag": "F13K",
+    "srt": "49bde93062ca54c5",
+    "patch": "harness/start/runtime/v18rc10eh13k1.patch",
+    "patch_sha256": "b3b3a6c812527c68af688751b7ee481445da6f26e37268d57062e7788fb27f45",
+    "strip": 2,
+    "pin_patches": [
+      {
+        "path": "harness/start/runtime/v18rc10eh13k1_p01.patch",
+        "strip": 2,
+        "sha256": "dec0af2038b14882ed534897aaaa41cffd995ee22e55cf1c15dadbfc2ead7f61"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13k1_p02.patch",
+        "strip": 1,
+        "sha256": "afe2353c5445df50877ff12e2ddb7c72f0a26b9143f979122b0b7c6586c741ef"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13k1_p03.patch",
+        "strip": 1,
+        "sha256": "defabe487fa32ae8aa3f2bc7a4a833efb55825fd20401f645fbfb568e680b02e"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13k1_p04.patch",
+        "strip": 1,
+        "sha256": "cd71436b19858d32644993ebcbbbc4d38cd1c260ea071de466fd0e3e6150c67b"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13k1_p05.patch",
+        "strip": 2,
+        "sha256": "84249f873e6b22415a62377287c84cd7f76a5df77a5c8c22a2610f804db7ae3e"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13k1_p06.patch",
+        "strip": 1,
+        "sha256": "95a6b7b0ca30d1bb936b1935e564bf97d848f87f1d31b958a17c3a89c544d471"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13k1_p07.patch",
+        "strip": 2,
+        "sha256": "01e5e2ec7d4aa687e4386d28d306f3712392983b570fc1475c5b640440bc78bd"
+      }
+    ],
+    "backend": "dram_cpu_service",
+    "arm": "MC",
+    "model_family": "flash",
+    "record_verify_every": 0,
+    "size_defaults": {
+      "chunk": 32,
+      "deadline_s": 60,
+      "fold_epochs": 8,
+      "journal_bytes": 2147483648,
+      "lag_epochs": 128,
+      "log_bytes_rule": "MiB ceiling of the registered retained interval, at least four maximum steps. Long prompts reserve a full 128-epoch prefill interval.",
+      "metadata_bytes": 16777216,
+      "min_publish_cpus": 16,
+      "numa_reserve_bytes": 4294967296,
+      "poll_s": 0.01,
+      "tile_bytes": 67108864,
+      "tile_count": 2,
+      "workspace_bytes": 4294967296,
+      "workspace_bytes_rule": "eight times a 512 MiB bounded batch of complete four-rank epochs, scratch bank carried across batches"
+    },
+    "flags": {
+      "GHOSTSERVE_DSV4_PARITY_DRAM_FOLD_PARALLEL": "1",
+      "GHOSTSERVE_DSV4_PARITY_DRAM_NUMA_RECLAIM": "1"
+    },
+    "runtime_review": "the pin manifest of ${MENDSET_BUILDS}/v18rc10eh13k1 (7 patch(es) on the v18rc10eh12r15 pin)"
+  },
+  "v19d8ch13k1": {
+    "base": "v19d3",
+    "base_tree": "${MENDSET_BUILDS}/v19d8c",
+    "base_srt": "6882a1b7cf59d2d0",
+    "runtime": "v19d8ch13k1",
+    "tag": "D13K",
+    "srt": "cec8ab4126209d5f",
+    "patch": "harness/start/runtime/v19d8ch13k1.patch",
+    "patch_sha256": "475b6293498125995eeccb5e2e640f3305f8465dcff117b3b7fd705f11a41ff0",
+    "strip": 2,
+    "pin_patches": [
+      {
+        "path": "harness/start/runtime/v19d8ch13k1_p01.patch",
+        "strip": 2,
+        "sha256": "f58eb5a48049359ba3de8aaf07aca6d17f6a41ac3419f8d6e5ccad930dc238f9"
+      },
+      {
+        "path": "harness/start/runtime/v19d8ch13k1_p02.patch",
+        "strip": 1,
+        "sha256": "09e7f3fed82984485aba8bbb1a31b2abb17989d8da75687e3972187268081072"
+      },
+      {
+        "path": "harness/start/runtime/v19d8ch13k1_p03.patch",
+        "strip": 2,
+        "sha256": "78c07f903ef15f0ad4be87eebea68a5835a450720f7bcaf3d4e1cb996cef5999"
+      }
+    ],
+    "backend": "dram_cpu_service",
+    "arm": "MC",
+    "model_family": "dense",
+    "record_verify_every": 0,
+    "size_defaults": {
+      "Llama": {
+        "advance_budget_s": 30,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          72,
+          73,
+          144,
+          145,
+          216,
+          217
+        ],
+        "fold_budget_s": 8,
+        "log_mib": 32768,
+        "log_slots": 8064,
+        "max_unpublished_s": 96,
+        "publish_timeout_s": 45,
+        "qualification": "CPU service runtime. Effective launch cpuset chooses two service cores on each bank node.",
+        "retention_step_hz": 56,
+        "tile_bytes": 67108864,
+        "tile_count": 3,
+        "advance_max_epochs": 128,
+        "advance_max_bytes": 681836544
+      },
+      "Qwen": {
+        "advance_budget_s": 22,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          72,
+          73,
+          144,
+          145,
+          216,
+          217
+        ],
+        "fold_budget_s": 4,
+        "log_mib": 20480,
+        "log_slots": 11264,
+        "max_unpublished_s": 70,
+        "publish_timeout_s": 33,
+        "qualification": "CPU service runtime. Effective launch cpuset chooses two service cores on each bank node.",
+        "retention_step_hz": 157,
+        "tile_bytes": 67108864,
+        "tile_count": 3,
+        "advance_max_epochs": 128,
+        "advance_max_bytes": 207880192
+      },
+      "rule": "max_step_log_bytes = raw * step_tokens, max_unpublished_bytes = log_bytes - max_step_log_bytes, publish_trigger_bytes = max_step_log_bytes // 2, retained_steps = chunk_epochs + ceil(max_unpublished_s * retention_step_hz) + 2 <= log_slots",
+      "GLM": {
+        "advance_budget_s": 22,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          72,
+          73,
+          144,
+          145,
+          216,
+          217
+        ],
+        "fold_budget_s": 4,
+        "log_mib": 20480,
+        "log_slots": 11264,
+        "max_unpublished_s": 70,
+        "publish_timeout_s": 33,
+        "qualification": "CPU service runtime. Effective launch cpuset chooses two service cores on each bank node.",
+        "retention_step_hz": 157,
+        "tile_bytes": 67108864,
+        "tile_count": 3,
+        "advance_max_epochs": 128,
+        "advance_max_bytes": 396623872
+      }
+    },
+    "runtime_review": "the pin manifest of ${MENDSET_BUILDS}/v19d8ch13k1 (3 patch(es) on the v19d8c pin)"
+  },
+  "v18rc10eh13s1": {
+    "base": "v18rc9e5a",
+    "base_tree": "${MENDSET_BUILDS}/v18rc10eh12r15",
+    "base_srt": "6a4be28674bdbb39",
+    "runtime": "v18rc10eh13s1",
+    "tag": "F13S",
+    "srt": "0443678d1cff7789",
+    "patch": "harness/start/runtime/v18rc10eh13s1.patch",
+    "patch_sha256": "b9824e847ba79d0e37f69f569240b1068aff4c53ea84eb78772aa3ff9d39f7a5",
+    "strip": 2,
+    "pin_patches": [
+      {
+        "path": "harness/start/runtime/v18rc10eh13s1_p01.patch",
+        "strip": 2,
+        "sha256": "dec0af2038b14882ed534897aaaa41cffd995ee22e55cf1c15dadbfc2ead7f61"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13s1_p02.patch",
+        "strip": 1,
+        "sha256": "afe2353c5445df50877ff12e2ddb7c72f0a26b9143f979122b0b7c6586c741ef"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13s1_p03.patch",
+        "strip": 1,
+        "sha256": "defabe487fa32ae8aa3f2bc7a4a833efb55825fd20401f645fbfb568e680b02e"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13s1_p04.patch",
+        "strip": 1,
+        "sha256": "cd71436b19858d32644993ebcbbbc4d38cd1c260ea071de466fd0e3e6150c67b"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13s1_p05.patch",
+        "strip": 2,
+        "sha256": "84249f873e6b22415a62377287c84cd7f76a5df77a5c8c22a2610f804db7ae3e"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13s1_p06.patch",
+        "strip": 1,
+        "sha256": "95a6b7b0ca30d1bb936b1935e564bf97d848f87f1d31b958a17c3a89c544d471"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13s1_p07.patch",
+        "strip": 1,
+        "sha256": "4cc764167d68bf443426d48a2999173cfb9b2f80f6963130b66bb789be1cb2e4"
+      },
+      {
+        "path": "harness/start/runtime/v18rc10eh13s1_p08.patch",
+        "strip": 2,
+        "sha256": "2ddf9bef67f879ed5a6cd9edc8a1a7ef9e8e9baaa1223633e7ed789cdd95f66d"
+      }
+    ],
+    "backend": "dram_cpu_service",
+    "arm": "MC",
+    "model_family": "flash",
+    "record_verify_every": 0,
+    "size_defaults": {
+      "chunk": 32,
+      "deadline_s": 60,
+      "fold_epochs": 8,
+      "journal_bytes": 2147483648,
+      "lag_epochs": 128,
+      "log_bytes_rule": "MiB ceiling of the registered retained interval, at least four maximum steps. Long prompts reserve a full 128-epoch prefill interval.",
+      "metadata_bytes": 16777216,
+      "min_publish_cpus": 16,
+      "numa_reserve_bytes": 4294967296,
+      "poll_s": 0.01,
+      "tile_bytes": 67108864,
+      "tile_count": 2,
+      "workspace_bytes": 4294967296,
+      "workspace_bytes_rule": "eight times a 512 MiB bounded batch of complete four-rank epochs, scratch bank carried across batches"
+    },
+    "flags": {
+      "GHOSTSERVE_DSV4_PARITY_DRAM_FOLD_PARALLEL": "1",
+      "GHOSTSERVE_DSV4_PARITY_DRAM_NUMA_RECLAIM": "1"
+    },
+    "runtime_review": "the pin manifest of ${MENDSET_BUILDS}/v18rc10eh13s1 (8 patches on the v18rc10eh12r15 pin: the 7 c2 parts and survivor_keep.patch)"
+  },
+  "v19d8cgo1": {
+    "base": "v19d3",
+    "base_tree": "${MENDSET_BUILDS}/v19d8c",
+    "base_srt": "6882a1b7cf59d2d0",
+    "runtime": "v19d8cgo1",
+    "tag": "GO1",
+    "srt": "be29c67c7a3bbec1",
+    "patch": "harness/start/runtime/v19d8cgo1.patch",
+    "patch_sha256": "1385db922d7e68db6ce1a8edd0d7dc51cc8cbb4a1d25dc3d620b40dc27212667",
+    "strip": 2,
+    "pin_patches": [
+      {
+        "path": "harness/start/runtime/v19d8cgo1_p01.patch",
+        "strip": 2,
+        "sha256": "f58eb5a48049359ba3de8aaf07aca6d17f6a41ac3419f8d6e5ccad930dc238f9"
+      },
+      {
+        "path": "harness/start/runtime/v19d8cgo1_p02.patch",
+        "strip": 1,
+        "sha256": "09e7f3fed82984485aba8bbb1a31b2abb17989d8da75687e3972187268081072"
+      },
+      {
+        "path": "harness/start/runtime/v19d8cgo1_p03.patch",
+        "strip": 2,
+        "sha256": "7f459fc7a0de6b3c10b5871b32354f8382ef21de3e29c18bd52ea220583f7301"
+      }
+    ],
+    "backend": "dram_cpu_service",
+    "arm": "MC",
+    "model_family": "dense",
+    "record_verify_every": 0,
+    "size_defaults": {
+      "Llama": {
+        "advance_budget_s": 30,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          72,
+          73,
+          144,
+          145,
+          216,
+          217
+        ],
+        "fold_budget_s": 8,
+        "log_mib": 32768,
+        "log_slots": 8064,
+        "max_unpublished_s": 96,
+        "publish_timeout_s": 45,
+        "qualification": "CPU service runtime. Effective launch cpuset chooses two service cores on each bank node.",
+        "retention_step_hz": 56,
+        "tile_bytes": 67108864,
+        "tile_count": 3,
+        "advance_max_epochs": 128,
+        "advance_max_bytes": 681836544
+      },
+      "Qwen": {
+        "advance_budget_s": 22,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          72,
+          73,
+          144,
+          145,
+          216,
+          217
+        ],
+        "fold_budget_s": 4,
+        "log_mib": 20480,
+        "log_slots": 11264,
+        "max_unpublished_s": 70,
+        "publish_timeout_s": 33,
+        "qualification": "CPU service runtime. Effective launch cpuset chooses two service cores on each bank node.",
+        "retention_step_hz": 157,
+        "tile_bytes": 67108864,
+        "tile_count": 3,
+        "advance_max_epochs": 128,
+        "advance_max_bytes": 207880192
+      },
+      "rule": "max_step_log_bytes = raw * step_tokens, max_unpublished_bytes = log_bytes - max_step_log_bytes, publish_trigger_bytes = max_step_log_bytes // 2, retained_steps = chunk_epochs + ceil(max_unpublished_s * retention_step_hz) + 2 <= log_slots",
+      "GLM": {
+        "advance_budget_s": 22,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          72,
+          73,
+          144,
+          145,
+          216,
+          217
+        ],
+        "fold_budget_s": 4,
+        "log_mib": 20480,
+        "log_slots": 11264,
+        "max_unpublished_s": 70,
+        "publish_timeout_s": 33,
+        "qualification": "CPU service runtime. Effective launch cpuset chooses two service cores on each bank node.",
+        "retention_step_hz": 157,
+        "tile_bytes": 67108864,
+        "tile_count": 3,
+        "advance_max_epochs": 128,
+        "advance_max_bytes": 396623872
+      }
+    },
+    "runtime_review": "the pin manifest of ${MENDSET_BUILDS}/v19d8ch13c1 (2 patch(es) on the v19d8c pin)"
+  },
+  "v19d8cgo1pc1": {
+    "base": "v19d3",
+    "base_tree": "${MENDSET_BUILDS}/v19d8c",
+    "base_srt": "6882a1b7cf59d2d0",
+    "runtime": "v19d8cgo1pc1",
+    "tag": "PC1",
+    "srt": "c9fe628bd5a6bd38",
+    "patch": "harness/start/runtime/v19d8cgo1pc1.patch",
+    "patch_sha256": "10c276c3d671234437acd7e5556b070c00f26e79033936567ea41a80df44031f",
+    "strip": 2,
+    "pin_patches": [
+      {
+        "path": "harness/start/runtime/v19d8cgo1pc1_p01.patch",
+        "strip": 2,
+        "sha256": "f58eb5a48049359ba3de8aaf07aca6d17f6a41ac3419f8d6e5ccad930dc238f9"
+      },
+      {
+        "path": "harness/start/runtime/v19d8cgo1pc1_p02.patch",
+        "strip": 1,
+        "sha256": "09e7f3fed82984485aba8bbb1a31b2abb17989d8da75687e3972187268081072"
+      },
+      {
+        "path": "harness/start/runtime/v19d8cgo1pc1_p03.patch",
+        "strip": 2,
+        "sha256": "7f459fc7a0de6b3c10b5871b32354f8382ef21de3e29c18bd52ea220583f7301"
+      },
+      {
+        "path": "harness/start/runtime/v19d8cgo1pc1_p04.patch",
+        "strip": 2,
+        "sha256": "38dd47dde8a247fdc05cd824c90dece64db182a354be0d3fd8b8cd429acc0517"
+      }
+    ],
+    "backend": "dram_cpu_service",
+    "arm": "MC",
+    "model_family": "dense",
+    "record_verify_every": 0,
+    "size_defaults": {
+      "Llama": {
+        "advance_budget_s": 30,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          72,
+          73,
+          144,
+          145,
+          216,
+          217
+        ],
+        "fold_budget_s": 8,
+        "log_mib": 32768,
+        "log_slots": 8064,
+        "max_unpublished_s": 96,
+        "publish_timeout_s": 45,
+        "qualification": "CPU service runtime. Effective launch cpuset chooses two service cores on each bank node.",
+        "retention_step_hz": 56,
+        "tile_bytes": 67108864,
+        "tile_count": 3,
+        "advance_max_epochs": 128,
+        "advance_max_bytes": 681836544
+      },
+      "Qwen": {
+        "advance_budget_s": 22,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          72,
+          73,
+          144,
+          145,
+          216,
+          217
+        ],
+        "fold_budget_s": 4,
+        "log_mib": 20480,
+        "log_slots": 11264,
+        "max_unpublished_s": 70,
+        "publish_timeout_s": 33,
+        "qualification": "CPU service runtime. Effective launch cpuset chooses two service cores on each bank node.",
+        "retention_step_hz": 157,
+        "tile_bytes": 67108864,
+        "tile_count": 3,
+        "advance_max_epochs": 128,
+        "advance_max_bytes": 207880192
+      },
+      "rule": "max_step_log_bytes = raw * step_tokens, max_unpublished_bytes = log_bytes - max_step_log_bytes, publish_trigger_bytes = max_step_log_bytes // 2, retained_steps = chunk_epochs + ceil(max_unpublished_s * retention_step_hz) + 2 <= log_slots",
+      "GLM": {
+        "advance_budget_s": 22,
+        "chunk_epochs": 128,
+        "clone_bytes": 67108864,
+        "cpu_set": [
+          0,
+          1,
+          72,
+          73,
+          144,
+          145,
+          216,
+          217
+        ],
+        "fold_budget_s": 4,
+        "log_mib": 20480,
+        "log_slots": 11264,
+        "max_unpublished_s": 70,
+        "publish_timeout_s": 33,
+        "qualification": "CPU service runtime. Effective launch cpuset chooses two service cores on each bank node.",
+        "retention_step_hz": 157,
+        "tile_bytes": 67108864,
+        "tile_count": 3,
+        "advance_max_epochs": 128,
+        "advance_max_bytes": 396623872
+      }
+    },
+    "runtime_review": "the pin manifest of ${MENDSET_BUILDS}/v19d8cgo1pc1 (the GO1 patches p01 to p03 and the pool check p04 on the v19d8c pin)"
+  }
+}

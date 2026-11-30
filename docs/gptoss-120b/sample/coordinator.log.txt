@@ -1,0 +1,1 @@
+[coordinator] [E22_HB] DEATH VERDICT gen=1 dead_cp_rank=2 dead_tp_rank=2 role=active phase=1 detect_ms=1824

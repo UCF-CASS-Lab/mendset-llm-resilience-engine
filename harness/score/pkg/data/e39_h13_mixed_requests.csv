@@ -1,0 +1,1 @@
+model,dataset,load,context,arm,draw_id,hold,build,pin_srt,draw_verdict,request,kind,long,phase_at_stop,prompt_tokens,tokens_at_stop,committed_at_stop,tokens_restored,tokens_recomputed,ttft_s,pause_s,stop_to_256th_token_s,resumed,ttft_minus_twin_s,committed_source,source,basis

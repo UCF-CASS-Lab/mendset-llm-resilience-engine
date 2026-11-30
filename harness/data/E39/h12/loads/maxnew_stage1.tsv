@@ -1,0 +1,7 @@
+model	band	band_floor	band_top_capped	band_top	max_new	copy_bound_s	bound_source	rate_tok_s	rate_context	rate_flag	charge	anchor_reserve
+fl	1M	786432	973233	1048576	24576	158.5	Flash copy bound	88.01	520192		511	50256
+fl	512K	393216	655360	655360	16384	99.0	Flash copy bound	89.2	258048		511	33872
+q30	1M	786432	958169	1048576	45056	242.3	provisional, Flash tier rate scaled by bytes per writer	122.87	491520		127	45224
+q30	512K	393216	655360	655360	36864	151.4	provisional, Flash tier rate scaled by bytes per writer	160.88	237568		127	37032
+gr	1M	786432	286425	327680	20480	252.7	provisional, Flash tier rate scaled by bytes per writer	48.88	307200		127	20648
+gr	512K	393216	286425	655360	20480	252.7	provisional, Flash tier rate scaled by bytes per writer	48.88	307200		127	20648

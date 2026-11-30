@@ -1,0 +1,27 @@
+{
+  "build": "v19d3",
+  "pin": "${MENDSET_BUILDS}/v19d3",
+  "srt": "c253136e60fe8115",
+  "base_pin": "${MENDSET_BUILDS}/v19d2b",
+  "base_srt": "5a7d1c1cae9a0332",
+  "patches": [
+    {
+      "path": "harness/data/E39/h9/e5d2/v19d3_r2.patch",
+      "sha256": "fc5c34990a6636c987b055e2e16991546c80055b3439b964b7682433a49c11fa",
+      "source": "not shipped"
+    },
+    {
+      "path": "harness/data/E39/h9/e5d2/v19d3_recap.patch",
+      "sha256": "dd3f87d0119bc8eff019dfb2e3def6cef4e8dabd13f34db6e24536a29244e21f",
+      "source": "not shipped"
+    }
+  ],
+  "srt_after_patch1": "270264c14418ee2a",
+  "flags": [
+    "GHOSTSERVE_DSV4_DEFER_FINISH",
+    "GHOSTSERVE_DSV4_SURVIVOR_EXTEND_ROLLBACK",
+    "GHOSTSERVE_DSV4_RECAPTURE_PARALLEL_SHA"
+  ],
+  "evidence_class": "DEV",
+  "ruling": "a registered cell of the paper's runs"
+}

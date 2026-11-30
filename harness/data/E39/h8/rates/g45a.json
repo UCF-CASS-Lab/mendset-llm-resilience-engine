@@ -1,0 +1,34 @@
+{
+  "schema": "e39.h8.capacity_rates.v1",
+  "model": "zai-org/GLM-4.5-Air",
+  "arm": "C0",
+  "workload": "sharegpt",
+  "capacity_req_s": 8.798753865278897,
+  "n": 1,
+  "host": "node",
+  "case_key": "sharegpt_tp|zai-org/GLM-4.5-Air|c253136e60fe8115|C0|topology=g45a_c0_full_v19d3|kv=589824|tier=none|nofault|9ca467499ff805f7fd83074fade7381498f185b91728e752f612578b665b71c0|f2107fb6267ebf64bf2f71be3973d3787e3d2343b6d55793f940a0a193f153ff|client=e6c2c841c1065a19ddfe932ba85818630f41dc0a034e6ce5cd8977cf064ea629",
+  "rates": {
+    "low": "2.199688",
+    "medium": "4.399377",
+    "high": "6.599065"
+  },
+  "source": [
+    {
+      "path": "${MENDSET_ROOT}/runs/drills/drill_V18_H9G45CAPC0D3_07/backend/C0/capacity/CR-CAP_sharegpt_tp_r1",
+      "rate": 8.798753865278897,
+      "case_key": "sharegpt_tp|zai-org/GLM-4.5-Air|c253136e60fe8115|C0|topology=g45a_c0_full_v19d3|kv=589824|tier=none|nofault|9ca467499ff805f7fd83074fade7381498f185b91728e752f612578b665b71c0|f2107fb6267ebf64bf2f71be3973d3787e3d2343b6d55793f940a0a193f153ff|client=e6c2c841c1065a19ddfe932ba85818630f41dc0a034e6ce5cd8977cf064ea629",
+      "host": "node",
+      "start_epoch": 1792348275.1953971,
+      "sha256": {
+        "${MENDSET_ROOT}/runs/drills/drill_V18_H9G45CAPC0D3_07/backend/C0/capacity/CR-CAP_sharegpt_tp_r1/cap.START": "eba75e6db71ce89e3bb16f67c90f0ef6730b39026ca24c0a2d499d51a4707cab",
+        "${MENDSET_ROOT}/runs/drills/drill_V18_H9G45CAPC0D3_07/backend/C0/capacity/CR-CAP_sharegpt_tp_r1/cap.DONE": "46737b1398a06bffff67e780eed015581b2831e586ec3405f2e37bcf9082085d",
+        "${MENDSET_ROOT}/runs/drills/drill_V18_H9G45CAPC0D3_07/backend/C0/capacity/CR-CAP_sharegpt_tp_r1/CR-CAP_sharegpt_tp_r1.jsonl": "0667af7a1431c013c5cb55715f89a9c2f61b40d38f3dfc12a4198e6053949d09",
+        "${MENDSET_ROOT}/runs/drills/drill_V18_H9G45CAPC0D3_07/backend/C0/capacity/CR-CAP_sharegpt_tp_r1/CR-CAP_sharegpt_tp_r1.expected.json": "c4080d69219ab3ee3debea44341455923fc58157c766c2e57b9b86913133a4cc"
+      }
+    }
+  ],
+  "measured": true,
+  "model_key": "g45a",
+  "serving_recipe_sha256": "6a0937beaf761e7d1e616591d4f8c467f3fff864a87d65353678e99a72195b12",
+  "config_sha256": "9ca467499ff805f7fd83074fade7381498f185b91728e752f612578b665b71c0"
+}

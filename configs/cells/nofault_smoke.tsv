@@ -1,0 +1,4 @@
+cell_id	model	kind	script	arguments	draw_of_record	measured_minutes	minutes_source
+11	DeepSeek-V4-Flash	nf_pair	harness/nofault/nf_pair.sh	FL.AX1MM.NF.F13PH15 02	V18_H15FLAX1MMNFMF13P_02 + V18_H15FLAX1MMNFC0F13P_02	24.1	record pair: queue start to final verdict of the later arm, C0 start offset 24 s, plus the receipt (under 1 min, not timed)
+12	Qwen3-30B-A3B-Instruct-2507	nf_pair	harness/nofault/nf_pair.sh	Q30.AX1MONE.NF.D13CH15 01	V18_H15Q30AX1MONENFMD13C_01 + V18_H15Q30AX1MONENFC0D13C_01	29.6	record pair: queue start to final verdict of the later arm, C0 start offset 104 s, plus the receipt (under 1 min, not timed)
+14	none	mbench_two	harness/mbench/mbench_two.sh	two	bw_probe two_<node>_<node>	0.5	record steps: 22 s and 32 s

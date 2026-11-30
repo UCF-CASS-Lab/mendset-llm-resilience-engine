@@ -1,0 +1,60 @@
+{
+  "schema": "e39.b4_cell.v1",
+  "cell": "Q30.LB1MONE.B4FMX.E",
+  "method": "B4F",
+  "topology": "configs/baseline_qwen30b_b4f_c0.json",
+  "topology_sha256": "@TOPOLOGY_SHA256@",
+  "build": "v18e",
+  "srt": "c1952b23ddf667e0",
+  "launch_env": {
+    "PYTHONPATH": "@MENDSET_BUILDS@/v18e/python:@MENDSET_ROOT@/harness/baseline/tier",
+    "NCCL_DEBUG": "INFO"
+  },
+  "seed": 3366532,
+  "traffic_seed": 1,
+  "slot": 1,
+  "stop_rank": 2,
+  "at_token": 64,
+  "max_new": 45056,
+  "headroom": 256,
+  "prompt_repeat": 0,
+  "workload": "agentx",
+  "duration_s": 1440,
+  "warmup_s": 300,
+  "ranks": [
+    0
+  ],
+  "stop_window": {
+    "profile": "Q3M.long",
+    "peak_decode_tok_s": 190.99708561575903,
+    "source": "record draw draw_V18_H8Q3MC128B4_01 streams.json",
+    "source_sha256": "55acae26b27c9cfd913cd58b45e1c19ed183553495cee74be227ca133de0e1d2",
+    "decode_tok_s": 240,
+    "selection_s": 1.5,
+    "minimum_max_new": 6063
+  },
+  "timeout_s": 1800,
+  "point": "LB",
+  "agentx_client": "harness/lib/h11_longload.py",
+  "load": "lb11:1",
+  "subset": "harness/data/E39/h12/loads/lb_q30_1m.json",
+  "registered": "harness/data/E39/h12/loads/REGISTERED.sha256",
+  "agentx_client_sha256": "@AGENTX_CLIENT_SHA256@",
+  "long_min_tokens": 786432,
+  "reroute": "full",
+  "matched_lane": "Q",
+  "b4f": {
+    "provider": "e39tier",
+    "needed_bytes": 87537783406,
+    "needed_rule": "865357 tokens in flight at the stop on the stopped instance x 101158 B per token (all four TP ranks) = 87537783406 B (stop_tokens.json Q30.LB.1M.ONE)"
+  },
+  "mixed": {
+    "schema": "e39.b4fmx.mixed.v1",
+    "selector": "mixed:401408",
+    "committed_tokens": 401408,
+    "fraction_max": 0.8,
+    "prefill_tok_s": 6816.918,
+    "prefill_source": "record draw_V18_H13Q30LB1MONEB4FEH13_02/streams.json stream 0: 806483 prompt tokens, A send to first token 215.884 s, no anchor in flight; rate to the target (MIXB4FRV R1): draw_V18_H13Q30LB1MONEB4FEH13_02 chain: 401408 committed at age 58.9 s (lead 2.9 s)",
+    "traffic_after_s": 20
+  }
+}

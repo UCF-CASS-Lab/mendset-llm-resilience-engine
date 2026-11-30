@@ -1,0 +1,36 @@
+{
+  "case": "AGX_FLB3",
+  "case_index": 34,
+  "control": "none",
+  "flags": "admit",
+  "params_sha256": "163a2b6cc1e2d8702aa51ed61a8365ecd8d6593402b05ef8f0d27cb26d6c3db1",
+  "ranks": [
+    1,
+    2,
+    3
+  ],
+  "schema": "e39.random_stop_plan.v2",
+  "seed": "3366532",
+  "slots": [
+    {
+      "rank": 2,
+      "slot": 1,
+      "stop_token": 577
+    },
+    {
+      "rank": 3,
+      "slot": 2,
+      "stop_token": 387
+    },
+    {
+      "rank": 1,
+      "slot": 3,
+      "stop_token": 285
+    }
+  ],
+  "stop_tokens": [
+    200,
+    700
+  ],
+  "tp": 4
+}

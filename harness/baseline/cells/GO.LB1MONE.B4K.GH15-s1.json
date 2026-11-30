@@ -1,0 +1,46 @@
+{
+  "schema": "e39.b4_cell.v1",
+  "cell": "GO.LB1MONE.B4K.G",
+  "method": "B4K",
+  "topology": "configs/baseline_gptoss_b4k_c0.json",
+  "topology_sha256": "@TOPOLOGY_SHA256@",
+  "build": "v19d8cgo1",
+  "srt": "be29c67c7a3bbec1",
+  "launch_env": {
+    "PYTHONPATH": "@MENDSET_BUILDS@/v19d8cgo1/python",
+    "NCCL_DEBUG": "INFO"
+  },
+  "seed": 3366532,
+  "traffic_seed": 1,
+  "slot": 1,
+  "stop_rank": 2,
+  "at_token": 1024,
+  "max_new": 2048,
+  "headroom": 256,
+  "prompt_repeat": 0,
+  "workload": "agentx",
+  "duration_s": 1800,
+  "warmup_s": 300,
+  "ranks": [
+    0
+  ],
+  "stop_window": {
+    "profile": "GO.long",
+    "peak_decode_tok_s": 9.3524,
+    "source": "record draw arm bringup.json",
+    "source_sha256": "a4c3ba271e4148bdcd285e8483badbc7edb00f7257edefeb12205af6b185053a",
+    "decode_tok_s": 30,
+    "selection_s": 1.5,
+    "minimum_max_new": 1670
+  },
+  "timeout_s": 3553,
+  "point": "LB",
+  "agentx_client": "harness/lib/h11_longload.py",
+  "load": "lb11:1",
+  "subset": "harness/data/E39/h15/loads/lb_goss_1m_r1.json",
+  "registered": "harness/data/E39/h15/loads/REGISTERED_goss_r1.sha256",
+  "agentx_client_sha256": "@AGENTX_CLIENT_SHA256@",
+  "long_min_tokens": 786432,
+  "reroute": "full",
+  "matched_lane": "Q"
+}

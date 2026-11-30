@@ -1,0 +1,63 @@
+{
+  "schema": "e39.b4_cell.v1",
+  "cell": "FL.AX1ML.B4FMX.R9",
+  "method": "B4F",
+  "topology": "configs/baseline_flash_b4f_c0.json",
+  "topology_sha256": "@TOPOLOGY_SHA256@",
+  "build": "v18rc9e5a",
+  "srt": "24e827689fd775b4",
+  "launch_env": {
+    "PYTHONPATH": "@MENDSET_BUILDS@/v18rc9/python:@MENDSET_ROOT@/harness/baseline/tier",
+    "NCCL_DEBUG": "INFO"
+  },
+  "seed": 3366532,
+  "traffic_seed": 1,
+  "slot": 1,
+  "stop_rank": 3,
+  "at_token": 64,
+  "max_new": 24576,
+  "headroom": 256,
+  "prompt_repeat": 0,
+  "workload": "agentx",
+  "duration_s": 1440,
+  "warmup_s": 300,
+  "ranks": [
+    0,
+    1,
+    2,
+    3,
+    3
+  ],
+  "stop_window": {
+    "profile": "FL.long",
+    "peak_decode_tok_s": 109.62152735290589,
+    "source": "record draw draw_V18_H8FLC32B4_01 streams.json",
+    "source_sha256": "53756c2e3079f444ba00861ad9c87933d8dcceb4155acbc05fc4e9fe90e8afb1",
+    "decode_tok_s": 140,
+    "selection_s": 1.5,
+    "minimum_max_new": 2648
+  },
+  "point": "AXL",
+  "agentx_client": "harness/lib/h11_longload.py",
+  "load": "ax11:1",
+  "subset": "harness/data/E39/h12/loads/ax_fl_1m_r1.json",
+  "registered": "harness/data/E39/h12/loads/REGISTERED.sha256",
+  "agentx_client_sha256": "@AGENTX_CLIENT_SHA256@",
+  "long_min_tokens": 786432,
+  "reroute": "full",
+  "matched_lane": "G",
+  "b4f": {
+    "provider": "e39tier",
+    "needed_bytes": 24698649600,
+    "needed_rule": "825600 tokens in flight at the stop on the stopped rank x 7479 B per token x 4 ranks = 24698649600 B (stop_tokens.json FL.AX.1M.L)"
+  },
+  "mixed": {
+    "schema": "e39.b4fmx.mixed.v1",
+    "selector": "mixed:393216",
+    "committed_tokens": 393216,
+    "fraction_max": 0.8,
+    "prefill_tok_s": 7825.593,
+    "prefill_source": "record draw_V18_H13FLAX1MLB4FR9H13_01/streams.json stream 0: 787648 prompt tokens, A send to first token 131.247 s, no anchor in flight; rate to the target (MIXB4FRV R1): draw_V18_H13FLAX1MLB4FR9H13_01 chain: 393216 committed at age 50.2 s (lead 5.2 s)",
+    "traffic_after_s": 20
+  }
+}

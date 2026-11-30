@@ -1,0 +1,24 @@
+{
+ "GO.AX.512K.ONE": {
+  "band": "512K",
+  "basis": "GO.AX.512K.ONE: the stop point rule of GO.AX.1M.ONE on the 512K subset. Stop token 1024 on rank 2, anchor max_new 2048 (1024 resumed tokens), the subset harness/data/E39/h15/loads/ax_goss_512k_r1.json (input band 393216 to 655360 of the registered Qwen3-30B 512K ONE subsets, 4096 output tokens per turn, the r1 refit). At 512K a background turn prefills in about 139 s to 231 s (394304 to 655360 tokens at the measured 2836.2 tokens/s of the bring-up V18_H15GOSYN1MBRUP_02), so its prefill ends before the anchor arrives at 300 s and the anchor decodes in one batch with the background turn's decode, as in the 1M case.",
+  "dataset": "agentx",
+  "level": "ONE",
+  "max_new": 2048,
+  "model": "GO",
+  "subset": "harness/data/E39/h15/loads/ax_goss_512k_r1.json",
+  "stop_rank": 2,
+  "stop_token": 1024
+ },
+ "GO.LB.512K.ONE": {
+  "band": "512K",
+  "basis": "GO.LB.512K.ONE: the stop point rule of GO.LB.1M.ONE on the 512K subset. Stop token 1024 on rank 2, anchor max_new 2048 (1024 resumed tokens), the subset harness/data/E39/h15/loads/lb_goss_512k_r1.json (input band 393216 to 655360 of the registered Qwen3-30B 512K ONE subsets, the gpt-oss LongBench v2 ids lbv2_goss512k_h15.u32, 4096 output tokens per item, the r1 refit). At 512K a background item prefills in about 141 s to 231 s (399564 to 654388 tokens at the measured 2836.2 tokens/s of the bring-up V18_H15GOSYN1MBRUP_02), so its prefill ends before the anchor arrives at 300 s and the anchor decodes in one batch with the background item's decode, as in the 1M case.",
+  "dataset": "longbench",
+  "level": "ONE",
+  "max_new": 2048,
+  "model": "GO",
+  "subset": "harness/data/E39/h15/loads/lb_goss_512k_r1.json",
+  "stop_rank": 2,
+  "stop_token": 1024
+ }
+}

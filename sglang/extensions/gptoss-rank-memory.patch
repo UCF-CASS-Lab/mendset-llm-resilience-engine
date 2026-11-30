@@ -1,0 +1,155 @@
+--- a/sglang/srt/managers/dsv4_failover.py
++++ b/sglang/srt/managers/dsv4_failover.py
+@@ -3153,6 +3153,9 @@
+             logger.error(f"[E39_PARITY] fold epoch={epoch} failed: {e!r} — parking fail-closed")
+             _e37_park(scheduler, f"parity fold epoch={epoch}: {e!r}")
+             return
++    if e39 and os.environ.get("MENDSET_RANK_MEMORY_DIR"):
++        from ghostserve.committed_memory import capture
++        capture(scheduler, epoch)
+     # Release: tokens of epoch E may now reach the detokenizer/client.
+     with cost_region(scheduler, epoch, "token_gate_release"):
+         gate = scheduler._e37_token_gate
+--- a/sglang/srt/managers/dsv4_reform.py
++++ b/sglang/srt/managers/dsv4_reform.py
+@@ -1910,7 +1910,12 @@
+ 
+             _wkeys.append(f"{K_PARK}:{gen}")  # any member's park inside the window also ends the wait
+         try:
+-            if dram_on:
++            from ghostserve.committed_memory import choose_exchange
++            if choose_exchange(scheduler, hb, fence, gen, int(missing_rank), tag, target_epoch,
++                               role, records, _e39_fenced_wait):
++                stats = {"records": len(records), "bytes": 0, "seconds": 0.0}
++                logger.info("[MENDSET] restored committed local KV epoch=%s", target_epoch)
++            elif dram_on:
+                 stats = dp.rebuild_exchange(
+                     records, pynccl, tag, int(missing_rank), keeper, tp, parity_images=images,
+                     sync_fn=_e39_bounded_waiter(hb, gen, _wkeys, "parity rebuild exchange",
+@@ -2702,6 +2707,9 @@
+         return
+     if _e39_h17_radix_park(scheduler):
+         return
++    scheduler._mendset_idle_pool_pending = os.environ.get("MENDSET_VERIFY_IDLE_POOL") == "1"
++    if role == "spare":
++        hb.update_meta({"role": "active", "promoted": True, "parked_ready": False, "tp_rank": tag})
+     scheduler._engine_paused = False
+     if os.environ.get("GHOSTSERVE_DSV4_COMMIT_OVERLAP") == "1":
+         scheduler.enable_overlap = False
+@@ -3250,7 +3258,15 @@
+         _e39_mark(scheduler, "rollback_done", gen, marker_epoch=getattr(scheduler, "_e37_epoch", None))
+ 
+         try:
++            discarded = None
++            if (os.environ.get("GHOSTSERVE_DENSE_TP") == "1"
++                    and scheduler.token_to_kv_pool_allocator.page_size == 1):
++                from ghostserve.radix_recovery import discarded_cache_slots
++                discarded = discarded_cache_slots(scheduler)
+             _e39_reset_radix(scheduler)
++            if discarded is not None:
++                scheduler.token_to_kv_pool_allocator.free(discarded)
++                logger.info("[MENDSET] reclaimed cache-only slots=%s", discarded.numel())
+         except Exception as e:  # noqa: BLE001
+             if _e39_dense_flush_park(scheduler, e):
+                 return
+--- a/sglang/srt/model_executor/model_runner.py
++++ b/sglang/srt/model_executor/model_runner.py
+@@ -585,6 +585,9 @@
+         self.init_token_oracle()
+         self.sampler = create_sampler()
+         self.load_model()
++        if os.environ.get("MENDSET_WEIGHT_OWNER_DIR"):
++            from ghostserve.committed_memory import bind_norm
++            bind_norm(self)
+         prepare_moe_topk(
+             model=self.model,
+             model_config=self.model_config,
+--- a/sglang/srt/managers/scheduler.py
++++ b/sglang/srt/managers/scheduler.py
+@@ -3790,6 +3790,14 @@
+             if has_leak:
+                 self.invariant_checker._report_leak("pool", "\n".join(messages))
+             self.invariant_checker._check_req_pool()
++            if getattr(self, "_mendset_idle_pool_pending", False):
++                alloc = self.token_to_kv_pool_allocator
++                free = torch.cat((alloc.free_pages, alloc.release_pages))
++                if (not has_leak and free.numel() == alloc.size
++                        and torch.equal(free.sort().values, torch.arange(
++                            1, alloc.size + 1, device=free.device, dtype=free.dtype))):
++                    self._mendset_idle_pool_pending = False
++                    logger.info("[MENDSET_IDLE_POOL] rank=%s verified_slots=%s", self.ps.tp_rank, alloc.size)
+ 
+         # tree cache sanity check
+         self.invariant_checker._check_tree_cache()
+@@ -4144,6 +4152,16 @@
+     def save_sharded_model(self, **kwargs):
+         self.weight_updater.save_sharded_model(kwargs)
+ 
++    def mendset_crossnode(self, action, tokens):
++        from harness.drill.rank_memory.crossnode import rank_operation
++        rank_operation(self, action, tokens)
++
++    def mendset_verify_kv_sample(self):
++        if os.environ.get("MENDSET_KV_DRILL") != "1":
++            raise RuntimeError("KV sample drill disabled")
++        from harness.drill.rank_memory.check_kv import run
++        run(self)
++
+     def handle_rpc_request(self, recv_req: RpcReqInput):
+         # Handle RPC requests
+         logger.info(
+--- a/sglang/srt/managers/dense_tp_control.py
++++ b/sglang/srt/managers/dense_tp_control.py
+@@ -143,6 +143,9 @@
+         ("dense_adopt: GHOSTSERVE_DSV4_DP_RESUME=1 needs GHOSTSERVE_DSV4_DP_ADOPT=1 (a spare without the shared "
+          "batch would run a different batch from the survivors)",
+          env("GHOSTSERVE_DSV4_DP_RESUME") != "1" or env("GHOSTSERVE_DSV4_DP_ADOPT") == "1"),
++        ("dense_reform_collectives: FlashInfer allreduce fusion must be off; its workspace is tied "
++         "to the launch ranks (use --enforce-disable-flashinfer-allreduce-fusion)",
++         getattr(sa, "flashinfer_allreduce_fusion_backend", None) is None),
+         ("dense_fused_kv_off: the fused KV write in the rotary kernel is off (every KV write reaches set_kv_buffer)",
+          fused_off),
+         ("dense_attention_backend: --attention-backend flashinfer, or triton with GHOSTSERVE_DENSE_TP_TRITON_ATTN=1 and "
+--- a/sglang/srt/arg_groups/overrides.py
++++ b/sglang/srt/arg_groups/overrides.py
+@@ -31,6 +31,7 @@
+ 
+ import dataclasses
+ import logging
++import os
+ from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple
+ 
+ from sglang.srt.arg_groups.arg_utils import resolvable_fields
+@@ -1562,6 +1563,10 @@
+ def _enforce_disable_allreduce_fusion(view: Any) -> dict:
+     """Slot pass right after the auto-enable: the user's enforce-disable
+     switch wins over every model-specific adjustment."""
++    if os.environ.get("GHOSTSERVE_E37") == "1" and os.environ.get("GHOSTSERVE_DENSE_TP") == "1":
++        # This workspace cannot follow a rank into a newly formed communicator.
++        logger.info("Disabling FlashInfer allreduce fusion for dense TP rank recovery")
++        return {"flashinfer_allreduce_fusion_backend": None}
+     if view.enforce_disable_flashinfer_allreduce_fusion:
+         logger.info(
+             "FlashInfer allreduce fusion is forcibly disabled "
+--- a/sglang/srt/distributed/device_communicators/triton_symm_mem_ag.py
++++ b/sglang/srt/distributed/device_communicators/triton_symm_mem_ag.py
+@@ -7,6 +7,7 @@
+ """
+ 
+ import logging
++import os
+ from dataclasses import dataclass
+ from typing import Any
+ 
+@@ -460,6 +461,11 @@
+     ):
+         self._max_tokens = int(max_tokens)
+         self._skip_entry_sync = skip_entry_sync
++        if enabled and os.getenv("GHOSTSERVE_E37") == "1" and os.getenv("GHOSTSERVE_DENSE_TP") == "1":
++            # Multicast barriers retain the original peer set across graph replays.
++            # The NCCL fallback uses the TP communicator installed during recovery.
++            logger.info("Using recoverable TP all-gather in place of launch-rank multicast")
++            enabled = False
+         # None => always NCCL; _UNINIT => build on first eager call.
+         self._state = self._UNINIT if enabled else None
+         if self._state is self._UNINIT:

@@ -1,0 +1,46 @@
+{
+ "case": "DEV_Q3MOE_T1B3",
+ "case_index": 21,
+ "control": "none",
+ "flags": "off",
+ "params_sha256": "f8a690c3c8d1bba13115df02d37360d13dc89b2f1128874f0c03db0f7b2c38ce",
+ "ranks": [
+  1,
+  2,
+  3
+ ],
+ "schema": "e39.random_stop_plan.v2",
+ "seed": "3366532",
+ "slots": [
+  {
+   "rank": 1,
+   "slot": 1,
+   "stop_token": 662
+  },
+  {
+   "rank": 2,
+   "slot": 2,
+   "stop_token": 581
+  },
+  {
+   "rank": 3,
+   "slot": 3,
+   "stop_token": 444
+  },
+  {
+   "rank": 1,
+   "slot": 4,
+   "stop_token": 200
+  },
+  {
+   "rank": 2,
+   "slot": 5,
+   "stop_token": 618
+  }
+ ],
+ "stop_tokens": [
+  200,
+  700
+ ],
+ "tp": 4
+}

@@ -1,0 +1,12 @@
+/work/
+/runs
+/runs.retired
+/datasets/
+/models/
+/fonts/
+/paper_out/
+/.venv-fig/
+/run_cells.log
+/harness/site.env
+__pycache__/
+*.pyc

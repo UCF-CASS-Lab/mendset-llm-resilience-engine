@@ -1,0 +1,39 @@
+{
+  "schema": "e39.h8.capacity_rates.v1",
+  "model": "meta-llama/Llama-3.1-70B-Instruct",
+  "arm": "C0",
+  "workload": "sharegpt",
+  "capacity_req_s": 10.29304395009258,
+  "n": 1,
+  "host": "node",
+  "case_key": "sharegpt_tp|meta-llama/Llama-3.1-70B-Instruct|c1952b23ddf667e0|C0|topology=h8_l70b_v18e_unarmed_graphs_1node|kv=131072|tier=none|nofault|a596b73ecaada49a862cf1c39cd5fe5bc91138d4b617fe016eb9910d77531ba1|1e641c0723c7d556bd505844bfd2f8e7c9b23f59be4009e0b6d7e708b6129858|client=90c8f53df254f1c8cf9aa9acd77248fea493bddec5398c5100877ff2dd30138f",
+  "rates": {
+    "low": "2.573261",
+    "medium": "5.146522",
+    "high": "7.719783"
+  },
+  "source": [
+    {
+      "path": "${MENDSET_ROOT}/runs/drills/drill_V18_H8L70CAPC0_01_h8e5r2/backend/C0/capacity/CR-CAP_sharegpt_tp_r1",
+      "rate": 10.29304395009258,
+      "case_key": "sharegpt_tp|meta-llama/Llama-3.1-70B-Instruct|c1952b23ddf667e0|C0|topology=h8_l70b_v18e_unarmed_graphs_1node|kv=131072|tier=none|nofault|a596b73ecaada49a862cf1c39cd5fe5bc91138d4b617fe016eb9910d77531ba1|1e641c0723c7d556bd505844bfd2f8e7c9b23f59be4009e0b6d7e708b6129858|client=90c8f53df254f1c8cf9aa9acd77248fea493bddec5398c5100877ff2dd30138f",
+      "host": "node",
+      "start_epoch": 1791968902.4413195,
+      "sha256": {
+        "${MENDSET_ROOT}/runs/drills/drill_V18_H8L70CAPC0_01_h8e5r2/backend/C0/capacity/CR-CAP_sharegpt_tp_r1/cap.START": "e83024f7582347968737138d33a452dfddaf1578abd2bb4cfd15c9f08e374fa6",
+        "${MENDSET_ROOT}/runs/drills/drill_V18_H8L70CAPC0_01_h8e5r2/backend/C0/capacity/CR-CAP_sharegpt_tp_r1/cap.DONE": "5cf3f92ef9615c63c58691d4a06b2e7168ed3d605341cb444c8f72102f4855f7",
+        "${MENDSET_ROOT}/runs/drills/drill_V18_H8L70CAPC0_01_h8e5r2/backend/C0/capacity/CR-CAP_sharegpt_tp_r1/CR-CAP_sharegpt_tp_r1.jsonl": "2d73d6ebba2281e9299f14d08fdcb1e23e25f31cc98dd956be93e143c9e498ab",
+        "${MENDSET_ROOT}/runs/drills/drill_V18_H8L70CAPC0_01_h8e5r2/backend/C0/capacity/CR-CAP_sharegpt_tp_r1/CR-CAP_sharegpt_tp_r1.expected.json": "74c15104d1819cb09a590305d1e6b5e04aef0b0db7a65c9679a4aeb857392e50"
+      }
+    }
+  ],
+  "measured": true,
+  "model_key": "l70b",
+  "readjudication": {
+    "decision": "decision 327",
+    "judge": "harness/lib/cap_read.py",
+    "judge_sha256": "45ab2adeb074120190271192c91d4dbc766500fd4db517c3e71a4c8f70dbf2cd",
+    "original_draw": "V18_H8L70CAPC0_01_h8e5r2",
+    "scope": "Corrected request completeness only. Original INVALID draw evidence is retained."
+  }
+}

@@ -1,0 +1,25 @@
+{
+ "probe": "dsv4_replication",
+ "result": "PASS",
+ "ts": 1785786538.0376601,
+ "config_fingerprint": {
+  "jit_cache": {
+   "tvm_ffi_cache_dir": "184:e077638520695893",
+   "dg_jit_cache_dir": "168:f2981542b5b00797"
+  },
+  "model_path": "deepseek-ai/DeepSeek-V4-Flash",
+  "tp_size": 4,
+  "page_size": 256,
+  "attention_backend": "dsv4",
+  "moe_runner_backend": "marlin",
+  "disable_cuda_graph": true,
+  "disable_overlap_schedule": true,
+  "nnodes": 1,
+  "cpu_offload_gb": 0.0,
+  "compress_state_dtype": "bf16",
+  "fp4_dequant": "",
+  "nccl_proto": "^LL128",
+  "torch": "2.11.0+cu129",
+  "cuda": "12.9"
+ }
+}

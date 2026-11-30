@@ -1,0 +1,81 @@
+# House style of the paper figures. common.house() loads it, then sets the body font (body_font.py) and 9 pt text.
+font.family: serif
+font.serif: Nimbus Roman Paper, Nimbus Roman, Times
+font.size: 8
+font.weight: normal
+text.usetex: False
+mathtext.fontset: custom
+mathtext.rm: Nimbus Roman Paper
+mathtext.it: Nimbus Roman Paper:italic
+mathtext.bf: Nimbus Roman Paper:bold
+axes.titlesize: 8
+axes.titleweight: bold
+axes.labelsize: 8
+axes.labelweight: normal
+xtick.labelsize: 8
+ytick.labelsize: 8
+legend.fontsize: 8
+legend.title_fontsize: 8
+text.color: "#000000"
+axes.labelcolor: "#000000"
+axes.edgecolor: "#000000"
+axes.facecolor: "#FFFFFF"
+figure.facecolor: "#FFFFFF"
+figure.edgecolor: "#FFFFFF"
+axes.linewidth: 0.8
+axes.spines.left: True
+axes.spines.right: True
+axes.spines.top: True
+axes.spines.bottom: True
+axes.axisbelow: True
+axes.grid: True
+axes.grid.axis: y
+axes.grid.which: major
+grid.color: "#D9D9D9"
+grid.linewidth: 0.6
+grid.linestyle: -
+xtick.direction: out
+ytick.direction: out
+xtick.color: "#000000"
+ytick.color: "#000000"
+xtick.major.width: 0.8
+ytick.major.width: 0.8
+xtick.major.size: 3
+ytick.major.size: 3
+xtick.minor.visible: False
+ytick.minor.visible: False
+axes.formatter.useoffset: False
+lines.linewidth: 1.5
+lines.markersize: 4
+lines.markeredgewidth: 0.7
+lines.markeredgecolor: "#000000"
+patch.edgecolor: "#000000"
+patch.linewidth: 0.7
+patch.force_edgecolor: True
+hatch.color: "#000000"
+hatch.linewidth: 0.6
+axes.prop_cycle: cycler('color', ['D55E00', '0072B2', '009E73', 'CC79A7', '999999'])
+legend.loc: upper center
+legend.frameon: True
+legend.framealpha: 1.0
+legend.fancybox: False
+legend.facecolor: "#FFFFFF"
+legend.edgecolor: "#BBBBBB"
+legend.handlelength: 3.2
+legend.handletextpad: 0.5
+legend.borderpad: 0.3
+legend.borderaxespad: 0.3
+legend.columnspacing: 1.0
+figure.figsize: 3.25, 2.8
+figure.dpi: 100
+figure.autolayout: False
+figure.constrained_layout.use: False
+savefig.dpi: 300
+savefig.bbox: standard
+savefig.pad_inches: 0
+savefig.facecolor: "#FFFFFF"
+savefig.edgecolor: "#FFFFFF"
+savefig.transparent: False
+pdf.fonttype: 42
+ps.fonttype: 42
+pdf.use14corefonts: False

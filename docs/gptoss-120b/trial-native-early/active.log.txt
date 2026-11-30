@@ -1,0 +1,34 @@
+[2026-11-29 12:37:09 TP0 EP0] Decode batch, #running-req: 1, #token: 46, token usage: 0.01, cuda graph: True, gen throughput (token/s): 4.76, #queue-req: 0
+[2026-11-29 12:37:09 TP0 EP0] Decode batch, #running-req: 1, #token: 86, token usage: 0.01, cuda graph: True, gen throughput (token/s): 327.62, #queue-req: 0
+[2026-11-29 12:37:09 TP0 EP0] Decode batch, #running-req: 1, #token: 126, token usage: 0.02, cuda graph: True, gen throughput (token/s): 329.98, #queue-req: 0
+[2026-11-29 12:37:10 TP0 EP0] Decode batch, #running-req: 1, #token: 38, token usage: 0.00, cuda graph: True, gen throughput (token/s): 199.41, #queue-req: 0
+[2026-11-29 12:37:10 TP0 EP0] Decode batch, #running-req: 1, #token: 78, token usage: 0.01, cuda graph: True, gen throughput (token/s): 330.15, #queue-req: 0
+[2026-11-29 12:37:10 TP0 EP0] Decode batch, #running-req: 1, #token: 118, token usage: 0.01, cuda graph: True, gen throughput (token/s): 325.95, #queue-req: 0
+[2026-11-29 12:37:10 TP0 EP0] Decode batch, #running-req: 1, #token: 30, token usage: 0.00, cuda graph: True, gen throughput (token/s): 226.44, #queue-req: 0
+[2026-11-29 12:37:10 TP0 EP0] Decode batch, #running-req: 1, #token: 70, token usage: 0.01, cuda graph: True, gen throughput (token/s): 330.23, #queue-req: 0
+[2026-11-29 12:37:10 TP0 EP0] Decode batch, #running-req: 1, #token: 110, token usage: 0.01, cuda graph: True, gen throughput (token/s): 328.19, #queue-req: 0
+[2026-11-29 12:37:11 TP0 EP0] Decode batch, #running-req: 1, #token: 22, token usage: 0.00, cuda graph: True, gen throughput (token/s): 223.11, #queue-req: 0
+[2026-11-29 12:37:11 TP0 EP0] Decode batch, #running-req: 1, #token: 62, token usage: 0.01, cuda graph: True, gen throughput (token/s): 329.94, #queue-req: 0
+[2026-11-29 12:37:11 TP0 EP0] Decode batch, #running-req: 1, #token: 102, token usage: 0.01, cuda graph: True, gen throughput (token/s): 328.58, #queue-req: 0
+[2026-11-29 12:37:12 TP3 EP3] [E39_PHASE] phase=reform_entry role=active tp_rank=3 gen=1 t_ns=1795973832988178267 dead_tp=2 leader=False t_verdict_ms=1795973832940.2925
+[2026-11-29 12:37:12 TP1 EP1] [E39_PHASE] phase=reform_entry role=active tp_rank=1 gen=1 t_ns=1795973832995263500 dead_tp=2 leader=False t_verdict_ms=1795973832940.2925
+[2026-11-29 12:37:12 TP0 EP0] [E39_PHASE] phase=reform_entry role=active tp_rank=0 gen=1 t_ns=1795973832996549976 dead_tp=2 leader=True t_verdict_ms=1795973832940.2925
+[2026-11-29 12:37:15 TP1 EP1] [E39_PHASE] phase=grow_done role=active tp_rank=1 gen=1 t_ns=1795973835896526620 grow_ms=1374.9
+[2026-11-29 12:37:15 TP3 EP3] [E39_PHASE] phase=grow_done role=active tp_rank=3 gen=1 t_ns=1795973835896716817 grow_ms=1373.3
+[2026-11-29 12:37:15 TP0 EP0] [E39_PHASE] phase=grow_done role=active tp_rank=0 gen=1 t_ns=1795973835947128974 grow_ms=1472.8
+[2026-11-29 12:37:17 TP1 EP1] [E39_PHASE] phase=gate_done role=active tp_rank=1 gen=1 t_ns=1795973837472722502 ok=True
+[2026-11-29 12:37:17 TP1 EP1] [E39_KV_GATE] PASS role=survivor tag=1 records=72 agreed=72 mismatched=0 reference_epoch=520 reference_read_by=0
+[2026-11-29 12:37:17 TP3 EP3] [E39_PHASE] phase=gate_done role=active tp_rank=3 gen=1 t_ns=1795973837472859537 ok=True
+[2026-11-29 12:37:17 TP0 EP0] [E39_PHASE] phase=gate_done role=active tp_rank=0 gen=1 t_ns=1795973837472878447 ok=True
+[2026-11-29 12:37:17 TP3 EP3] [E39_KV_GATE] PASS role=survivor tag=3 records=72 agreed=72 mismatched=0 reference_epoch=520 reference_read_by=0
+[2026-11-29 12:37:17 TP0 EP0] [E39_KV_GATE] PASS role=survivor tag=0 records=72 agreed=72 mismatched=0 reference_epoch=520 reference_read_by=0
+[2026-11-29 12:37:18 TP0 EP0] [E39_PHASE] phase=resume_loop role=active tp_rank=0 gen=1 t_ns=1795973838846366881 running=1
+[2026-11-29 12:37:18 TP1 EP1] [E39_PHASE] phase=resume_loop role=active tp_rank=1 gen=1 t_ns=1795973838863967301 running=1
+[2026-11-29 12:37:18 TP3 EP3] [E39_PHASE] phase=resume_loop role=active tp_rank=3 gen=1 t_ns=1795973838880214189 running=1
+[2026-11-29 12:37:18 TP0 EP0] Decode batch, #running-req: 1, #token: 140, token usage: 0.02, cuda graph: True, gen throughput (token/s): 5.23, #queue-req: 0
+[2026-11-29 12:37:19 TP0 EP0] Decode batch, #running-req: 1, #token: 180, token usage: 0.02, cuda graph: True, gen throughput (token/s): 174.71, #queue-req: 0
+[2026-11-29 12:37:19 TP0 EP0] Decode batch, #running-req: 1, #token: 220, token usage: 0.03, cuda graph: True, gen throughput (token/s): 173.89, #queue-req: 0
+[2026-11-29 12:37:19 TP0 EP0] Decode batch, #running-req: 1, #token: 128, token usage: 0.02, cuda graph: True, gen throughput (token/s): 177.88, #queue-req: 0
+[2026-11-29 12:37:19 TP0 EP0] pool memory leak detected! [full] total=8192, available=8064, evictable=0, protected=0, session_held=0, uncached=0
+[2026-11-29 12:37:19 TP1 EP1] pool memory leak detected! [full] total=8192, available=8064, evictable=0, protected=0, session_held=0, uncached=0
+[2026-11-29 12:37:19 TP3 EP3] pool memory leak detected! [full] total=8192, available=8064, evictable=0, protected=0, session_held=0, uncached=0

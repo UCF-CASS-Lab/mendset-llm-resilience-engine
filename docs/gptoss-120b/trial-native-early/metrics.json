@@ -1,0 +1,36 @@
+{
+  "protected_server_decode_intervals_tok_s": [
+    4.76,
+    327.62,
+    329.98,
+    199.41,
+    330.15,
+    325.95,
+    226.44,
+    330.23,
+    328.19,
+    223.11,
+    329.94,
+    328.58
+  ],
+  "coordinator_heartbeat_stall_s": 1.812,
+  "verdict_to_grow_done_s": 3.0068,
+  "verdict_to_gate_done_s": 4.5326,
+  "verdict_to_resume_loop_s": 5.9061,
+  "baseline": {
+    "output_tok_s": 257.89532478213596,
+    "median_ttft_ms": 41.33429564535618,
+    "measured_requests": 3
+  },
+  "protected": {
+    "output_tok_s": 281.2977525134499,
+    "median_ttft_ms": 51.08143202960491,
+    "measured_requests": 3
+  },
+  "throughput_drop_pct": -9.074390065459227,
+  "median_ttft_rise_pct": 23.58123256261124,
+  "client_delivery_gap_s": 7.444324284791946,
+  "stall_minus_detection_s": 5.632324284791946,
+  "stream_output_tokens": 128,
+  "native_acceptance_passed": false
+}

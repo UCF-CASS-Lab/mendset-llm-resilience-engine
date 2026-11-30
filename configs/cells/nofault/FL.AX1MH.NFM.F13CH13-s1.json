@@ -1,0 +1,27 @@
+{
+ "schema": "e39.h13.nfspare.v1",
+ "case": "FL.AX.1M.H",
+ "cell": "FL.AX1MH.NFM.F13CH13",
+ "arm": "M",
+ "lane": "G",
+ "role": "active",
+ "build": "v18rc10eh13c1",
+ "config": "configs/h13_flash_dp4ep4_armed_graphs_recover_ctx1m_v18rc10eh13c1_dram_prot_1node.json",
+ "config_sha256": "47b6ae262430383e61d74094b2ea5db3072f11d89f0724f195a6de9010f6a879",
+ "subset": "harness/data/E39/h12/loads/ax_fl_1m_r4.json",
+ "registered": "harness/data/E39/h12/loads/REGISTERED.sha256",
+ "sessions_per_rank": 1,
+ "slot": 1,
+ "level": "high",
+ "ranks": 4,
+ "warm_s": 300,
+ "arrivals_s": 600,
+ "extra_env": [
+  "GHOSTSERVE_LOAD_BARRIER_TIMEOUT_S=900"
+ ],
+ "expected_s": 4704,
+ "pair_with": "FL.AX1MH.NFC0.F13CH13",
+ "srt": "16b7d22faddb926e",
+ "draw_id": "V18_H13FLAX1MHNFMF13C_01",
+ "record_config_sha256": "8db052d17884ef7133381b47b3149e1c568c871be932b07492d4153a227bcfb4"
+}

@@ -1,0 +1,3 @@
+Serving group ready, node 1, logs in /results/packaged-serve/1
+Serving group ready, node 0, logs in /results/packaged-serve/0
+SERVE_RESPONSE_PASS 8

@@ -1,0 +1,13 @@
+SMOKE worker
+WORKER EXIT {"rank": 2, "device": "reachable", "evidence": {"observed_state": "zombie"}, "detection_seconds": 0.42373117059469223}
+PASS restored KV prefix 8 tokens
+PASS replay after client prefix [12650] suffix [13, 279, 19936, 0, 1843, 481, 679, 1062, 945, 5359, 503, 1309, 6544, 14647, 11]
+PASS KV sample XOR rank erasures 1, 2, 3
+PASS four-GPU GPT-OSS generation with persistent norm weights
+SMOKE engine
+ENGINE EXIT {"states": ["dead_gone", "dead_gone", "dead_gone", "dead_gone"], "devices": ["reachable", "reachable", "reachable", "reachable"], "detection_seconds": 1.4121295660734177}
+ENGINE REPLAY COMPLETE {"seconds_from_signal": 56.16605152748525, "acknowledged": 1, "replayed": 15, "reference_length": 16}
+PASS restored KV prefix 8 tokens
+PASS replay after client prefix [12650] suffix [13, 279, 19936, 0, 1843, 481, 679, 1062, 945, 5359, 503, 1309, 6544, 14647, 11]
+PASS KV sample XOR rank erasures 1, 2, 3
+PASS four-GPU GPT-OSS generation with persistent norm weights

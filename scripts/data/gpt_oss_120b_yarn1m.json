@@ -1,0 +1,4 @@
+{"_expect": {"config.json": {"max_position_embeddings": 131072, "rope_scaling.rope_type": "yarn",
+                             "rope_scaling.factor": 32.0, "rope_scaling.original_max_position_embeddings": 4096}},
+ "config.json": {"max_position_embeddings": 1048576, "rope_scaling": {"factor": 256.0}},
+ "tokenizer_config.json": {"model_max_length": 1048576}}

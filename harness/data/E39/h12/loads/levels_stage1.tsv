@@ -1,0 +1,29 @@
+model	dataset	band	level	sessions	streams	max_new	prompt_range	item_count	collapsed	note	subset	sessions_per_rank	busy_ranks	subset_sha256	stop_stream_items	shortest_stream_items	decode_cover_s
+fl	ax	1M	low	1	1	24576	786432..973233 (used 786944..825600)	25	no		ax_fl_1m_r1.json	1	3	9410b004436baaf0b17bae3dab847b128cfbf32f1ab023aec407624c83223dea	-	-	-
+fl	ax	1M	medium	2	2	24576	786432..973233 (used 786560..825600)	25	no		ax_fl_1m_r2.json	1	3,0	4325f5cd0d5e6cfffe7a767e5e13382d848bf38a4a7864f05c2e24d060e441fe	-	-	-
+fl	ax	1M	high	4	4	24576	786432..973233 (used 786560..835008)	25	no		ax_fl_1m_r4.json	1	3,0,1,2	9513870bbd879823c4f8e16966de9b75bf86f3e9275d3a1bd7547b3a7fec9519	-	-	-
+fl	lb	1M	low	1	1	24576	786432..973233 (used 811908..870100)	3	no		lb_fl_1m_r1.json	1	3	c2e8c2d2c0f7e90b4af74d462bea6655878509713078eac7a6ed226cd5af925b	3	3	838
+fl	lb	1M	medium	2	2	24576	786432..973233 (used 811908..870100)	3	no		lb_fl_1m_r2.json	1	3,0	7ba047907de4a25b041af12c278c6644a774555a0e4956ea90653d52aaf46031	2	1	558
+fl	lb	1M	high	3	3	24576	786432..973233 (used 811908..870100)	3	no	3 sources for 4 ranks, runs on ranks 3,0,1 only	lb_fl_1m_r4.json	1	3,0,1	9efbd082f01e5306fa5fe0044fe522e739a0a4f02234aaa976d47d3e37ba7de0	1	1	279
+q30	ax	1M	low	1	1	45056	786432..958169 (used 786944..825600)	25	no	cap 1 sessions per rank (arithmetic)	ax_q30_1m.json	1	0	152797b089c80a8762fa424a46fd38a51db6eebcb99386a3a9b9ae798572710f	-	-	-
+q30	ax	1M	medium	1	1	45056	786432..958169 (used 786944..825600)	25	yes	cap 1 sessions per rank (arithmetic)	ax_q30_1m.json	1	0	152797b089c80a8762fa424a46fd38a51db6eebcb99386a3a9b9ae798572710f	-	-	-
+q30	ax	1M	high	1	1	45056	786432..958169 (used 786944..825600)	25	yes	cap 1 sessions per rank (arithmetic)	ax_q30_1m.json	1	0	152797b089c80a8762fa424a46fd38a51db6eebcb99386a3a9b9ae798572710f	-	-	-
+q30	lb	1M	low	1	1	45056	786432..958169 (used 801327..865357)	5	no	cap 1 sessions per rank (arithmetic)	lb_q30_1m.json	1	0	08c6c961c1dfa868a4fc68330b21258be62afdc7cbd24bcbc4d58eb472d41ed5	5	5	1833
+q30	lb	1M	medium	1	1	45056	786432..958169 (used 801327..865357)	5	yes	cap 1 sessions per rank (arithmetic)	lb_q30_1m.json	1	0	08c6c961c1dfa868a4fc68330b21258be62afdc7cbd24bcbc4d58eb472d41ed5	5	5	1833
+q30	lb	1M	high	1	1	45056	786432..958169 (used 801327..865357)	5	yes	cap 1 sessions per rank (arithmetic)	lb_q30_1m.json	1	0	08c6c961c1dfa868a4fc68330b21258be62afdc7cbd24bcbc4d58eb472d41ed5	5	5	1833
+gr	ax	1M	-	0	0	20480	786432..286425	0	NOT BUILT	band floor above the pool cap (pool 327680)	-	-	-	-	-	-	-
+gr	lb	1M	-	0	0	20480	786432..286425	0	NOT BUILT	band floor above the pool cap (pool 327680)	-	-	-	-	-	-	-
+fl	ax	512K	low	1	1	16384	393216..655360 (used 394304..426368)	93	no		ax_fl_512k_r1.json	1	3	1c75513980cbf93beb384f6e0c1a667b62dfef1f0b4624d4e04114cb57520616	-	-	-
+fl	ax	512K	medium	2	2	16384	393216..655360 (used 393664..435008)	93	no		ax_fl_512k_r2.json	1	3,0	09444c3227c3e70fc96d86ff08ff10fe095df61c7a8862fd30eaf05bb2b12850	-	-	-
+fl	ax	512K	high	4	4	16384	393216..655360 (used 393664..454080)	93	no		ax_fl_512k_r4.json	1	3,0,1,2	edbcc02824914d5e6c8bc10861c3896adb275461d05221d019f1f10cb70b0980	-	-	-
+fl	lb	512K	low	1	1	16384	393216..655360 (used 394926..622981)	24	no		lb_fl_512k_r1.json	1	3	bea74ca29d9f0cc175aae8af9bd2dbb22aed7cf4ba8f4b005c84fcd1c7667955	24	24	4408
+fl	lb	512K	medium	2	2	16384	393216..655360 (used 394926..622981)	24	no		lb_fl_512k_r2.json	1	3,0	2cbcf482f1b4f2848413d2f6410440ad194ea2a4ba612f8e75cc986bc8284875	12	12	2204
+fl	lb	512K	high	4	4	16384	393216..655360 (used 394926..622981)	24	no		lb_fl_512k_r4.json	1	3,0,1,2	7d2e9467a60f40db446bd30945675f2b1a52c73a55b6d27ae8d6e519dacb2c88	6	6	1102
+q30	ax	512K	low	1	1	36864	393216..655360 (used 394304..426368)	93	no	cap 1 sessions per rank (arithmetic)	ax_q30_512k.json	1	0	64d2f6e6d5906ffee5c4d876179df646bd923f3e790fb4b4cc0221f1bc16d0a9	-	-	-
+q30	ax	512K	medium	1	1	36864	393216..655360 (used 394304..426368)	93	yes	cap 1 sessions per rank (arithmetic)	ax_q30_512k.json	1	0	64d2f6e6d5906ffee5c4d876179df646bd923f3e790fb4b4cc0221f1bc16d0a9	-	-	-
+q30	ax	512K	high	1	1	36864	393216..655360 (used 394304..426368)	93	yes	cap 1 sessions per rank (arithmetic)	ax_q30_512k.json	1	0	64d2f6e6d5906ffee5c4d876179df646bd923f3e790fb4b4cc0221f1bc16d0a9	-	-	-
+q30	lb	512K	low	1	1	36864	393216..655360 (used 396889..651782)	25	no	cap 1 sessions per rank (arithmetic)	lb_q30_512k.json	1	0	49feb4524874ab9e80f3e7938e08e0fd634511f40a03d781d63c89c435daf622	25	25	5728
+q30	lb	512K	medium	1	1	36864	393216..655360 (used 396889..651782)	25	yes	cap 1 sessions per rank (arithmetic)	lb_q30_512k.json	1	0	49feb4524874ab9e80f3e7938e08e0fd634511f40a03d781d63c89c435daf622	25	25	5728
+q30	lb	512K	high	1	1	36864	393216..655360 (used 396889..651782)	25	yes	cap 1 sessions per rank (arithmetic)	lb_q30_512k.json	1	0	49feb4524874ab9e80f3e7938e08e0fd634511f40a03d781d63c89c435daf622	25	25	5728
+gr	ax	512K	-	0	0	20480	393216..286425	0	NOT BUILT	band floor above the pool cap (pool 327680)	-	-	-	-	-	-	-
+gr	lb	512K	-	0	0	20480	393216..286425	0	NOT BUILT	band floor above the pool cap (pool 327680)	-	-	-	-	-	-	-

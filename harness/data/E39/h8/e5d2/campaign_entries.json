@@ -1,0 +1,803 @@
+[
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGM.NF.E5D2",
+    "cell": "Q3M.SGM.NF.E5D2",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "active",
+    "active_role": "active",
+    "expected_s": 8100,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGM.NF.E5D2",
+    "rows": [
+      [
+        "V18_H8Q3MSGMNFE5D2_01",
+        "Q",
+        "harness/data/E39/h8/one_node/Q3M.SGM.NF.E5D2-s1.json",
+        "1",
+        "off"
+      ]
+    ],
+    "slot_contract": "e39.h8.one_node.v1",
+    "launcher": "launch_h8_e5d2_one_node.sh",
+    "launcher_sha256": "e9b81daca96d8bc84f4656696ea2819190c62abb8ce14ddb2f02dc7ecf56896f",
+    "launch_host": "login",
+    "model": "q3moe",
+    "build": "v19d2",
+    "one_node": {
+      "schema": "e39.h8.one_node.v1",
+      "lane": "Q",
+      "role": "active",
+      "active_role": "active",
+      "node_ordinal": 3,
+      "slot": 1,
+      "model": "q3moe",
+      "build": "v19d2",
+      "kind": "traffic",
+      "arms": [
+        "C0",
+        "PROT"
+      ],
+      "expected_s": 8100,
+      "evidence_class": "DEV"
+    },
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "medium",
+    "capacity_reference_build": "v18e"
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGM.M.E5D2",
+    "cell": "Q3M.SGM.M.E5D2",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3480,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGM.M.E5D2",
+    "rows": [
+      [
+        "V18_H8Q3MSGMME5D2_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_T1_SG2_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2",
+        "load=sharegpt:medium",
+        "shape=T1",
+        "tp=q3moe"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "medium",
+    "capacity_reference_build": "v18e"
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.SGM.NF.E5D2",
+    "cell": "L70.SGM.NF.E5D2",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "active",
+    "active_role": "active",
+    "expected_s": 10800,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.SGM.NF.E5D2",
+    "rows": [
+      [
+        "V18_H8L70SGMNFE5D2_01",
+        "R",
+        "harness/data/E39/h8/one_node/L70.SGM.NF.E5D2-s1.json",
+        "1",
+        "off"
+      ]
+    ],
+    "slot_contract": "e39.h8.one_node.v1",
+    "launcher": "launch_h8_e5d2_one_node.sh",
+    "launcher_sha256": "e9b81daca96d8bc84f4656696ea2819190c62abb8ce14ddb2f02dc7ecf56896f",
+    "launch_host": "login",
+    "model": "l70b",
+    "build": "v19d2",
+    "one_node": {
+      "schema": "e39.h8.one_node.v1",
+      "lane": "R",
+      "role": "active",
+      "active_role": "active",
+      "node_ordinal": 5,
+      "slot": 1,
+      "model": "l70b",
+      "build": "v19d2",
+      "kind": "traffic",
+      "arms": [
+        "C0",
+        "PROT"
+      ],
+      "expected_s": 10800,
+      "evidence_class": "DEV"
+    },
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "medium",
+    "capacity_reference_build": "v18e"
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.SGM.M.E5D2",
+    "cell": "L70.SGM.M.E5D2",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3360,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.SGM.M.E5D2",
+    "rows": [
+      [
+        "V18_H8L70SGMME5D2_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_T1_SG2_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2",
+        "load=sharegpt:medium",
+        "shape=T1",
+        "tp=l70b"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d2",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "medium",
+    "capacity_reference_build": "v18e"
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGM.B3.E5D2",
+    "cell": "Q3M.SGM.B3.E5D2",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3840,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGM.B3.E5D2",
+    "rows": [
+      [
+        "V18_H8Q3MSGMB3E5D2_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_T1B3_SG2_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2",
+        "load=sharegpt:medium",
+        "shape=T1",
+        "tp=q3moe",
+        "arm=b3"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "medium",
+    "capacity_reference_build": "v18e"
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGH.NF.D2BH9",
+    "cell": "Q3M.SGH.NF.D2BH9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "spare",
+    "active_role": "spare",
+    "expected_s": 8100,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGH.NF.D2BH9",
+    "rows": [
+      [
+        "V18_H9Q3MSGHNFD2B_01",
+        "Q",
+        "harness/data/E39/h8/one_node/Q3M.SGH.NF.D2BH9-s1.json",
+        "1",
+        "off"
+      ]
+    ],
+    "slot_contract": "e39.h8.one_node.v1",
+    "launcher": "launch_h8_e5d2_one_node.sh",
+    "launcher_sha256": "e9b81daca96d8bc84f4656696ea2819190c62abb8ce14ddb2f02dc7ecf56896f",
+    "launch_host": "login",
+    "model": "q3moe",
+    "build": "v19d2b",
+    "one_node": {
+      "schema": "e39.h8.one_node.v1",
+      "lane": "Q",
+      "role": "spare",
+      "active_role": "spare",
+      "node_ordinal": 4,
+      "slot": 1,
+      "model": "q3moe",
+      "build": "v19d2b",
+      "kind": "traffic",
+      "arms": [
+        "C0",
+        "PROT"
+      ],
+      "expected_s": 8100,
+      "evidence_class": "DEV"
+    },
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "high",
+    "capacity_reference_build": "v18e"
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.SGH.NF.D2BH9",
+    "cell": "L70.SGH.NF.D2BH9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "spare",
+    "active_role": "spare",
+    "expected_s": 10800,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.SGH.NF.D2BH9",
+    "rows": [
+      [
+        "V18_H9L70SGHNFD2B_01",
+        "R",
+        "harness/data/E39/h8/one_node/L70.SGH.NF.D2BH9-s1.json",
+        "1",
+        "off"
+      ]
+    ],
+    "slot_contract": "e39.h8.one_node.v1",
+    "launcher": "launch_h8_e5d2_one_node.sh",
+    "launcher_sha256": "e9b81daca96d8bc84f4656696ea2819190c62abb8ce14ddb2f02dc7ecf56896f",
+    "launch_host": "login",
+    "model": "l70b",
+    "build": "v19d2b",
+    "one_node": {
+      "schema": "e39.h8.one_node.v1",
+      "lane": "R",
+      "role": "spare",
+      "active_role": "spare",
+      "node_ordinal": 6,
+      "slot": 1,
+      "model": "l70b",
+      "build": "v19d2b",
+      "kind": "traffic",
+      "arms": [
+        "C0",
+        "PROT"
+      ],
+      "expected_s": 10800,
+      "evidence_class": "DEV"
+    },
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "high",
+    "capacity_reference_build": "v18e"
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGM.NF.D2BH9",
+    "cell": "Q3M.SGM.NF.D2BH9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "spare",
+    "active_role": "spare",
+    "expected_s": 8100,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGM.NF.D2BH9",
+    "rows": [
+      [
+        "V18_H9Q3MSGMNFD2B_01",
+        "Q",
+        "harness/data/E39/h8/one_node/Q3M.SGM.NF.D2BH9-s1.json",
+        "1",
+        "off"
+      ]
+    ],
+    "slot_contract": "e39.h8.one_node.v1",
+    "launcher": "launch_h8_e5d2_one_node.sh",
+    "launcher_sha256": "e9b81daca96d8bc84f4656696ea2819190c62abb8ce14ddb2f02dc7ecf56896f",
+    "launch_host": "login",
+    "model": "q3moe",
+    "build": "v19d2b",
+    "one_node": {
+      "schema": "e39.h8.one_node.v1",
+      "lane": "Q",
+      "role": "spare",
+      "active_role": "spare",
+      "node_ordinal": 4,
+      "slot": 1,
+      "model": "q3moe",
+      "build": "v19d2b",
+      "kind": "traffic",
+      "arms": [
+        "C0",
+        "PROT"
+      ],
+      "expected_s": 8100,
+      "evidence_class": "DEV"
+    },
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "medium",
+    "capacity_reference_build": "v18e"
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.SGM.NF.D2BH9",
+    "cell": "L70.SGM.NF.D2BH9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "spare",
+    "active_role": "spare",
+    "expected_s": 10800,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.SGM.NF.D2BH9",
+    "rows": [
+      [
+        "V18_H9L70SGMNFD2B_01",
+        "R",
+        "harness/data/E39/h8/one_node/L70.SGM.NF.D2BH9-s1.json",
+        "1",
+        "off"
+      ]
+    ],
+    "slot_contract": "e39.h8.one_node.v1",
+    "launcher": "launch_h8_e5d2_one_node.sh",
+    "launcher_sha256": "e9b81daca96d8bc84f4656696ea2819190c62abb8ce14ddb2f02dc7ecf56896f",
+    "launch_host": "login",
+    "model": "l70b",
+    "build": "v19d2b",
+    "one_node": {
+      "schema": "e39.h8.one_node.v1",
+      "lane": "R",
+      "role": "spare",
+      "active_role": "spare",
+      "node_ordinal": 6,
+      "slot": 1,
+      "model": "l70b",
+      "build": "v19d2b",
+      "kind": "traffic",
+      "arms": [
+        "C0",
+        "PROT"
+      ],
+      "expected_s": 10800,
+      "evidence_class": "DEV"
+    },
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "medium",
+    "capacity_reference_build": "v18e"
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGL.NF.D2BH9",
+    "cell": "Q3M.SGL.NF.D2BH9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "spare",
+    "active_role": "spare",
+    "expected_s": 8100,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGL.NF.D2BH9",
+    "rows": [
+      [
+        "V18_H9Q3MSGLNFD2B_01",
+        "Q",
+        "harness/data/E39/h8/one_node/Q3M.SGL.NF.D2BH9-s1.json",
+        "1",
+        "off"
+      ]
+    ],
+    "slot_contract": "e39.h8.one_node.v1",
+    "launcher": "launch_h8_e5d2_one_node.sh",
+    "launcher_sha256": "e9b81daca96d8bc84f4656696ea2819190c62abb8ce14ddb2f02dc7ecf56896f",
+    "launch_host": "login",
+    "model": "q3moe",
+    "build": "v19d2b",
+    "one_node": {
+      "schema": "e39.h8.one_node.v1",
+      "lane": "Q",
+      "role": "spare",
+      "active_role": "spare",
+      "node_ordinal": 4,
+      "slot": 1,
+      "model": "q3moe",
+      "build": "v19d2b",
+      "kind": "traffic",
+      "arms": [
+        "C0",
+        "PROT"
+      ],
+      "expected_s": 8100,
+      "evidence_class": "DEV"
+    },
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "low",
+    "capacity_reference_build": "v18e"
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.SGL.NF.D2BH9",
+    "cell": "L70.SGL.NF.D2BH9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "spare",
+    "active_role": "spare",
+    "expected_s": 10800,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.SGL.NF.D2BH9",
+    "rows": [
+      [
+        "V18_H9L70SGLNFD2B_01",
+        "R",
+        "harness/data/E39/h8/one_node/L70.SGL.NF.D2BH9-s1.json",
+        "1",
+        "off"
+      ]
+    ],
+    "slot_contract": "e39.h8.one_node.v1",
+    "launcher": "launch_h8_e5d2_one_node.sh",
+    "launcher_sha256": "e9b81daca96d8bc84f4656696ea2819190c62abb8ce14ddb2f02dc7ecf56896f",
+    "launch_host": "login",
+    "model": "l70b",
+    "build": "v19d2b",
+    "one_node": {
+      "schema": "e39.h8.one_node.v1",
+      "lane": "R",
+      "role": "spare",
+      "active_role": "spare",
+      "node_ordinal": 6,
+      "slot": 1,
+      "model": "l70b",
+      "build": "v19d2b",
+      "kind": "traffic",
+      "arms": [
+        "C0",
+        "PROT"
+      ],
+      "expected_s": 10800,
+      "evidence_class": "DEV"
+    },
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "low",
+    "capacity_reference_build": "v18e"
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.SGH.NF.D2BL4H9",
+    "cell": "L70.SGH.NF.D2BL4H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "spare",
+    "active_role": "spare",
+    "expected_s": 10800,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.SGH.NF.D2BL4H9",
+    "rows": [
+      [
+        "V18_H9L70SGHNFD2BL4_01",
+        "R",
+        "harness/data/E39/h8/one_node/L70.SGH.NF.D2BL4H9-s1.json",
+        "1",
+        "off"
+      ]
+    ],
+    "slot_contract": "e39.h8.one_node.v1",
+    "launcher": "launch_h8_e5d2_one_node.sh",
+    "launcher_sha256": "e9b81daca96d8bc84f4656696ea2819190c62abb8ce14ddb2f02dc7ecf56896f",
+    "launch_host": "login",
+    "model": "l70b",
+    "build": "v19d2b",
+    "one_node": {
+      "schema": "e39.h8.one_node.v1",
+      "lane": "R",
+      "role": "spare",
+      "active_role": "spare",
+      "node_ordinal": 6,
+      "slot": 1,
+      "model": "l70b",
+      "build": "v19d2b",
+      "kind": "traffic",
+      "arms": [
+        "C0",
+        "PROT"
+      ],
+      "expected_s": 10800,
+      "evidence_class": "DEV"
+    },
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "high",
+    "capacity_reference_build": "v18e"
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.SGM.NF.D2BL4H9",
+    "cell": "L70.SGM.NF.D2BL4H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "spare",
+    "active_role": "spare",
+    "expected_s": 10800,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.SGM.NF.D2BL4H9",
+    "rows": [
+      [
+        "V18_H9L70SGMNFD2BL4_01",
+        "R",
+        "harness/data/E39/h8/one_node/L70.SGM.NF.D2BL4H9-s1.json",
+        "1",
+        "off"
+      ]
+    ],
+    "slot_contract": "e39.h8.one_node.v1",
+    "launcher": "launch_h8_e5d2_one_node.sh",
+    "launcher_sha256": "e9b81daca96d8bc84f4656696ea2819190c62abb8ce14ddb2f02dc7ecf56896f",
+    "launch_host": "login",
+    "model": "l70b",
+    "build": "v19d2b",
+    "one_node": {
+      "schema": "e39.h8.one_node.v1",
+      "lane": "R",
+      "role": "spare",
+      "active_role": "spare",
+      "node_ordinal": 6,
+      "slot": 1,
+      "model": "l70b",
+      "build": "v19d2b",
+      "kind": "traffic",
+      "arms": [
+        "C0",
+        "PROT"
+      ],
+      "expected_s": 10800,
+      "evidence_class": "DEV"
+    },
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "medium",
+    "capacity_reference_build": "v18e"
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.SGL.NF.D2BL4H9",
+    "cell": "L70.SGL.NF.D2BL4H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "spare",
+    "active_role": "spare",
+    "expected_s": 10800,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.SGL.NF.D2BL4H9",
+    "rows": [
+      [
+        "V18_H9L70SGLNFD2BL4_01",
+        "R",
+        "harness/data/E39/h8/one_node/L70.SGL.NF.D2BL4H9-s1.json",
+        "1",
+        "off"
+      ]
+    ],
+    "slot_contract": "e39.h8.one_node.v1",
+    "launcher": "launch_h8_e5d2_one_node.sh",
+    "launcher_sha256": "e9b81daca96d8bc84f4656696ea2819190c62abb8ce14ddb2f02dc7ecf56896f",
+    "launch_host": "login",
+    "model": "l70b",
+    "build": "v19d2b",
+    "one_node": {
+      "schema": "e39.h8.one_node.v1",
+      "lane": "R",
+      "role": "spare",
+      "active_role": "spare",
+      "node_ordinal": 6,
+      "slot": 1,
+      "model": "l70b",
+      "build": "v19d2b",
+      "kind": "traffic",
+      "arms": [
+        "C0",
+        "PROT"
+      ],
+      "expected_s": 10800,
+      "evidence_class": "DEV"
+    },
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "low",
+    "capacity_reference_build": "v18e"
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGH.NF.D3H9",
+    "cell": "Q3M.SGH.NF.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "spare",
+    "active_role": "spare",
+    "expected_s": 8100,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGH.NF.D3H9",
+    "rows": [
+      [
+        "V18_H9Q3MSGHNFD3_01",
+        "Q",
+        "harness/data/E39/h8/one_node/Q3M.SGH.NF.D3H9-s1.json",
+        "1",
+        "off"
+      ]
+    ],
+    "slot_contract": "e39.h8.one_node.v1",
+    "launcher": "launch_h8_e5d2_one_node.sh",
+    "launcher_sha256": "e9b81daca96d8bc84f4656696ea2819190c62abb8ce14ddb2f02dc7ecf56896f",
+    "launch_host": "login",
+    "model": "q3moe",
+    "build": "v19d3",
+    "one_node": {
+      "schema": "e39.h8.one_node.v1",
+      "lane": "Q",
+      "role": "spare",
+      "active_role": "spare",
+      "node_ordinal": 4,
+      "slot": 1,
+      "model": "q3moe",
+      "build": "v19d3",
+      "kind": "traffic",
+      "arms": [
+        "C0",
+        "PROT"
+      ],
+      "expected_s": 8100,
+      "evidence_class": "DEV"
+    },
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "high",
+    "capacity_reference_build": "v18e"
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.SGH.NF.D3L4H9",
+    "cell": "L70.SGH.NF.D3L4H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "spare",
+    "active_role": "spare",
+    "expected_s": 10800,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.SGH.NF.D3L4H9",
+    "rows": [
+      [
+        "V18_H9L70SGHNFD3L4_01",
+        "R",
+        "harness/data/E39/h8/one_node/L70.SGH.NF.D3L4H9-s1.json",
+        "1",
+        "off"
+      ]
+    ],
+    "slot_contract": "e39.h8.one_node.v1",
+    "launcher": "launch_h8_e5d2_one_node.sh",
+    "launcher_sha256": "e9b81daca96d8bc84f4656696ea2819190c62abb8ce14ddb2f02dc7ecf56896f",
+    "launch_host": "login",
+    "model": "l70b",
+    "build": "v19d3",
+    "one_node": {
+      "schema": "e39.h8.one_node.v1",
+      "lane": "R",
+      "role": "spare",
+      "active_role": "spare",
+      "node_ordinal": 6,
+      "slot": 1,
+      "model": "l70b",
+      "build": "v19d3",
+      "kind": "traffic",
+      "arms": [
+        "C0",
+        "PROT"
+      ],
+      "expected_s": 10800,
+      "evidence_class": "DEV"
+    },
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "high",
+    "capacity_reference_build": "v18e"
+  }
+]

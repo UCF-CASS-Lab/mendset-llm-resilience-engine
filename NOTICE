@@ -1,0 +1,18 @@
+Mendset LLM Resilience Engine
+Copyright (c) 2026 UCF CASS Lab
+Licensed under the Business Source License 1.1 (see LICENSE). Non-production use is allowed. Production use needs a
+separate license from UCF CASS Lab. On the Change Date named in LICENSE, this version becomes available under the
+Apache License, Version 2.0.
+
+This repository contains patches to SGLang (https://github.com/sgl-project/sglang), Copyright 2023-2024 SGLang Team,
+licensed under the Apache License, Version 2.0 (a copy is in sglang/LICENSE-APACHE-2.0). The files under
+sglang/patches/ and sglang/extensions/, and sglang/pyproject_cu12.patch, modify SGLang source files at the upstream
+commit named in sglang/BASE_COMMIT.
+The SGLang source lines they carry remain under the Apache License, Version 2.0. The changes they add are part of the
+Licensed Work under the Business Source License 1.1.
+
+Datasets and model weights are not included. The fetch scripts download them from their sources, each under its own
+license, which is named in docs/release-overview.md. The request selections under harness/data/ hold only trace ids,
+turn lengths and block hash ids taken from the AgentX coding-agent traces (semianalysisai/cc-traces-weka-062126,
+Apache License, Version 2.0), and item ids of LongBench v2 (zai-org/LongBench-v2, Apache License, Version 2.0), with
+no trace or prompt text.

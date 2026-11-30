@@ -1,0 +1,534 @@
+[
+  {
+    "cell": "FL.NF.C0.R10C",
+    "group": "FL.NF.C0.R10C",
+    "model": "flash",
+    "build": "v18rc10c",
+    "seed": 1,
+    "expected_s": 4520,
+    "nodes": "active",
+    "active_role": "active",
+    "launcher": "launch_h10_mc_e5_one_node.sh",
+    "plan_lane": "G",
+    "one_node": {
+      "schema": "e39.h8.one_node.v1",
+      "lane": "G",
+      "role": "active",
+      "active_role": "active",
+      "node_ordinal": 1,
+      "slot": 1,
+      "model": "flash",
+      "build": "v18rc10c",
+      "kind": "traffic",
+      "arms": [
+        "C0"
+      ],
+      "expected_s": 4520,
+      "evidence_class": "DEV",
+      "inputs": {
+        "C0": "harness/data/E39/h10/mc_inputs/FL/inputs_C0.json"
+      },
+      "sha256": {
+        "harness/data/E39/h10/mc_e5/one_node/pair.sh": "223b68eb24b7fe5f3daf0af9f2339910276393032b6cdb6859c0053f2a72e1df",
+        "harness/data/E39/h10/mc_e5/one_node/start_arm.sh": "7117acaa09273a22ec343b99c0c87770d24d59a14e63567590c525a301fca884",
+        "harness/data/E39/h10/mc_e5/one_node/check_arm.py": "91d261f7ce4635e1c56377bd46f527098e6c58253f39aca16a221a7bb3f469f9",
+        "harness/data/E39/h10/mc_e5/one_node/observe_dc.py": "894689fec11f229371804952a773c02a0fe7dab5b0cd07b0fc4ca671a3157fb1",
+        "harness/data/E39/h10/mc_e5/one_node/probe.sh": "26be4a7de43ed87db2d2158ec48a8cbdbef800332d91edf6f30023863e9c8c1a",
+        "harness/data/E39/h10/mc_e5/one_node/probe.py": "6157083adbea37d35d497404072d06ef12b539d60626e831a40c688f91a37569",
+        "harness/data/E39/h10/mc_inputs/FL/inputs_PROT.json": "7e0f1d9e3f0b1fc5a01632b3a3d4ffcc94130da646ec83443d57a35af6ae66e3",
+        "harness/data/E39/h10/mc_inputs/FL/inputs_C0.json": "5b786ffeebdf486ab4f84d8e2f5a3b5deea7c4d14eedc69b4e19cceb7aeb41fe",
+        "harness/lib/bg_load.py": "b1791323ed0a5e5e012e5faddfaae1eadb39c5a039ef254b97972cf5d53deef2",
+        "harness/lib/h8_workloads.py": "5073c6d687b6aea47a197be60983b064445d67efd895f5a052719e3f223d2ac0",
+        "harness/lib/random_stop.py": "237a93f34dfd908ecf9aa55a9ec0920e71c5d3a09d3e7bc2134b2ddc628abfee",
+        "cr_cap_starter.sh": "03f13150fc0801fb056d3bceb790b73a321398aeb46c871491cb24afd3a35d95",
+        "harness/lib/cap_read.py": "45ab2adeb074120190271192c91d4dbc766500fd4db517c3e71a4c8f70dbf2cd",
+        "cap_mix.py": "578fff33879d913c2f04ec940a3a7d7555fafaf9ce2bd9fe353f571f6d75bd3c",
+        "olkill_ref.sh": "d9cdd86a2bc6aba5dbf09a5b9f5281cff2fd4b36000d6bba7210ab5ef18c5514",
+        "harness/lib/pinned_streams_v18.py": "6092985e79fb86bc77ea6b58fdfcae185a5e1024cd41e6e39c4a6d8ffc0adf61",
+        "harness/lib/h10_nf_policy.py": "d09edcdb97e0ea17b2f0dc1879a17fd79e3efaa20b52fbe1322287cd781fbba6"
+      },
+      "node_plan_sha256": "03a8b23e1f995abfa10c7c1e18cddf51ed3be79184af823b6e9bc2413404cafe",
+      "runtime_pending": false,
+      "cell": "FL.NF.C0.R10C",
+      "nf_ratio_min": 0.9
+    },
+    "evidence_class": "DEV",
+    "classes": [
+      "G"
+    ],
+    "runtime_pending": false,
+    "capacity_reference_build": "v18rc6",
+    "rows": [
+      [
+        "V18_H10FLNFC0R10C_04",
+        "G",
+        "harness/data/E39/h8/one_node/FL.NF.C0.R10CH10-s1.json",
+        "1",
+        "off"
+      ]
+    ],
+    "campaign_hold": 10,
+    "nf_ratio_min": 0.9,
+    "pass": 1,
+    "launcher_sha256": "efc4b4a547407b3c4f973fb242b6a9aa0c0c48c9cf60298548fc4c5f6128d81a"
+  },
+  {
+    "cell": "FL.NF.MC.R10C",
+    "group": "FL.NF.MC.R10C",
+    "model": "flash",
+    "build": "v18rc10c",
+    "seed": 1,
+    "expected_s": 4520,
+    "nodes": "active",
+    "active_role": "active",
+    "launcher": "launch_h10_mc_e5_one_node.sh",
+    "plan_lane": "G",
+    "one_node": {
+      "schema": "e39.h8.one_node.v1",
+      "lane": "G",
+      "role": "active",
+      "active_role": "active",
+      "node_ordinal": 1,
+      "slot": 1,
+      "model": "flash",
+      "build": "v18rc10c",
+      "kind": "traffic",
+      "arms": [
+        "PROT"
+      ],
+      "expected_s": 4520,
+      "evidence_class": "DEV",
+      "inputs": {
+        "PROT": "harness/data/E39/h10/mc_inputs/FL/inputs_PROT.json"
+      },
+      "sha256": {
+        "harness/data/E39/h10/mc_e5/one_node/pair.sh": "223b68eb24b7fe5f3daf0af9f2339910276393032b6cdb6859c0053f2a72e1df",
+        "harness/data/E39/h10/mc_e5/one_node/start_arm.sh": "7117acaa09273a22ec343b99c0c87770d24d59a14e63567590c525a301fca884",
+        "harness/data/E39/h10/mc_e5/one_node/check_arm.py": "91d261f7ce4635e1c56377bd46f527098e6c58253f39aca16a221a7bb3f469f9",
+        "harness/data/E39/h10/mc_e5/one_node/observe_dc.py": "894689fec11f229371804952a773c02a0fe7dab5b0cd07b0fc4ca671a3157fb1",
+        "harness/data/E39/h10/mc_e5/one_node/probe.sh": "26be4a7de43ed87db2d2158ec48a8cbdbef800332d91edf6f30023863e9c8c1a",
+        "harness/data/E39/h10/mc_e5/one_node/probe.py": "6157083adbea37d35d497404072d06ef12b539d60626e831a40c688f91a37569",
+        "harness/data/E39/h10/mc_inputs/FL/inputs_PROT.json": "7e0f1d9e3f0b1fc5a01632b3a3d4ffcc94130da646ec83443d57a35af6ae66e3",
+        "harness/data/E39/h10/mc_inputs/FL/inputs_C0.json": "5b786ffeebdf486ab4f84d8e2f5a3b5deea7c4d14eedc69b4e19cceb7aeb41fe",
+        "harness/lib/bg_load.py": "b1791323ed0a5e5e012e5faddfaae1eadb39c5a039ef254b97972cf5d53deef2",
+        "harness/lib/h8_workloads.py": "5073c6d687b6aea47a197be60983b064445d67efd895f5a052719e3f223d2ac0",
+        "harness/lib/random_stop.py": "237a93f34dfd908ecf9aa55a9ec0920e71c5d3a09d3e7bc2134b2ddc628abfee",
+        "cr_cap_starter.sh": "03f13150fc0801fb056d3bceb790b73a321398aeb46c871491cb24afd3a35d95",
+        "harness/lib/cap_read.py": "45ab2adeb074120190271192c91d4dbc766500fd4db517c3e71a4c8f70dbf2cd",
+        "cap_mix.py": "578fff33879d913c2f04ec940a3a7d7555fafaf9ce2bd9fe353f571f6d75bd3c",
+        "olkill_ref.sh": "d9cdd86a2bc6aba5dbf09a5b9f5281cff2fd4b36000d6bba7210ab5ef18c5514",
+        "harness/lib/pinned_streams_v18.py": "6092985e79fb86bc77ea6b58fdfcae185a5e1024cd41e6e39c4a6d8ffc0adf61",
+        "harness/lib/h10_nf_policy.py": "d09edcdb97e0ea17b2f0dc1879a17fd79e3efaa20b52fbe1322287cd781fbba6"
+      },
+      "node_plan_sha256": "03a8b23e1f995abfa10c7c1e18cddf51ed3be79184af823b6e9bc2413404cafe",
+      "runtime_pending": false,
+      "cell": "FL.NF.MC.R10C",
+      "nf_ratio_min": 0.9
+    },
+    "evidence_class": "DEV",
+    "classes": [
+      "G"
+    ],
+    "runtime_pending": false,
+    "capacity_reference_build": "v18rc6",
+    "rows": [
+      [
+        "V18_H10FLNFMCR10C_04",
+        "G",
+        "harness/data/E39/h8/one_node/FL.NF.MC.R10CH10-s1.json",
+        "1",
+        "off"
+      ]
+    ],
+    "campaign_hold": 10,
+    "nf_ratio_min": 0.9,
+    "pass": 1,
+    "launcher_sha256": "efc4b4a547407b3c4f973fb242b6a9aa0c0c48c9cf60298548fc4c5f6128d81a"
+  },
+  {
+    "cell": "L70.NF.C0.D8C",
+    "group": "L70.NF.C0.D8C",
+    "model": "l70b",
+    "build": "v19d8c",
+    "seed": 1,
+    "expected_s": 10800,
+    "nodes": "active",
+    "active_role": "active",
+    "launcher": "launch_h10_mc_e5d2_one_node.sh",
+    "plan_lane": "R",
+    "one_node": {
+      "schema": "e39.h8.one_node.v1",
+      "lane": "R",
+      "role": "active",
+      "active_role": "active",
+      "node_ordinal": 5,
+      "slot": 1,
+      "model": "l70b",
+      "build": "v19d8c",
+      "kind": "traffic",
+      "arms": [
+        "C0"
+      ],
+      "expected_s": 10800,
+      "evidence_class": "DEV",
+      "inputs": {
+        "C0": "harness/data/E39/h10/mc_inputs/L70/inputs_C0.json"
+      },
+      "sha256": {
+        "harness/data/E39/h10/mc_e5d2/one_node/pair.sh": "2d3b5798d04367ceb72bcb0ae7ca1ee5487ff23faa1b5b35ef96cfcb36678b98",
+        "harness/data/E39/h10/mc_e5d2/one_node/start_arm.sh": "5b4938325826eacdd7e430fe6cd316c0ffdff536eea2f1c2b443c3b6ad956e9d",
+        "harness/data/E39/h10/mc_e5d2/one_node/check_arm.py": "73ef9493680bdf36dc5aab01b77b3e7d1d56ad119ef131dfdf108ef5b40a9076",
+        "harness/data/E39/h10/mc_e5d2/one_node/observe_dc.py": "894689fec11f229371804952a773c02a0fe7dab5b0cd07b0fc4ca671a3157fb1",
+        "harness/data/E39/h10/mc_e5d2/one_node/probe.sh": "26be4a7de43ed87db2d2158ec48a8cbdbef800332d91edf6f30023863e9c8c1a",
+        "harness/data/E39/h10/mc_e5d2/one_node/probe.py": "079e7b07a2e35de555623245077cd5d4525b6d5e80413fef692f648749c6fcea",
+        "harness/data/E39/h10/mc_inputs/L70/inputs_PROT.json": "5934f0de9fb3caeed01682a56c5a34e47bb080654577cc71d596ccd1531e7957",
+        "harness/data/E39/h10/mc_inputs/L70/inputs_C0.json": "b02149ff84668f8eca50e685f002e5615f4d1689f10090d8b6bec53715ea156b",
+        "harness/lib/bg_load.py": "b1791323ed0a5e5e012e5faddfaae1eadb39c5a039ef254b97972cf5d53deef2",
+        "harness/lib/h8_workloads.py": "5073c6d687b6aea47a197be60983b064445d67efd895f5a052719e3f223d2ac0",
+        "harness/lib/random_stop.py": "237a93f34dfd908ecf9aa55a9ec0920e71c5d3a09d3e7bc2134b2ddc628abfee",
+        "cr_cap_starter.sh": "03f13150fc0801fb056d3bceb790b73a321398aeb46c871491cb24afd3a35d95",
+        "harness/lib/cap_read.py": "45ab2adeb074120190271192c91d4dbc766500fd4db517c3e71a4c8f70dbf2cd",
+        "cap_mix.py": "578fff33879d913c2f04ec940a3a7d7555fafaf9ce2bd9fe353f571f6d75bd3c",
+        "olkill_ref.sh": "d9cdd86a2bc6aba5dbf09a5b9f5281cff2fd4b36000d6bba7210ab5ef18c5514",
+        "harness/lib/pinned_streams_v18.py": "6092985e79fb86bc77ea6b58fdfcae185a5e1024cd41e6e39c4a6d8ffc0adf61",
+        "harness/lib/h10_nf_policy.py": "d09edcdb97e0ea17b2f0dc1879a17fd79e3efaa20b52fbe1322287cd781fbba6"
+      },
+      "node_plan_sha256": "03a8b23e1f995abfa10c7c1e18cddf51ed3be79184af823b6e9bc2413404cafe",
+      "runtime_pending": false,
+      "cell": "L70.NF.C0.D8C",
+      "nf_ratio_min": 0.9
+    },
+    "evidence_class": "DEV",
+    "classes": [
+      "G"
+    ],
+    "runtime_pending": false,
+    "capacity_reference_build": "v18e",
+    "rows": [
+      [
+        "V18_H10L70NFC0D8C_03",
+        "R",
+        "harness/data/E39/h8/one_node/L70.NF.C0.D8CH10-s1.json",
+        "1",
+        "off"
+      ]
+    ],
+    "campaign_hold": 10,
+    "nf_ratio_min": 0.9,
+    "pass": 1,
+    "launcher_sha256": "ad8631f42ac6ad792e0fe5c85bebb2d2b88fd47f21255865338f6bf2e7a20e62"
+  },
+  {
+    "cell": "L70.NF.MC.D8C",
+    "group": "L70.NF.MC.D8C",
+    "model": "l70b",
+    "build": "v19d8c",
+    "seed": 1,
+    "expected_s": 4898,
+    "nodes": "active",
+    "active_role": "active",
+    "launcher": "launch_h10_mc_e5d2_one_node.sh",
+    "plan_lane": "R",
+    "one_node": {
+      "schema": "e39.h8.one_node.v1",
+      "lane": "R",
+      "role": "active",
+      "active_role": "active",
+      "node_ordinal": 5,
+      "slot": 1,
+      "model": "l70b",
+      "build": "v19d8c",
+      "kind": "traffic",
+      "arms": [
+        "PROT"
+      ],
+      "expected_s": 4898,
+      "evidence_class": "DEV",
+      "inputs": {
+        "PROT": "harness/data/E39/h10/mc_inputs/L70/inputs_PROT.json"
+      },
+      "sha256": {
+        "harness/data/E39/h10/mc_e5d2/one_node/pair.sh": "2d3b5798d04367ceb72bcb0ae7ca1ee5487ff23faa1b5b35ef96cfcb36678b98",
+        "harness/data/E39/h10/mc_e5d2/one_node/start_arm.sh": "5b4938325826eacdd7e430fe6cd316c0ffdff536eea2f1c2b443c3b6ad956e9d",
+        "harness/data/E39/h10/mc_e5d2/one_node/check_arm.py": "73ef9493680bdf36dc5aab01b77b3e7d1d56ad119ef131dfdf108ef5b40a9076",
+        "harness/data/E39/h10/mc_e5d2/one_node/observe_dc.py": "894689fec11f229371804952a773c02a0fe7dab5b0cd07b0fc4ca671a3157fb1",
+        "harness/data/E39/h10/mc_e5d2/one_node/probe.sh": "26be4a7de43ed87db2d2158ec48a8cbdbef800332d91edf6f30023863e9c8c1a",
+        "harness/data/E39/h10/mc_e5d2/one_node/probe.py": "079e7b07a2e35de555623245077cd5d4525b6d5e80413fef692f648749c6fcea",
+        "harness/data/E39/h10/mc_inputs/L70/inputs_PROT.json": "5934f0de9fb3caeed01682a56c5a34e47bb080654577cc71d596ccd1531e7957",
+        "harness/data/E39/h10/mc_inputs/L70/inputs_C0.json": "b02149ff84668f8eca50e685f002e5615f4d1689f10090d8b6bec53715ea156b",
+        "harness/lib/bg_load.py": "b1791323ed0a5e5e012e5faddfaae1eadb39c5a039ef254b97972cf5d53deef2",
+        "harness/lib/h8_workloads.py": "5073c6d687b6aea47a197be60983b064445d67efd895f5a052719e3f223d2ac0",
+        "harness/lib/random_stop.py": "237a93f34dfd908ecf9aa55a9ec0920e71c5d3a09d3e7bc2134b2ddc628abfee",
+        "cr_cap_starter.sh": "03f13150fc0801fb056d3bceb790b73a321398aeb46c871491cb24afd3a35d95",
+        "harness/lib/cap_read.py": "45ab2adeb074120190271192c91d4dbc766500fd4db517c3e71a4c8f70dbf2cd",
+        "cap_mix.py": "578fff33879d913c2f04ec940a3a7d7555fafaf9ce2bd9fe353f571f6d75bd3c",
+        "olkill_ref.sh": "d9cdd86a2bc6aba5dbf09a5b9f5281cff2fd4b36000d6bba7210ab5ef18c5514",
+        "harness/lib/pinned_streams_v18.py": "6092985e79fb86bc77ea6b58fdfcae185a5e1024cd41e6e39c4a6d8ffc0adf61",
+        "harness/lib/h10_nf_policy.py": "d09edcdb97e0ea17b2f0dc1879a17fd79e3efaa20b52fbe1322287cd781fbba6"
+      },
+      "node_plan_sha256": "03a8b23e1f995abfa10c7c1e18cddf51ed3be79184af823b6e9bc2413404cafe",
+      "runtime_pending": false,
+      "cell": "L70.NF.MC.D8C",
+      "nf_ratio_min": 0.9
+    },
+    "evidence_class": "DEV",
+    "classes": [
+      "G"
+    ],
+    "runtime_pending": false,
+    "capacity_reference_build": "v18e",
+    "rows": [
+      [
+        "V18_H10L70NFMCD8C_05",
+        "R",
+        "harness/data/E39/h8/one_node/L70.NF.MC.D8CH10-s1.json",
+        "1",
+        "off"
+      ]
+    ],
+    "campaign_hold": 10,
+    "nf_ratio_min": 0.9,
+    "pass": 1,
+    "launcher_sha256": "ad8631f42ac6ad792e0fe5c85bebb2d2b88fd47f21255865338f6bf2e7a20e62",
+    "fqdn_retry": {
+      "draw": "V18_H10L70NFMCD8C_05",
+      "previous_draw": "V18_H10L70NFMCD8C_04",
+      "previous_queue": "L70.NF.MC.D8CH10-s1-r4.q",
+      "queue": "L70.NF.MC.D8CH10-s1-r5.q",
+      "previous_queue_sha256": "0c1bcf9b611b452801ae0557a1e8f3318da56687280c9635cad8049346899bdc",
+      "outcomes": {
+        "FAIL": "11c4886e0005d2b3b7105a6a04e9e5346fc5e639ff4727b68b2061e18b9b5af0"
+      },
+      "expected_s_source": "harness/baseline/drivers/L70.NF.MC.D8CH10-s1-r4.q #!expected_s",
+      "previous_entry": {
+        "cell": "L70.NF.MC.D8C",
+        "group": "L70.NF.MC.D8C",
+        "model": "l70b",
+        "build": "v19d8c",
+        "seed": 1,
+        "expected_s": 4898,
+        "nodes": "active",
+        "active_role": "active",
+        "launcher": "launch_h10_mc_e5d2_one_node.sh",
+        "plan_lane": "R",
+        "one_node": {
+          "schema": "e39.h8.one_node.v1",
+          "lane": "R",
+          "role": "active",
+          "active_role": "active",
+          "node_ordinal": 5,
+          "slot": 1,
+          "model": "l70b",
+          "build": "v19d8c",
+          "kind": "traffic",
+          "arms": [
+            "PROT"
+          ],
+          "expected_s": 4898,
+          "evidence_class": "DEV",
+          "inputs": {
+            "PROT": "harness/data/E39/h10/mc_inputs/L70/inputs_PROT.json"
+          },
+          "sha256": {
+            "harness/data/E39/h10/mc_e5d2/one_node/pair.sh": "2d3b5798d04367ceb72bcb0ae7ca1ee5487ff23faa1b5b35ef96cfcb36678b98",
+            "harness/data/E39/h10/mc_e5d2/one_node/start_arm.sh": "5b4938325826eacdd7e430fe6cd316c0ffdff536eea2f1c2b443c3b6ad956e9d",
+            "harness/data/E39/h10/mc_e5d2/one_node/check_arm.py": "73ef9493680bdf36dc5aab01b77b3e7d1d56ad119ef131dfdf108ef5b40a9076",
+            "harness/data/E39/h10/mc_e5d2/one_node/observe_dc.py": "894689fec11f229371804952a773c02a0fe7dab5b0cd07b0fc4ca671a3157fb1",
+            "harness/data/E39/h10/mc_e5d2/one_node/probe.sh": "26be4a7de43ed87db2d2158ec48a8cbdbef800332d91edf6f30023863e9c8c1a",
+            "harness/data/E39/h10/mc_e5d2/one_node/probe.py": "079e7b07a2e35de555623245077cd5d4525b6d5e80413fef692f648749c6fcea",
+            "harness/data/E39/h10/mc_inputs/L70/inputs_PROT.json": "5934f0de9fb3caeed01682a56c5a34e47bb080654577cc71d596ccd1531e7957",
+            "harness/data/E39/h10/mc_inputs/L70/inputs_C0.json": "b02149ff84668f8eca50e685f002e5615f4d1689f10090d8b6bec53715ea156b",
+            "harness/lib/bg_load.py": "b1791323ed0a5e5e012e5faddfaae1eadb39c5a039ef254b97972cf5d53deef2",
+            "harness/lib/h8_workloads.py": "5073c6d687b6aea47a197be60983b064445d67efd895f5a052719e3f223d2ac0",
+            "harness/lib/random_stop.py": "237a93f34dfd908ecf9aa55a9ec0920e71c5d3a09d3e7bc2134b2ddc628abfee",
+            "cr_cap_starter.sh": "03f13150fc0801fb056d3bceb790b73a321398aeb46c871491cb24afd3a35d95",
+            "harness/lib/cap_read.py": "45ab2adeb074120190271192c91d4dbc766500fd4db517c3e71a4c8f70dbf2cd",
+            "cap_mix.py": "578fff33879d913c2f04ec940a3a7d7555fafaf9ce2bd9fe353f571f6d75bd3c",
+            "olkill_ref.sh": "d9cdd86a2bc6aba5dbf09a5b9f5281cff2fd4b36000d6bba7210ab5ef18c5514",
+            "harness/lib/pinned_streams_v18.py": "6092985e79fb86bc77ea6b58fdfcae185a5e1024cd41e6e39c4a6d8ffc0adf61",
+            "harness/lib/h10_nf_policy.py": "d09edcdb97e0ea17b2f0dc1879a17fd79e3efaa20b52fbe1322287cd781fbba6"
+          },
+          "node_plan_sha256": "03a8b23e1f995abfa10c7c1e18cddf51ed3be79184af823b6e9bc2413404cafe",
+          "runtime_pending": false,
+          "cell": "L70.NF.MC.D8C",
+          "nf_ratio_min": 0.9
+        },
+        "evidence_class": "DEV",
+        "classes": [
+          "G"
+        ],
+        "runtime_pending": false,
+        "capacity_reference_build": "v18e",
+        "rows": [
+          [
+            "V18_H10L70NFMCD8C_04",
+            "R",
+            "harness/data/E39/h8/one_node/L70.NF.MC.D8CH10-s1.json",
+            "1",
+            "off"
+          ]
+        ],
+        "campaign_hold": 10,
+        "nf_ratio_min": 0.9,
+        "pass": 1,
+        "launcher_sha256": "ad8631f42ac6ad792e0fe5c85bebb2d2b88fd47f21255865338f6bf2e7a20e62",
+        "time_cutoff_retry": {
+          "draw": "V18_H10L70NFMCD8C_04",
+          "previous_draw": "V18_H10L70NFMCD8C_03",
+          "previous_queue": "L70.NF.MC.D8CH10-s1-r3.q",
+          "skip_sha256": "73614b4c52879754efcb22d61db8fc76f6dc05f0a4bc99821d8b5fae2b325c5c"
+        }
+      }
+    }
+  },
+  {
+    "cell": "G45.NF.C0.D8C",
+    "group": "G45.NF.C0.D8C",
+    "model": "g45a",
+    "build": "v19d8c",
+    "seed": 1,
+    "expected_s": 10800,
+    "nodes": "active",
+    "active_role": "active",
+    "launcher": "launch_h10_mc_e5d2_one_node.sh",
+    "plan_lane": "Q",
+    "one_node": {
+      "schema": "e39.h8.one_node.v1",
+      "lane": "Q",
+      "role": "active",
+      "active_role": "active",
+      "node_ordinal": 3,
+      "slot": 1,
+      "model": "g45a",
+      "build": "v19d8c",
+      "kind": "traffic",
+      "arms": [
+        "C0"
+      ],
+      "expected_s": 10800,
+      "evidence_class": "DEV",
+      "inputs": {
+        "C0": "harness/data/E39/h10/mc_inputs/G45/inputs_C0.json"
+      },
+      "sha256": {
+        "harness/data/E39/h10/mc_e5d2/one_node/pair.sh": "2d3b5798d04367ceb72bcb0ae7ca1ee5487ff23faa1b5b35ef96cfcb36678b98",
+        "harness/data/E39/h10/mc_e5d2/one_node/start_arm.sh": "5b4938325826eacdd7e430fe6cd316c0ffdff536eea2f1c2b443c3b6ad956e9d",
+        "harness/data/E39/h10/mc_e5d2/one_node/check_arm.py": "73ef9493680bdf36dc5aab01b77b3e7d1d56ad119ef131dfdf108ef5b40a9076",
+        "harness/data/E39/h10/mc_e5d2/one_node/observe_dc.py": "894689fec11f229371804952a773c02a0fe7dab5b0cd07b0fc4ca671a3157fb1",
+        "harness/data/E39/h10/mc_e5d2/one_node/probe.sh": "26be4a7de43ed87db2d2158ec48a8cbdbef800332d91edf6f30023863e9c8c1a",
+        "harness/data/E39/h10/mc_e5d2/one_node/probe.py": "079e7b07a2e35de555623245077cd5d4525b6d5e80413fef692f648749c6fcea",
+        "harness/data/E39/h10/mc_inputs/G45/inputs_PROT.json": "f118a0cb52737b5a056949c0c7251ce65886a3b57bddcb5e0e52bc4bedce0e44",
+        "harness/data/E39/h10/mc_inputs/G45/inputs_C0.json": "1aa7a9c6227613397ec14e4ebefa947e1a0057df389051f9cfcd14f1f7651ef8",
+        "harness/lib/bg_load.py": "b1791323ed0a5e5e012e5faddfaae1eadb39c5a039ef254b97972cf5d53deef2",
+        "harness/lib/h8_workloads.py": "5073c6d687b6aea47a197be60983b064445d67efd895f5a052719e3f223d2ac0",
+        "harness/lib/random_stop.py": "237a93f34dfd908ecf9aa55a9ec0920e71c5d3a09d3e7bc2134b2ddc628abfee",
+        "cr_cap_starter.sh": "03f13150fc0801fb056d3bceb790b73a321398aeb46c871491cb24afd3a35d95",
+        "harness/lib/cap_read.py": "45ab2adeb074120190271192c91d4dbc766500fd4db517c3e71a4c8f70dbf2cd",
+        "cap_mix.py": "578fff33879d913c2f04ec940a3a7d7555fafaf9ce2bd9fe353f571f6d75bd3c",
+        "olkill_ref.sh": "d9cdd86a2bc6aba5dbf09a5b9f5281cff2fd4b36000d6bba7210ab5ef18c5514",
+        "harness/lib/pinned_streams_v18.py": "6092985e79fb86bc77ea6b58fdfcae185a5e1024cd41e6e39c4a6d8ffc0adf61",
+        "harness/lib/h10_nf_policy.py": "d09edcdb97e0ea17b2f0dc1879a17fd79e3efaa20b52fbe1322287cd781fbba6"
+      },
+      "node_plan_sha256": "03a8b23e1f995abfa10c7c1e18cddf51ed3be79184af823b6e9bc2413404cafe",
+      "runtime_pending": false,
+      "cell": "G45.NF.C0.D8C",
+      "nf_ratio_min": 0.9,
+      "capacity_pending": true
+    },
+    "evidence_class": "DEV",
+    "classes": [
+      "G"
+    ],
+    "runtime_pending": false,
+    "capacity_reference_build": "v19d3",
+    "rows": [
+      [
+        "V18_H10G45NFC0D8C_02",
+        "Q",
+        "harness/data/E39/h8/one_node/G45.NF.C0.D8CH10-s1.json",
+        "1",
+        "off"
+      ]
+    ],
+    "campaign_hold": 10,
+    "nf_ratio_min": 0.9,
+    "pass": 1,
+    "capacity_pending": true,
+    "launcher_sha256": "ad8631f42ac6ad792e0fe5c85bebb2d2b88fd47f21255865338f6bf2e7a20e62"
+  },
+  {
+    "cell": "G45.NF.MC.D8C",
+    "group": "G45.NF.MC.D8C",
+    "model": "g45a",
+    "build": "v19d8c",
+    "seed": 1,
+    "expected_s": 10800,
+    "nodes": "active",
+    "active_role": "active",
+    "launcher": "launch_h10_mc_e5d2_one_node.sh",
+    "plan_lane": "Q",
+    "one_node": {
+      "schema": "e39.h8.one_node.v1",
+      "lane": "Q",
+      "role": "active",
+      "active_role": "active",
+      "node_ordinal": 3,
+      "slot": 1,
+      "model": "g45a",
+      "build": "v19d8c",
+      "kind": "traffic",
+      "arms": [
+        "PROT"
+      ],
+      "expected_s": 10800,
+      "evidence_class": "DEV",
+      "inputs": {
+        "PROT": "harness/data/E39/h10/mc_inputs/G45/inputs_PROT.json"
+      },
+      "sha256": {
+        "harness/data/E39/h10/mc_e5d2/one_node/pair.sh": "2d3b5798d04367ceb72bcb0ae7ca1ee5487ff23faa1b5b35ef96cfcb36678b98",
+        "harness/data/E39/h10/mc_e5d2/one_node/start_arm.sh": "5b4938325826eacdd7e430fe6cd316c0ffdff536eea2f1c2b443c3b6ad956e9d",
+        "harness/data/E39/h10/mc_e5d2/one_node/check_arm.py": "73ef9493680bdf36dc5aab01b77b3e7d1d56ad119ef131dfdf108ef5b40a9076",
+        "harness/data/E39/h10/mc_e5d2/one_node/observe_dc.py": "894689fec11f229371804952a773c02a0fe7dab5b0cd07b0fc4ca671a3157fb1",
+        "harness/data/E39/h10/mc_e5d2/one_node/probe.sh": "26be4a7de43ed87db2d2158ec48a8cbdbef800332d91edf6f30023863e9c8c1a",
+        "harness/data/E39/h10/mc_e5d2/one_node/probe.py": "079e7b07a2e35de555623245077cd5d4525b6d5e80413fef692f648749c6fcea",
+        "harness/data/E39/h10/mc_inputs/G45/inputs_PROT.json": "f118a0cb52737b5a056949c0c7251ce65886a3b57bddcb5e0e52bc4bedce0e44",
+        "harness/data/E39/h10/mc_inputs/G45/inputs_C0.json": "1aa7a9c6227613397ec14e4ebefa947e1a0057df389051f9cfcd14f1f7651ef8",
+        "harness/lib/bg_load.py": "b1791323ed0a5e5e012e5faddfaae1eadb39c5a039ef254b97972cf5d53deef2",
+        "harness/lib/h8_workloads.py": "5073c6d687b6aea47a197be60983b064445d67efd895f5a052719e3f223d2ac0",
+        "harness/lib/random_stop.py": "237a93f34dfd908ecf9aa55a9ec0920e71c5d3a09d3e7bc2134b2ddc628abfee",
+        "cr_cap_starter.sh": "03f13150fc0801fb056d3bceb790b73a321398aeb46c871491cb24afd3a35d95",
+        "harness/lib/cap_read.py": "45ab2adeb074120190271192c91d4dbc766500fd4db517c3e71a4c8f70dbf2cd",
+        "cap_mix.py": "578fff33879d913c2f04ec940a3a7d7555fafaf9ce2bd9fe353f571f6d75bd3c",
+        "olkill_ref.sh": "d9cdd86a2bc6aba5dbf09a5b9f5281cff2fd4b36000d6bba7210ab5ef18c5514",
+        "harness/lib/pinned_streams_v18.py": "6092985e79fb86bc77ea6b58fdfcae185a5e1024cd41e6e39c4a6d8ffc0adf61",
+        "harness/lib/h10_nf_policy.py": "d09edcdb97e0ea17b2f0dc1879a17fd79e3efaa20b52fbe1322287cd781fbba6"
+      },
+      "node_plan_sha256": "03a8b23e1f995abfa10c7c1e18cddf51ed3be79184af823b6e9bc2413404cafe",
+      "runtime_pending": false,
+      "cell": "G45.NF.MC.D8C",
+      "nf_ratio_min": 0.9,
+      "capacity_pending": true
+    },
+    "evidence_class": "DEV",
+    "classes": [
+      "G"
+    ],
+    "runtime_pending": false,
+    "capacity_reference_build": "v19d3",
+    "rows": [
+      [
+        "V18_H10G45NFMCD8C_02",
+        "Q",
+        "harness/data/E39/h8/one_node/G45.NF.MC.D8CH10-s1.json",
+        "1",
+        "off"
+      ]
+    ],
+    "campaign_hold": 10,
+    "nf_ratio_min": 0.9,
+    "pass": 1,
+    "capacity_pending": true,
+    "launcher_sha256": "ad8631f42ac6ad792e0fe5c85bebb2d2b88fd47f21255865338f6bf2e7a20e62"
+  }
+]

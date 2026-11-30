@@ -1,0 +1,54 @@
+{
+  "schema": "e39.b4_cell.v1",
+  "cell": "GO.LB1MONE.RB.GO1",
+  "method": "RS",
+  "topology": "configs/baseline_gptoss_b4_c0.json",
+  "topology_sha256": "@TOPOLOGY_SHA256@",
+  "build": "v19d8cgo1",
+  "srt": "be29c67c7a3bbec1",
+  "launch_env": {
+    "PYTHONPATH": "@MENDSET_BUILDS@/v19d8cgo1/python",
+    "NCCL_DEBUG": "INFO"
+  },
+  "seed": 3366532,
+  "traffic_seed": 1,
+  "slot": 1,
+  "stop_rank": 2,
+  "at_token": 1024,
+  "max_new": 2048,
+  "headroom": 256,
+  "prompt_repeat": 0,
+  "workload": "agentx",
+  "duration_s": 1800,
+  "warmup_s": 300,
+  "ranks": [
+    0
+  ],
+  "stop_window": {
+    "profile": "GO.long",
+    "decode_tok_s": 25,
+    "selection_s": 1.5,
+    "source": "record draw arm bringup.json",
+    "source_sha256": "a4c3ba271e4148bdcd285e8483badbc7edb00f7257edefeb12205af6b185053a",
+    "basis": "the anchor decodes in one batch with the background turn of at least 801053 prompt tokens (the subset min input): the step is at least the 1M step 0.106924 s scaled linearly to 801053 tokens = 0.0824 s, so the anchor rate is at most 12.1 tok/s, registered at 2 x that, 25 tok/s (b4_ready.window: max_new 2048 >= K 1024 + headroom 256 + 288 reserve + 38 selection)"
+  },
+  "timeout_s": 4564,
+  "agentx_client": "harness/lib/h11_longload.py",
+  "agentx_client_sha256": "@AGENTX_CLIENT_SHA256@",
+  "load": "lb11:1",
+  "point": "LB",
+  "subset": "harness/data/E39/h15/loads/lb_goss_1m_r1.json",
+  "registered": "harness/data/E39/h15/loads/REGISTERED_goss_r1.sha256",
+  "long_min_tokens": 786432,
+  "expected_s": 8689,
+  "expected_s_arithmetic": "LB RB: prefill rate 2836.2 tok/s (1040000 tokens in 366.683 s), step 0.110895 s (1M TPOT plus the slowest 2K TPOT), worst turn input 863287 -> prefill 304.4 s, 4096 output tokens -> 454.2 s, turn 758.6 s, anchor stop at max(prefill, 300 s) + 1024 x step = 417.9 s, stopped turn ends at 1521.3 s (detection 7 s, stop and down proof 37 s, reboot wait 60 s, restart 240 s, re-prefill, the rest of the turn), client 2588.6 s = max(stopped turn end, 1800 s arrivals + one turn) + 30 s finalize, wall 2896.2 s = 16.6 pre (claims, warm read 14.6 s) + 240 up (180 ready + 60 dispatch, markers, preflight) + 10 flush and driver + client + 41.0 tail (down 41), expected_s = 3 x 2896.2 = 8689, timeout_s = 3 x 1521.3 s (the stopped turn, the longest request) = 4564",
+  "matched_lane": "G",
+  "rs": {
+    "cache_root": "@HF_HUB_CACHE@",
+    "weight_dir": "@MENDSET_MODELS@/gpt-oss-120b-yarn1m",
+    "warm_timeout_s": 600,
+    "ready_timeout_s": 2040,
+    "restart": "same_node",
+    "reboot_wait_s": 60
+  }
+}

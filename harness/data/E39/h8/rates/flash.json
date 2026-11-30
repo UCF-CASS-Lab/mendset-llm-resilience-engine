@@ -1,0 +1,32 @@
+{
+  "schema": "e39.h8.capacity_rates.v1",
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "arm": "C0",
+  "workload": "sharegpt",
+  "capacity_req_s": 3.9628334180524756,
+  "n": 1,
+  "host": "node",
+  "case_key": "sharegpt|deepseek-ai/DeepSeek-V4-Flash|2dcbde9cd38e842d|C0|topology=h8_flash_v18rc5_unarmed_graphs_1node|kv=131072|tier=none|nofault|a1ef33c22f16baf03e04b618407557faed5e7180e3a9032829d94b946221e3ab|cb5d1328f936a6be317c7a7e379b52451c2abead1f5241daf075e436efc0e290|client=8fb5076d19816f4032b6fab6561c07d178ff1768c374f514fb764778d28fec8c",
+  "rates": {
+    "low": "0.990708",
+    "medium": "1.981417",
+    "high": "2.972125"
+  },
+  "source": [
+    {
+      "path": "${MENDSET_ROOT}/runs/drills/drill_V18_H8FLCAPC0_01_h8e5r2/backend/C0/capacity/CR-CAP_sharegpt_r1",
+      "rate": 3.9628334180524756,
+      "case_key": "sharegpt|deepseek-ai/DeepSeek-V4-Flash|2dcbde9cd38e842d|C0|topology=h8_flash_v18rc5_unarmed_graphs_1node|kv=131072|tier=none|nofault|a1ef33c22f16baf03e04b618407557faed5e7180e3a9032829d94b946221e3ab|cb5d1328f936a6be317c7a7e379b52451c2abead1f5241daf075e436efc0e290|client=8fb5076d19816f4032b6fab6561c07d178ff1768c374f514fb764778d28fec8c",
+      "host": "node",
+      "start_epoch": 1791968953.157927,
+      "sha256": {
+        "${MENDSET_ROOT}/runs/drills/drill_V18_H8FLCAPC0_01_h8e5r2/backend/C0/capacity/CR-CAP_sharegpt_r1/cap.START": "5d4b29d53d0bcfc48dfff32ce8d4ad8c132dac7a9dbfe844559bd89146cf75d5",
+        "${MENDSET_ROOT}/runs/drills/drill_V18_H8FLCAPC0_01_h8e5r2/backend/C0/capacity/CR-CAP_sharegpt_r1/cap.DONE": "80fff9faebb1c168dbbaf0e172493d79be935dfd525551d5da84733d977e5c62",
+        "${MENDSET_ROOT}/runs/drills/drill_V18_H8FLCAPC0_01_h8e5r2/backend/C0/capacity/CR-CAP_sharegpt_r1/CR-CAP_sharegpt_r1.jsonl": "8ebc4fe355741540773edbdbeec783c59f968bebeb7528af61222601e7eaeaa0",
+        "${MENDSET_ROOT}/runs/drills/drill_V18_H8FLCAPC0_01_h8e5r2/backend/C0/capacity/CR-CAP_sharegpt_r1/CR-CAP_sharegpt_r1.expected.json": "e1a87aebdbd88810acd431abfc12a466062be2108df2e8dacdcc48e89e845d3c"
+      }
+    }
+  ],
+  "measured": true,
+  "model_key": "flash"
+}

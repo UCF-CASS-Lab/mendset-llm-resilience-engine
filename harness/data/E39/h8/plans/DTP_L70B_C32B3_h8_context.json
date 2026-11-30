@@ -1,0 +1,48 @@
+{
+ "case": "DTP_L70B_C32B3",
+ "case_index": 103,
+ "control": "none",
+ "flags": "off",
+ "headroom": 256,
+ "max_new": 512,
+ "params_sha256": "1ae7c316cd03a0d13829d37058d9c334dd769ade44998f4f6525e737200254b8",
+ "ranks": [
+  1,
+  2,
+  3
+ ],
+ "schema": "e39.random_stop_plan.h8_context.v1",
+ "seed": "3366532",
+ "slots": [
+  {
+   "rank": 2,
+   "slot": 1,
+   "stop_token": 205
+  },
+  {
+   "rank": 3,
+   "slot": 2,
+   "stop_token": 240
+  },
+  {
+   "rank": 1,
+   "slot": 3,
+   "stop_token": 212
+  },
+  {
+   "rank": 2,
+   "slot": 4,
+   "stop_token": 224
+  },
+  {
+   "rank": 3,
+   "slot": 5,
+   "stop_token": 208
+  }
+ ],
+ "stop_tokens": [
+  200,
+  256
+ ],
+ "tp": 4
+}

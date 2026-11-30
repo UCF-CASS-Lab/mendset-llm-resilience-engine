@@ -1,0 +1,49 @@
+{
+  "schema": "e39.b4_cell.v1",
+  "cell": "FL.AX512L.B4K.R9",
+  "method": "B4K",
+  "topology": "configs/baseline_flash_b4k_c0.json",
+  "topology_sha256": "@TOPOLOGY_SHA256@",
+  "build": "v18rc9e5a",
+  "srt": "24e827689fd775b4",
+  "launch_env": {
+    "PYTHONPATH": "@MENDSET_BUILDS@/v18rc9/python",
+    "NCCL_DEBUG": "INFO"
+  },
+  "seed": 3366532,
+  "traffic_seed": 1,
+  "slot": 1,
+  "stop_rank": 3,
+  "at_token": 132,
+  "max_new": 16384,
+  "headroom": 256,
+  "prompt_repeat": 0,
+  "workload": "agentx",
+  "duration_s": 1440,
+  "warmup_s": 300,
+  "ranks": [
+    0,
+    1,
+    2,
+    3,
+    3
+  ],
+  "stop_window": {
+    "profile": "FL.long",
+    "peak_decode_tok_s": 109.62152735290589,
+    "source": "record draw draw_V18_H8FLC32B4_01 streams.json",
+    "source_sha256": "53756c2e3079f444ba00861ad9c87933d8dcceb4155acbc05fc4e9fe90e8afb1",
+    "decode_tok_s": 140,
+    "selection_s": 1.5,
+    "minimum_max_new": 2648
+  },
+  "point": "AXL",
+  "agentx_client": "harness/lib/h11_longload.py",
+  "load": "ax11:1",
+  "subset": "harness/data/E39/h12/loads/ax_fl_512k_r1.json",
+  "registered": "harness/data/E39/h12/loads/REGISTERED.sha256",
+  "agentx_client_sha256": "@AGENTX_CLIENT_SHA256@",
+  "long_min_tokens": 393216,
+  "reroute": "full",
+  "matched_lane": "G"
+}

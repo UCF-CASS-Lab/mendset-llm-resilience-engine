@@ -1,0 +1,1 @@
+GH200: 96 GB HBM per GPU, 120 GB LPDDR per superchip, 4 per node.

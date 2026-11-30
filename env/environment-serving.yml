@@ -1,0 +1,10 @@
+# Conda part of the serving environment: Python and the packaging tools only.
+# Every other package is pinned in requirements-serving.txt and installed with --no-deps by install.sh.
+name: mendset-serving
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.15
+  - pip=26.1.2
+  - wheel=0.47.0
+  - packaging=26.2

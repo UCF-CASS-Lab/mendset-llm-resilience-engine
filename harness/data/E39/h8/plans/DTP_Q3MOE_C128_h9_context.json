@@ -1,0 +1,49 @@
+{
+ "case": "DTP_Q3MOE_C128",
+ "case_index": 130,
+ "control": "none",
+ "flags": "off",
+ "headroom": 256,
+ "max_new": 3584,
+ "params_sha256": "6fe54f41174bc8e2d556b3465708db5ac0ca8fc2084e0f2e1bf2e1e40a558b36",
+ "ranks": [
+  1,
+  2,
+  3
+ ],
+ "schema": "e39.random_stop_plan.h9_context.v1",
+ "seed": "3366532",
+ "slots": [
+  {
+   "rank": 2,
+   "slot": 1,
+   "stop_token": 2687
+  },
+  {
+   "rank": 3,
+   "slot": 2,
+   "stop_token": 2343
+  },
+  {
+   "rank": 1,
+   "slot": 3,
+   "stop_token": 2339
+  },
+  {
+   "rank": 2,
+   "slot": 4,
+   "stop_token": 2998
+  },
+  {
+   "rank": 3,
+   "slot": 5,
+   "stop_token": 2955
+  }
+ ],
+ "stop_lead_s": 2.0,
+ "stop_tokens": [
+  2300,
+  3000
+ ],
+ "tp": 4
+}

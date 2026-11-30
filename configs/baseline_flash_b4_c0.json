@@ -1,0 +1,38 @@
+{
+  "name": "h10_b4_flash_c0_ctx1m",
+  "tp": 4,
+  "gpus_per_node": 4,
+  "ingest_rank": 0,
+  "cp_port": 29800,
+  "relay_port": 8000,
+  "instances": [
+    {
+      "name": "X",
+      "model": "deepseek-ai/DeepSeek-V4-Flash",
+      "node_index": 0,
+      "port": 30000,
+      "cp_base": 0,
+      "env_prefix": "${MENDSET_ENV}",
+      "mem_fraction": 0.85,
+      "max_total_tokens": 1048576,
+      "readiness_timeout_s": 1800,
+      "arch_allowlist": [
+        "DeepseekV4ForCausalLM"
+      ],
+      "launch_cmd": "env TVM_FFI_CACHE_DIR=${MENDSET_JIT}/tvm DG_JIT_CACHE_DIR=${MENDSET_JIT}/dg SGLANG_DSV4_COMPRESS_STATE_DTYPE=bf16 GHOSTSERVE_MARLIN_EP_ZERO=1 sglang serve --trust-remote-code --model-path '{model}' --tp '{tp}' --nnodes '{nnodes}' --node-rank '{node_rank}' --dist-init-addr '{dist_init_addr}' --enable-dp-attention --enable-dp-attention-local-control-broadcast --dp-size 4 --moe-a2a-backend none --ep-size 4 --moe-runner-backend marlin --mem-fraction-static '{mem_fraction}' --max-total-tokens '{max_total_tokens}' --host 0.0.0.0 --port '{port}'",
+      "span": [
+        {
+          "node_index": 0,
+          "gpus": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "tokenizer": "deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ],
+  "spares": []
+}

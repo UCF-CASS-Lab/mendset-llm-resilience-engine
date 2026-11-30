@@ -1,0 +1,24 @@
+{
+ "GO.AX.1M.ONE": {
+  "band": "1M",
+  "basis": "GO.AX.1M.ONE: refit to the measured gpt-oss-120b rates of the bring-up V18_H15GOSYN1MBRUP_02 (1040000-token prefill 366.683 s, decode TPOT 0.106924 s at 1M, 9.34 tokens/s). The scheduler runs prefill first, so the anchor (41 prompt tokens, sent 300 s after the background turn) decodes only after the background turn's prefill ends, then in the same batch. Stop token 1024 on rank 2: 82 s (step 0.08 s) to 133 s (worst protected step 0.130 s) into the joint decode, the background turn then at most about 2250 of its 4096 tokens (a head start of at most 1200 tokens when its prefill ends before the anchor arrives), so the stop is early in the decode of both requests. max_new 2048: the anchor ends while the background turn still decodes (no prefill stall), 1024 resumed tokens.",
+  "dataset": "agentx",
+  "level": "ONE",
+  "max_new": 2048,
+  "model": "GO",
+  "subset": "harness/data/E39/h15/loads/ax_goss_1m_r1.json",
+  "stop_rank": 2,
+  "stop_token": 1024
+ },
+ "GO.LB.1M.ONE": {
+  "band": "1M",
+  "basis": "GO.LB.1M.ONE: refit to the measured gpt-oss-120b rates of the bring-up V18_H15GOSYN1MBRUP_02 (1040000-token prefill 366.683 s, decode TPOT 0.106924 s at 1M, 9.34 tokens/s). The scheduler runs prefill first, so the anchor (41 prompt tokens, sent 300 s after the background item) decodes only after the background item's prefill ends, then in the same batch. Stop token 1024 on rank 2: 82 s (step 0.08 s) to 133 s (worst protected step 0.130 s) into the joint decode, the background item then at most about 2250 of its 4096 tokens (a head start of at most 1200 tokens when its prefill ends before the anchor arrives), so the stop is early in the decode of both requests. max_new 2048: the anchor ends while the background item still decodes (no prefill stall), 1024 resumed tokens.",
+  "dataset": "longbench",
+  "level": "ONE",
+  "max_new": 2048,
+  "model": "GO",
+  "subset": "harness/data/E39/h15/loads/lb_goss_1m_r1.json",
+  "stop_rank": 2,
+  "stop_token": 1024
+ }
+}

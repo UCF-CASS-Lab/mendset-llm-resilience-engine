@@ -1,0 +1,46 @@
+{
+ "case": "OLK_W1B3_SG2_H2",
+ "case_index": 4,
+ "control": "none",
+ "flags": "admit",
+ "params_sha256": "2aa00a475567679a4e5113ee5ff143385ea3f764a329d4bb3a5e07c2d61cb0cb",
+ "ranks": [
+  1,
+  2,
+  3
+ ],
+ "schema": "e39.random_stop_plan.v2",
+ "seed": "3366532",
+ "slots": [
+  {
+   "rank": 2,
+   "slot": 1,
+   "stop_token": 298
+  },
+  {
+   "rank": 3,
+   "slot": 2,
+   "stop_token": 510
+  },
+  {
+   "rank": 1,
+   "slot": 3,
+   "stop_token": 232
+  },
+  {
+   "rank": 2,
+   "slot": 4,
+   "stop_token": 344
+  },
+  {
+   "rank": 3,
+   "slot": 5,
+   "stop_token": 382
+  }
+ ],
+ "stop_tokens": [
+  200,
+  700
+ ],
+ "tp": 4
+}

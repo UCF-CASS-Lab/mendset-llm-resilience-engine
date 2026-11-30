@@ -1,0 +1,46 @@
+{
+ "case": "CORE0_W1",
+ "case_index": 3,
+ "control": "none",
+ "flags": "admit",
+ "params_sha256": "0b48166433c1b4ef2637ff146b3df80f819535cd7acc6774dd68c672755ec3ed",
+ "ranks": [
+  1,
+  2,
+  3
+ ],
+ "schema": "e39.random_stop_plan.v2",
+ "seed": "3366532",
+ "slots": [
+  {
+   "rank": 1,
+   "slot": 1,
+   "stop_token": 566
+  },
+  {
+   "rank": 2,
+   "slot": 2,
+   "stop_token": 584
+  },
+  {
+   "rank": 3,
+   "slot": 3,
+   "stop_token": 635
+  },
+  {
+   "rank": 1,
+   "slot": 4,
+   "stop_token": 694
+  },
+  {
+   "rank": 2,
+   "slot": 5,
+   "stop_token": 443
+  }
+ ],
+ "stop_tokens": [
+  200,
+  700
+ ],
+ "tp": 4
+}

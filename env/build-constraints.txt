@@ -1,0 +1,9 @@
+# Build backend pins for the editable SGLang install (pip --build-constraint).
+# These are the versions the tested install resolved.
+packaging==26.3
+semantic_version==2.10.0
+setuptools==84.2.1
+setuptools-rust==1.13.0
+setuptools-scm==10.3.4
+vcs-versioning==2.6.0
+wheel==0.48.0

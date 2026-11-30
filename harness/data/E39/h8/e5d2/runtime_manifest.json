@@ -1,0 +1,11 @@
+{
+  "build": "v19d2",
+  "pin": "${MENDSET_BUILDS}/v19d2",
+  "srt": "ff08dc83c486f931",
+  "base_pin": "${MENDSET_BUILDS}/v19d",
+  "base_srt": "c23cc7726b8448fd",
+  "patch": "harness/data/E39/h8/e5d2/v19d2_vs_v19d.patch",
+  "patch_sha256": "fbf493cf1b0f8812f61819d8654aff82bfc51d0b59045fbba0131c2df725990a",
+  "python_files_hash": "e77e5476e1582558",
+  "evidence_class": "DEV"
+}

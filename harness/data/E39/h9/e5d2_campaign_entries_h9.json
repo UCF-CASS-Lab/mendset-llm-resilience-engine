@@ -1,0 +1,2328 @@
+[
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.C128.M",
+    "cell": "Q3M.C128.M",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3420,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.C128.M",
+    "rows": [
+      [
+        "V18_H9Q3MC128M_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_C128_h8_context.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "shape=C128",
+        "tp=q3moe"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.C128.B3",
+    "cell": "Q3M.C128.B3",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3900,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.C128.B3",
+    "rows": [
+      [
+        "V18_H9Q3MC128B3_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_C128B3_h9_context.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "shape=C128",
+        "tp=q3moe",
+        "arm=b3",
+        "lead=2"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGH.M",
+    "cell": "Q3M.SGH.M",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3960,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGH.M",
+    "rows": [
+      [
+        "V18_H9Q3MSGHM_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_T1_SG3_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "load=sharegpt:high",
+        "shape=T1",
+        "tp=q3moe"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "high",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGH.B3",
+    "cell": "Q3M.SGH.B3",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3840,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGH.B3",
+    "rows": [
+      [
+        "V18_H9Q3MSGHB3_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_T1B3_SG3_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "load=sharegpt:high",
+        "shape=T1",
+        "tp=q3moe",
+        "arm=b3"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "high",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.C32.M",
+    "cell": "Q3M.C32.M",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 2100,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.C32.M",
+    "rows": [
+      [
+        "V18_H9Q3MC32M_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_C32_h9_context.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "shape=C32",
+        "tp=q3moe",
+        "lead=2"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.C32.B3",
+    "cell": "Q3M.C32.B3",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 2700,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.C32.B3",
+    "rows": [
+      [
+        "V18_H9Q3MC32B3_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_C32B3_h9_context.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "shape=C32",
+        "tp=q3moe",
+        "arm=b3",
+        "lead=2"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGM.M",
+    "cell": "Q3M.SGM.M",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3480,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGM.M",
+    "rows": [
+      [
+        "V18_H9Q3MSGMM_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_T1_SG2_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "load=sharegpt:medium",
+        "shape=T1",
+        "tp=q3moe"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "medium",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGM.B3",
+    "cell": "Q3M.SGM.B3",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3840,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGM.B3",
+    "rows": [
+      [
+        "V18_H9Q3MSGMB3_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_T1B3_SG2_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "load=sharegpt:medium",
+        "shape=T1",
+        "tp=q3moe",
+        "arm=b3"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "medium",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGL.M",
+    "cell": "Q3M.SGL.M",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3480,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGL.M",
+    "rows": [
+      [
+        "V18_H9Q3MSGLM_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_T1_SG1_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "load=sharegpt:low",
+        "shape=T1",
+        "tp=q3moe"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "low",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGL.B3",
+    "cell": "Q3M.SGL.B3",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3840,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGL.B3",
+    "rows": [
+      [
+        "V18_H9Q3MSGLB3_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_T1B3_SG1_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "load=sharegpt:low",
+        "shape=T1",
+        "tp=q3moe",
+        "arm=b3"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "low",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.C128.M",
+    "cell": "L70.C128.M",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3300,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.C128.M",
+    "rows": [
+      [
+        "V18_H9L70C128M_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_C128_h8_context.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "shape=C128",
+        "tp=l70b"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.C128.B3",
+    "cell": "L70.C128.B3",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3780,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.C128.B3",
+    "rows": [
+      [
+        "V18_H9L70C128B3_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_C128B3_h9_context.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "shape=C128",
+        "tp=l70b",
+        "arm=b3",
+        "lead=2"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.SGH.M",
+    "cell": "L70.SGH.M",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3840,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.SGH.M",
+    "rows": [
+      [
+        "V18_H9L70SGHM_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_T1_SG3_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "load=sharegpt:high",
+        "shape=T1",
+        "tp=l70b"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "high",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.SGH.B3",
+    "cell": "L70.SGH.B3",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3720,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.SGH.B3",
+    "rows": [
+      [
+        "V18_H9L70SGHB3_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_T1B3_SG3_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "load=sharegpt:high",
+        "shape=T1",
+        "tp=l70b",
+        "arm=b3"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "high",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.C32.M",
+    "cell": "L70.C32.M",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 1980,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.C32.M",
+    "rows": [
+      [
+        "V18_H9L70C32M_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_C32_h9_context.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "shape=C32",
+        "tp=l70b",
+        "lead=2"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.C32.B3",
+    "cell": "L70.C32.B3",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 2580,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.C32.B3",
+    "rows": [
+      [
+        "V18_H9L70C32B3_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_C32B3_h9_context.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "shape=C32",
+        "tp=l70b",
+        "arm=b3",
+        "lead=2"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.SGM.M",
+    "cell": "L70.SGM.M",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3360,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.SGM.M",
+    "rows": [
+      [
+        "V18_H9L70SGMM_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_T1_SG2_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "load=sharegpt:medium",
+        "shape=T1",
+        "tp=l70b"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "medium",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.SGM.B3",
+    "cell": "L70.SGM.B3",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3720,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.SGM.B3",
+    "rows": [
+      [
+        "V18_H9L70SGMB3_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_T1B3_SG2_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "load=sharegpt:medium",
+        "shape=T1",
+        "tp=l70b",
+        "arm=b3"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "medium",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.SGL.M",
+    "cell": "L70.SGL.M",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3360,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.SGL.M",
+    "rows": [
+      [
+        "V18_H9L70SGLM_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_T1_SG1_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "load=sharegpt:low",
+        "shape=T1",
+        "tp=l70b"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "low",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.SGL.B3",
+    "cell": "L70.SGL.B3",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3720,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.SGL.B3",
+    "rows": [
+      [
+        "V18_H9L70SGLB3_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_T1B3_SG1_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "load=sharegpt:low",
+        "shape=T1",
+        "tp=l70b",
+        "arm=b3"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "low",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.C128.M",
+    "cell": "Q3M.C128.M",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3420,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.C128.M",
+    "rows": [
+      [
+        "V18_H9Q3MC128M_02",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_C128_h9_context.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "shape=C128",
+        "tp=q3moe",
+        "lead=2"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.C128.M",
+    "cell": "L70.C128.M",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3300,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.C128.M",
+    "rows": [
+      [
+        "V18_H9L70C128M_02",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_C128_h9_context.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "shape=C128",
+        "tp=l70b",
+        "lead=2"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.C8.M",
+    "cell": "Q3M.C8.M",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 1980,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.C8.M",
+    "rows": [
+      [
+        "V18_H9Q3MC8M_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_C8_h9_context.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "shape=C8",
+        "tp=q3moe",
+        "lead=2"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.C8.B3",
+    "cell": "Q3M.C8.B3",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 2580,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.C8.B3",
+    "rows": [
+      [
+        "V18_H9Q3MC8B3_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_C8B3_h9_context.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "shape=C8",
+        "tp=q3moe",
+        "arm=b3",
+        "lead=2"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.C8.M",
+    "cell": "L70.C8.M",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 1860,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.C8.M",
+    "rows": [
+      [
+        "V18_H9L70C8M_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_C8_h9_context.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "shape=C8",
+        "tp=l70b",
+        "lead=2"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.C8.B3",
+    "cell": "L70.C8.B3",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 2460,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.C8.B3",
+    "rows": [
+      [
+        "V18_H9L70C8B3_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_C8B3_h9_context.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "shape=C8",
+        "tp=l70b",
+        "arm=b3",
+        "lead=2"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.C128.M",
+    "cell": "Q3M.C128.M",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3420,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.C128.M",
+    "rows": [
+      [
+        "V18_H9Q3MC128M_03",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_C128_h9_context.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "shape=C128",
+        "tp=q3moe",
+        "lead=2"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.C128.B3",
+    "cell": "Q3M.C128.B3",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3900,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.C128.B3",
+    "rows": [
+      [
+        "V18_H9Q3MC128B3_02",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_C128B3_h9_context.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "shape=C128",
+        "tp=q3moe",
+        "arm=b3",
+        "lead=2"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.C128.M",
+    "cell": "Q3M.C128.M",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3420,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.C128.M",
+    "rows": [
+      [
+        "V18_H9Q3MC128M_04",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_C128_h9_context.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "shape=C128",
+        "tp=q3moe",
+        "lead=2"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.C128.M",
+    "cell": "Q3M.C128.M",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3420,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.C128.M",
+    "rows": [
+      [
+        "V18_H9Q3MC128M_05",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_C128_h9_context.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "shape=C128",
+        "tp=q3moe",
+        "lead=2"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGH.M.D3H9",
+    "cell": "Q3M.SGH.M.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3960,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGH.M.D3H9",
+    "rows": [
+      [
+        "V18_H9Q3MSGHMD3_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_T1_SG3_h8r4.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "load=sharegpt:high",
+        "shape=T1",
+        "tp=q3moe"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "high",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGH.M.D3H9",
+    "cell": "Q3M.SGH.M.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3960,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGH.M.D3H9",
+    "rows": [
+      [
+        "V18_H9Q3MSGHMD3_02",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_T1_SG3_h8r4.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "load=sharegpt:high",
+        "shape=T1",
+        "tp=q3moe"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "high",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGH.B3.D3H9",
+    "cell": "Q3M.SGH.B3.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3840,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGH.B3.D3H9",
+    "rows": [
+      [
+        "V18_H9Q3MSGHB3D3_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_T1B3_SG3_h8r4.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "load=sharegpt:high",
+        "shape=T1",
+        "tp=q3moe",
+        "arm=b3"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "high",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.C128.M.D3H9",
+    "cell": "Q3M.C128.M.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3420,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.C128.M.D3H9",
+    "rows": [
+      [
+        "V18_H9Q3MC128MD3_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_C128_h9_context.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "shape=C128",
+        "tp=q3moe",
+        "lead=2"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.C128.B3.D3H9",
+    "cell": "Q3M.C128.B3.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3900,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.C128.B3.D3H9",
+    "rows": [
+      [
+        "V18_H9Q3MC128B3D3_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_C128B3_h9_context.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "shape=C128",
+        "tp=q3moe",
+        "arm=b3",
+        "lead=2"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.C128.B3.D3H9",
+    "cell": "Q3M.C128.B3.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3900,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.C128.B3.D3H9",
+    "rows": [
+      [
+        "V18_H9Q3MC128B3D3_02",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_C128B3_h9_context.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "shape=C128",
+        "tp=q3moe",
+        "arm=b3",
+        "lead=2"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.C32.M.D3H9",
+    "cell": "Q3M.C32.M.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 2100,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.C32.M.D3H9",
+    "rows": [
+      [
+        "V18_H9Q3MC32MD3_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_C32_h9_context.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "shape=C32",
+        "tp=q3moe",
+        "lead=2"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.C32.M.D3H9",
+    "cell": "Q3M.C32.M.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 2100,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.C32.M.D3H9",
+    "rows": [
+      [
+        "V18_H9Q3MC32MD3_02",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_C32_h9_context.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "shape=C32",
+        "tp=q3moe",
+        "lead=2"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.C32.B3.D3H9",
+    "cell": "Q3M.C32.B3.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 2700,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.C32.B3.D3H9",
+    "rows": [
+      [
+        "V18_H9Q3MC32B3D3_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_C32B3_h9_context.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "shape=C32",
+        "tp=q3moe",
+        "arm=b3",
+        "lead=2"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.C8.M.D3H9",
+    "cell": "Q3M.C8.M.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 1980,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.C8.M.D3H9",
+    "rows": [
+      [
+        "V18_H9Q3MC8MD3_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_C8_h9_context.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "shape=C8",
+        "tp=q3moe",
+        "lead=2"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.C8.B3.D3H9",
+    "cell": "Q3M.C8.B3.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 2580,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.C8.B3.D3H9",
+    "rows": [
+      [
+        "V18_H9Q3MC8B3D3_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_C8B3_h9_context.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "shape=C8",
+        "tp=q3moe",
+        "arm=b3",
+        "lead=2"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.SGH.M.D3H9",
+    "cell": "L70.SGH.M.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3840,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.SGH.M.D3H9",
+    "rows": [
+      [
+        "V18_H9L70SGHMD3_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_T1_SG3_h8r4.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "load=sharegpt:high",
+        "shape=T1",
+        "tp=l70b"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "high",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.SGH.B3.D3H9",
+    "cell": "L70.SGH.B3.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3720,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.SGH.B3.D3H9",
+    "rows": [
+      [
+        "V18_H9L70SGHB3D3_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_T1B3_SG3_h8r4.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "load=sharegpt:high",
+        "shape=T1",
+        "tp=l70b",
+        "arm=b3"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "high",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.C128.M.D3H9",
+    "cell": "L70.C128.M.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3300,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.C128.M.D3H9",
+    "rows": [
+      [
+        "V18_H9L70C128MD3_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_C128_h9_context.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "shape=C128",
+        "tp=l70b",
+        "lead=2"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.C128.B3.D3H9",
+    "cell": "L70.C128.B3.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3780,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.C128.B3.D3H9",
+    "rows": [
+      [
+        "V18_H9L70C128B3D3_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_C128B3_h9_context.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "shape=C128",
+        "tp=l70b",
+        "arm=b3",
+        "lead=2"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.C32.M.D3H9",
+    "cell": "L70.C32.M.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 1980,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.C32.M.D3H9",
+    "rows": [
+      [
+        "V18_H9L70C32MD3_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_C32_h9_context.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "shape=C32",
+        "tp=l70b",
+        "lead=2"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.C32.B3.D3H9",
+    "cell": "L70.C32.B3.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 2580,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.C32.B3.D3H9",
+    "rows": [
+      [
+        "V18_H9L70C32B3D3_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_C32B3_h9_context.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "shape=C32",
+        "tp=l70b",
+        "arm=b3",
+        "lead=2"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.C8.M.D3H9",
+    "cell": "L70.C8.M.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 1860,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.C8.M.D3H9",
+    "rows": [
+      [
+        "V18_H9L70C8MD3_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_C8_h9_context.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "shape=C8",
+        "tp=l70b",
+        "lead=2"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.C8.B3.D3H9",
+    "cell": "L70.C8.B3.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 2460,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.C8.B3.D3H9",
+    "rows": [
+      [
+        "V18_H9L70C8B3D3_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_C8B3_h9_context.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "shape=C8",
+        "tp=l70b",
+        "arm=b3",
+        "lead=2"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.C128.B3.D3H9",
+    "cell": "L70.C128.B3.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3780,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.C128.B3.D3H9",
+    "rows": [
+      [
+        "V18_H9L70C128B3D3_02",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_C128B3_h9_context.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "shape=C128",
+        "tp=l70b",
+        "arm=b3",
+        "lead=2"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGM.M",
+    "cell": "Q3M.SGM.M",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3480,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGM.M",
+    "rows": [
+      [
+        "V18_H9Q3MSGMM_02",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_T1_SG2_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "load=sharegpt:medium",
+        "shape=T1",
+        "tp=q3moe",
+        "lead=3.6"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "medium",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGM.B3",
+    "cell": "Q3M.SGM.B3",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3840,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGM.B3",
+    "rows": [
+      [
+        "V18_H9Q3MSGMB3_02",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_T1B3_SG2_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "load=sharegpt:medium",
+        "shape=T1",
+        "tp=q3moe",
+        "arm=b3",
+        "lead=2.7"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "medium",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGL.B3",
+    "cell": "Q3M.SGL.B3",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3840,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGL.B3",
+    "rows": [
+      [
+        "V18_H9Q3MSGLB3_02",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_T1B3_SG1_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "load=sharegpt:low",
+        "shape=T1",
+        "tp=q3moe",
+        "arm=b3",
+        "lead=4.0"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "low",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.SGM.B3",
+    "cell": "L70.SGM.B3",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3720,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.SGM.B3",
+    "rows": [
+      [
+        "V18_H9L70SGMB3_02",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_T1B3_SG2_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "load=sharegpt:medium",
+        "shape=T1",
+        "tp=l70b",
+        "arm=b3",
+        "lead=2.3"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "medium",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "L70.SGL.M",
+    "cell": "L70.SGL.M",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3360,
+    "eligible": [
+      "R"
+    ],
+    "group": "L70.SGL.M",
+    "rows": [
+      [
+        "V18_H9L70SGLM_02",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_T1_SG1_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "load=sharegpt:low",
+        "shape=T1",
+        "tp=l70b"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "low",
+    "capacity_reference_build": "v18e",
+    "hold": 9
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGL.M",
+    "cell": "Q3M.SGL.M",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3480,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGL.M",
+    "rows": [
+      [
+        "V18_H9Q3MSGLM_02",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_T1_SG1_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "load=sharegpt:low",
+        "shape=T1",
+        "tp=q3moe",
+        "stop_policy=harness/data/E39/h9/stop_policies_h9stop/Q3M.SGL.M.json"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill_h9stop.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "low",
+    "capacity_reference_build": "v18e",
+    "hold": 9,
+    "stop_driver": "v18_e5d2_draw_h9stop.sh",
+    "stop_policy": "harness/data/E39/h9/stop_policies_h9stop/Q3M.SGL.M.json",
+    "launcher_sha256": "5a5e134f606ee10cf5ed6ffd4f2486eb2b8a7ca691a1d574a909b82de89f83c6",
+    "stop_protocol": {
+      "schema": "e39.h9.calibrated_stop.v1",
+      "driver_sha256": "ca534762313a1f6b0481c67783ba144929f8a4041d2cda63d019737423b5c8e5",
+      "controller_sha256": "e96e99d7c206af41da63646bf9d98148e146fe528769190494eea64049683d00",
+      "requested_lead_s": 0,
+      "received_floor_tokens": 208,
+      "upper_tokens": 760,
+      "rule": "planned estimate or last safe upper boundary",
+      "comparison": "Compare M and B3 only when both use this protocol. Do not pool earlier drivers."
+    }
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q3M.SGL.B3",
+    "cell": "Q3M.SGL.B3",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 3840,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q3M.SGL.B3",
+    "rows": [
+      [
+        "V18_H9Q3MSGLB3_03",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q3MOE_T1B3_SG1_h8r4.json",
+        "1",
+        "off",
+        "build=v19d2b",
+        "load=sharegpt:low",
+        "shape=T1",
+        "tp=q3moe",
+        "arm=b3",
+        "stop_policy=harness/data/E39/h9/stop_policies_h9stop/Q3M.SGL.B3.json"
+      ]
+    ],
+    "model": "q3moe",
+    "build": "v19d2b",
+    "launcher": "launch_h8_e5d2_kill_h9stop.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d2b",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": "low",
+    "capacity_reference_build": "v18e",
+    "hold": 9,
+    "stop_driver": "v18_e5d2_draw_h9stop.sh",
+    "stop_policy": "harness/data/E39/h9/stop_policies_h9stop/Q3M.SGL.B3.json",
+    "launcher_sha256": "5a5e134f606ee10cf5ed6ffd4f2486eb2b8a7ca691a1d574a909b82de89f83c6",
+    "stop_protocol": {
+      "schema": "e39.h9.calibrated_stop.v1",
+      "driver_sha256": "ca534762313a1f6b0481c67783ba144929f8a4041d2cda63d019737423b5c8e5",
+      "controller_sha256": "e96e99d7c206af41da63646bf9d98148e146fe528769190494eea64049683d00",
+      "requested_lead_s": 0,
+      "received_floor_tokens": 208,
+      "upper_tokens": 760,
+      "rule": "planned estimate or last safe upper boundary",
+      "comparison": "Compare M and B3 only when both use this protocol. Do not pool earlier drivers."
+    }
+  },
+  {
+    "plan_lane": "R",
+    "plan_entry": "GR.S256.M.D3H9",
+    "cell": "GR.S256.M.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 5100,
+    "eligible": [
+      "R"
+    ],
+    "group": "GR.S256.M.D3H9",
+    "rows": [
+      [
+        "V18_H11GRS256MD3_01",
+        "R",
+        "harness/data/E39/h8/plans/DTP_L70B_C128_h9_context.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "shape=C128",
+        "tp=l70b",
+        "lead=2",
+        "gr=S256"
+      ]
+    ],
+    "model": "l70b",
+    "build": "v19d3",
+    "launcher": "launch_h11_gr_mv_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9,
+    "launcher_sha256": "f661f807df02116618d52d93c0d4ae18fc6be6696bd0a65d80dfabe7d494ac3a",
+    "source_cell": "L70.C128.M.D3H9",
+    "source_row": [
+      "V18_H9L70C128MD3_01",
+      "R",
+      "harness/data/E39/h8/plans/DTP_L70B_C128_h9_context.json",
+      "1",
+      "off",
+      "build=v19d3",
+      "shape=C128",
+      "tp=l70b",
+      "lead=2"
+    ]
+  },
+  {
+    "plan_lane": "Q",
+    "plan_entry": "Q235.C256.M.D3H9",
+    "cell": "Q235.C256.M.D3H9",
+    "seed": 1,
+    "pass": 1,
+    "kind": "draw",
+    "nodes": "both",
+    "active_role": "active",
+    "expected_s": 7200,
+    "eligible": [
+      "Q"
+    ],
+    "group": "Q235.C256.M.D3H9",
+    "rows": [
+      [
+        "V18_H11Q235C256MD3_01",
+        "Q",
+        "harness/data/E39/h8/plans/DTP_Q235_C256_h9_context.json",
+        "1",
+        "off",
+        "build=v19d3",
+        "shape=C256",
+        "tp=q235",
+        "lead=2"
+      ]
+    ],
+    "model": "q235",
+    "build": "v19d3",
+    "launcher": "launch_h9_d3_kill.sh",
+    "evidence_class": "DEV",
+    "runtime_build": "v19d3",
+    "draws_per_cell": 1,
+    "ruling": "a registered cell of the paper's runs",
+    "rate_level": null,
+    "capacity_reference_build": null,
+    "hold": 9,
+    "launcher_sha256": "e51c8d70206bc201f9921dfa61accfc6a4f285830eb63bf2344453043cda445c",
+    "source_cell": "Q3M.C128.M.D3H9",
+    "source_row": [
+      "V18_H9Q3MC128MD3_01",
+      "Q",
+      "harness/data/E39/h8/plans/DTP_Q3MOE_C128_h9_context.json",
+      "1",
+      "off",
+      "build=v19d3",
+      "shape=C128",
+      "tp=q3moe",
+      "lead=2"
+    ]
+  }
+]

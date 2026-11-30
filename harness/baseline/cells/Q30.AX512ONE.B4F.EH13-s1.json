@@ -1,0 +1,51 @@
+{
+  "schema": "e39.b4_cell.v1",
+  "cell": "Q30.AX512ONE.B4F.E",
+  "method": "B4F",
+  "topology": "configs/baseline_qwen30b_512k_b4f_c0.json",
+  "topology_sha256": "@TOPOLOGY_SHA256@",
+  "build": "v18e",
+  "srt": "c1952b23ddf667e0",
+  "launch_env": {
+    "PYTHONPATH": "@MENDSET_BUILDS@/v18e/python:@MENDSET_ROOT@/harness/baseline/tier",
+    "NCCL_DEBUG": "INFO"
+  },
+  "seed": 3366532,
+  "traffic_seed": 1,
+  "slot": 1,
+  "stop_rank": 2,
+  "at_token": 183,
+  "max_new": 36864,
+  "headroom": 256,
+  "prompt_repeat": 0,
+  "workload": "agentx",
+  "duration_s": 1440,
+  "warmup_s": 300,
+  "ranks": [
+    0
+  ],
+  "stop_window": {
+    "profile": "Q3M.long",
+    "peak_decode_tok_s": 190.99708561575903,
+    "source": "record draw draw_V18_H8Q3MC128B4_01 streams.json",
+    "source_sha256": "55acae26b27c9cfd913cd58b45e1c19ed183553495cee74be227ca133de0e1d2",
+    "decode_tok_s": 240,
+    "selection_s": 1.5,
+    "minimum_max_new": 6063
+  },
+  "timeout_s": 1800,
+  "point": "AX",
+  "agentx_client": "harness/lib/h11_longload.py",
+  "load": "ax11:1",
+  "subset": "harness/data/E39/h12/loads/ax_q30_512k.json",
+  "registered": "harness/data/E39/h12/loads/REGISTERED.sha256",
+  "agentx_client_sha256": "@AGENTX_CLIENT_SHA256@",
+  "long_min_tokens": 393216,
+  "reroute": "full",
+  "matched_lane": "Q",
+  "b4f": {
+    "provider": "e39tier",
+    "needed_bytes": 43774776192,
+    "needed_rule": "426368 tokens in flight at the stop on the stopped instance x 102669 B per token (all four TP ranks) = 43774776192 B (stop_tokens.json Q30.AX.512K.ONE)"
+  }
+}

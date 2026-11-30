@@ -1,0 +1,12 @@
+build	srt_hash	srt_hash_of_the_paper_runs	role
+flash-mendset	29f430b113d3d753	16b7d22faddb926e	V4 Flash Mendset, failure while decoding
+flash-mendset-prefill	84603d4b887430e0	d27235a196559f26	V4 Flash Mendset, failure during prefill
+flash-mendset-keepprefix	70a581ce4a5b09fa	49bde93062ca54c5	V4 Flash Mendset, keep prefix cache
+flash-mendset-survivorkeep	2d22063c9634f9a2	0443678d1cff7789	V4 Flash Mendset, keep partly prefilled requests
+flash-baselines	5586fa8b5883914c	24e827689fd775b4	V4 Flash baselines
+dense-mendset	5bf7bbd0ecd80caa	5c83c00540f8ea22	Qwen3-30B Mendset
+dense-mendset-keepprefix	02959e8358d78309	cec8ab4126209d5f	Qwen3-30B Mendset, keep prefix cache
+dense-baselines-tier	ce67182822e01e9d	c1952b23ddf667e0	Qwen3-30B baselines with a KV tier (host memory, file)
+dense-baselines	e609779233bd3ce3	c253136e60fe8115	Qwen3-30B baselines without a tier (recompute, reboot)
+gptoss-mendset	55a68aad33a9ed9c	be29c67c7a3bbec1	gpt-oss-120b Mendset
+gptoss-mendset-poolcheck	a0d8f270d02b3711	c9fe628bd5a6bd38	gpt-oss-120b Mendset with the KV pool check

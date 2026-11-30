@@ -1,0 +1,16 @@
+{
+ "Q30.AX.1M.ONE.IDLE14": {
+  "band": "1M",
+  "basis": "Q30.AX.1M.ONE.IDLE14: the idle stop of Q30.AX.1M.ONE re-sized. Floor 640.0 s after the background start (max of prefill 265.3 s + 1.25 x copy bound 256.0 s = 585.3 s, and 640 s), anchor start 300 s (warmup), fastest measured idle decode 197.41 tok/s (V18_H13Q30AX1MONEMCD13C_03 stream 0, 1.90 s with no session in flight, tokens 1 to 377) = token 67120, max_new 70656 (window limit 67280 at decode ceiling 240), subset and sessions per rank of Q30.AX.1M.ONE. At the slowest busy rate measured (79.55 tok/s) the stop lands 1143.7 s after the background start. Source row: Q30.AX.1M.ONE: tier 83.5 GB (825600 tokens written by the stopped instance x 101158 B per token, V18_H12Q30S1MB4KLATEEH12_01), copy bound 256.0 s (V18_H12Q30S1MB4KLATEEH12_01 copied 983040 tokens within 304.9 s of decode to its stop (every token restored)), stop 349.4 s after the anchor start (long prefill 265.3 s at 3112 tok/s + 1.5 x bound - warmup 300 s) at 83.79 tok/s (V18_H12Q30S1MB4KLATEEH12_01 stopped anchor) = token 29275, window limit 41680 (max_new 45056, headroom 256, decode ceiling 240), fits True",
+  "dataset": "agentx",
+  "level": "ONE",
+  "max_new": 70656,
+  "model": "Q30",
+  "prompt_tokens": "786432..958169 (used 786944..825600)",
+  "sessions_per_rank": "1",
+  "source_case": "Q30.AX.1M.ONE",
+  "stop_rank": 2,
+  "stop_token": 67120,
+  "subset": "harness/data/E39/h12/loads/ax_q30_1m.json"
+ }
+}

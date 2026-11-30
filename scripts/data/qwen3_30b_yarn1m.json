@@ -1,0 +1,5 @@
+{"_skip": ["config_1m.json"],
+ "_expect": {"config.json": {"max_position_embeddings": 262144, "rope_scaling": null}},
+ "config.json": {"max_position_embeddings": 1048576,
+                 "rope_scaling": {"rope_type": "yarn", "factor": 4.0, "original_max_position_embeddings": 262144,
+                                  "rope_theta": 10000000}}}

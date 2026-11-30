@@ -1,0 +1,46 @@
+{
+ "case": "CORE0_K32",
+ "case_index": 33,
+ "control": "none",
+ "flags": "admit",
+ "params_sha256": "5df1ecd062e8f3f33ac0a60bcb5464e6060ee386bfb4c8f5b75484edf84b65b3",
+ "ranks": [
+  1,
+  2,
+  3
+ ],
+ "schema": "e39.random_stop_plan.v2",
+ "seed": "3366532",
+ "slots": [
+  {
+   "rank": 1,
+   "slot": 1,
+   "stop_token": 660
+  },
+  {
+   "rank": 2,
+   "slot": 2,
+   "stop_token": 579
+  },
+  {
+   "rank": 3,
+   "slot": 3,
+   "stop_token": 384
+  },
+  {
+   "rank": 1,
+   "slot": 4,
+   "stop_token": 482
+  },
+  {
+   "rank": 2,
+   "slot": 5,
+   "stop_token": 528
+  }
+ ],
+ "stop_tokens": [
+  200,
+  700
+ ],
+ "tp": 4
+}

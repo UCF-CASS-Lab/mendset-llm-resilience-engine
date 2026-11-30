@@ -1,0 +1,14 @@
+# Exact versions that rebuild the paper figures byte for byte (Python 3.11).
+# Install: python3.11 -m venv .venv-fig && .venv-fig/bin/pip install -r env/requirements-figures.txt
+matplotlib==3.10.8
+pymupdf==1.27.2.3
+numpy==2.4.4
+pillow==12.2.0
+fonttools==4.63.0
+contourpy==1.3.3
+cycler==0.12.1
+kiwisolver==1.5.0
+packaging==26.2
+pyparsing==3.3.2
+python-dateutil==2.9.0.post0
+six==1.17.0

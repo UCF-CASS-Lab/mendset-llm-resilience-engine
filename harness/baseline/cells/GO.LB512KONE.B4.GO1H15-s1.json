@@ -1,0 +1,48 @@
+{
+  "schema": "e39.b4_cell.v1",
+  "cell": "GO.LB512KONE.B4.GO1",
+  "method": "B4",
+  "topology": "configs/baseline_gptoss_b4_c0.json",
+  "topology_sha256": "@TOPOLOGY_SHA256@",
+  "build": "v19d8cgo1",
+  "srt": "be29c67c7a3bbec1",
+  "launch_env": {
+    "PYTHONPATH": "@MENDSET_BUILDS@/v19d8cgo1/python",
+    "NCCL_DEBUG": "INFO"
+  },
+  "seed": 3366532,
+  "traffic_seed": 1,
+  "slot": 1,
+  "stop_rank": 2,
+  "at_token": 1024,
+  "max_new": 2048,
+  "headroom": 256,
+  "prompt_repeat": 0,
+  "workload": "agentx",
+  "duration_s": 1800,
+  "warmup_s": 300,
+  "ranks": [
+    0
+  ],
+  "stop_window": {
+    "profile": "GO.long",
+    "decode_tok_s": 50,
+    "selection_s": 1.5,
+    "source": "record draw arm bringup.json",
+    "source_sha256": "a4c3ba271e4148bdcd285e8483badbc7edb00f7257edefeb12205af6b185053a",
+    "basis": "the anchor decodes in one batch with the background turn of at least 801053 prompt tokens (the subset min input): the step is at least the 1M step 0.106924 s scaled linearly to 801053 tokens = 0.0824 s, so the anchor rate is at most 12.1 tok/s, registered at 2 x that, 25 tok/s (b4_ready.window: max_new 2048 >= K 1024 + headroom 256 + 288 reserve + 38 selection)",
+    "basis_go512k15": "the 1M rule of the b4rb cells on the 512K subset: the anchor decodes in one batch with a background turn of at least 394304 prompt tokens (the smallest turn input of both 512K subsets), so the step is at least the 1M step 0.106924 s scaled linearly to 394304 tokens = 0.0405 s, the anchor rate at most 24.7 tok/s, registered at 2 x that, 50 tok/s (b4_ready.window: max_new 2048 >= K 1024 + headroom 256 + 575 reserve + 75 selection = 1930)"
+  },
+  "timeout_s": 3553,
+  "agentx_client": "harness/lib/h11_longload.py",
+  "agentx_client_sha256": "@AGENTX_CLIENT_SHA256@",
+  "load": "lb11:1",
+  "point": "LB",
+  "subset": "harness/data/E39/h15/loads/lb_goss_512k_r1.json",
+  "registered": "harness/data/E39/h15/loads/REGISTERED_goss512k_r1.sha256",
+  "long_min_tokens": 393216,
+  "expected_s": 7029,
+  "expected_s_arithmetic": "expected_s 7029 = 3 x 2343 s, the measured wall of the 1M row GO.LB1MONE.B4.GO1H15-s1-r2.q of this hold (first to last line of its queue log, walls.log).",
+  "matched_lane": "G",
+  "reroute": "full"
+}

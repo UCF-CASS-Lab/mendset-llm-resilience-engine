@@ -1,0 +1,28 @@
+{
+ "schema": "e39.h13.nfspare.v1",
+ "case": "GO.AX.1M.ONE",
+ "cell": "GO.AX1MONE.NFM.G1H15",
+ "arm": "M",
+ "lane": "G",
+ "role": "active",
+ "build": "v19d8cgo1",
+ "config": "configs/h15_goss_tp4_armed_graphs_recover_v19d8cgo1_dram_prot_1node.json",
+ "config_sha256": "e2505afa116b50710c36a75dd76a768cfcf0b4b9ed715ce9f99e3f146d7f648e",
+ "subset": "harness/data/E39/h15/loads/ax_goss_1m_r1.json",
+ "registered": "harness/data/E39/h15/loads/REGISTERED_goss_r1.sha256",
+ "sessions_per_rank": 1,
+ "slot": 1,
+ "level": "low",
+ "ranks": 4,
+ "warm_s": 600,
+ "arrivals_s": 600,
+ "extra_env": [
+  "GHOSTSERVE_DSV4_PARITY_LOG_MB=20480",
+  "GHOSTSERVE_LOAD_BARRIER_TIMEOUT_S=900"
+ ],
+ "expected_s": 6792,
+ "pair_with": "GO.AX1MONE.NFC0.G1H15",
+ "srt": "be29c67c7a3bbec1",
+ "draw_id": "V18_H15GOAX1MONENFMGO1_01",
+ "record_config_sha256": "5bddd4067330bb87ef18756f46041fb1a8a20272ddc32b72935eb5f2e8d3555c"
+}

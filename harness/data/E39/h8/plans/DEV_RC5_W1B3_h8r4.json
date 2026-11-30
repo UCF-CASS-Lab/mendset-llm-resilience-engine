@@ -1,0 +1,46 @@
+{
+ "case": "DEV_RC5_W1B3",
+ "case_index": 3,
+ "control": "none",
+ "flags": "admit",
+ "params_sha256": "28e392b1574c47fcfef696c14425483748c12690d3987febe335ebaf90ec1f1c",
+ "ranks": [
+  1,
+  2,
+  3
+ ],
+ "schema": "e39.random_stop_plan.v2",
+ "seed": "3366532",
+ "slots": [
+  {
+   "rank": 1,
+   "slot": 1,
+   "stop_token": 575
+  },
+  {
+   "rank": 2,
+   "slot": 2,
+   "stop_token": 685
+  },
+  {
+   "rank": 3,
+   "slot": 3,
+   "stop_token": 368
+  },
+  {
+   "rank": 1,
+   "slot": 4,
+   "stop_token": 355
+  },
+  {
+   "rank": 2,
+   "slot": 5,
+   "stop_token": 509
+  }
+ ],
+ "stop_tokens": [
+  200,
+  700
+ ],
+ "tp": 4
+}

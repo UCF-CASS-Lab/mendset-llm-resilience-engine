@@ -1,0 +1,46 @@
+{
+ "case": "DTP_L70B_T1",
+ "case_index": 13,
+ "control": "none",
+ "flags": "off",
+ "params_sha256": "bc83156dd5c46338c59e7e8984293c493dbee5a8ed501a16a2caa8d251822d51",
+ "ranks": [
+  1,
+  2,
+  3
+ ],
+ "schema": "e39.random_stop_plan.v2",
+ "seed": "3366532",
+ "slots": [
+  {
+   "rank": 2,
+   "slot": 1,
+   "stop_token": 420
+  },
+  {
+   "rank": 3,
+   "slot": 2,
+   "stop_token": 419
+  },
+  {
+   "rank": 1,
+   "slot": 3,
+   "stop_token": 290
+  },
+  {
+   "rank": 2,
+   "slot": 4,
+   "stop_token": 611
+  },
+  {
+   "rank": 3,
+   "slot": 5,
+   "stop_token": 526
+  }
+ ],
+ "stop_tokens": [
+  200,
+  700
+ ],
+ "tp": 4
+}

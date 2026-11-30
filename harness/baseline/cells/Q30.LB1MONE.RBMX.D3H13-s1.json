@@ -1,0 +1,61 @@
+{
+  "schema": "e39.b4mx_cell.v1",
+  "cell": "Q30.LB1MONE.RBMX.D3",
+  "method": "RS",
+  "topology": "configs/baseline_qwen30b_b4_c0.json",
+  "topology_sha256": "@TOPOLOGY_SHA256@",
+  "build": "v19d3",
+  "srt": "c253136e60fe8115",
+  "launch_env": {
+    "PYTHONPATH": "@MENDSET_BUILDS@/v19d3/python",
+    "NCCL_DEBUG": "INFO"
+  },
+  "seed": 3366532,
+  "traffic_seed": 1,
+  "slot": 1,
+  "stop_rank": 2,
+  "at_token": 64,
+  "max_new": 45056,
+  "headroom": 256,
+  "prompt_repeat": 0,
+  "workload": "agentx",
+  "duration_s": 1440,
+  "warmup_s": 300,
+  "ranks": [
+    0
+  ],
+  "stop_window": {
+    "profile": "Q3M.long",
+    "peak_decode_tok_s": 190.99708561575903,
+    "source": "record draw draw_V18_H8Q3MC128B4_01 streams.json",
+    "source_sha256": "55acae26b27c9cfd913cd58b45e1c19ed183553495cee74be227ca133de0e1d2",
+    "decode_tok_s": 240,
+    "selection_s": 1.5,
+    "minimum_max_new": 6063
+  },
+  "rs": {
+    "cache_root": "@HF_HUB_CACHE@",
+    "weight_dir": "@MENDSET_MODELS@/Qwen3-30B-A3B-Instruct-2507-yarn1m",
+    "warm_timeout_s": 600,
+    "ready_timeout_s": 2040,
+    "restart": "same_node",
+    "reboot_wait_s": 60
+  },
+  "timeout_s": 1800,
+  "agentx_client": "harness/lib/h11_longload.py",
+  "load": "lb11:1",
+  "point": "LB",
+  "subset": "harness/data/E39/h12/loads/lb_q30_1m.json",
+  "registered": "harness/data/E39/h12/loads/REGISTERED.sha256",
+  "agentx_client_sha256": "@AGENTX_CLIENT_SHA256@",
+  "long_min_tokens": 786432,
+  "mixed": {
+    "schema": "e39.b4mx.mixed.v1",
+    "selector": "mixed:401408",
+    "committed_tokens": 401408,
+    "fraction_max": 0.8,
+    "prefill_tok_s": 3726.543,
+    "prefill_source": "record draw_V18_H13Q30LB1MONERBD3H13_01/streams.json stream 0: 806483 prompt tokens, A send to first token 216.416 s, no anchor in flight",
+    "traffic_after_s": 20
+  }
+}

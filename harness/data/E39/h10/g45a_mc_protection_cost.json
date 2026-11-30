@@ -1,0 +1,10 @@
+{
+  "schema": "e39.g45a.protection_cost.v1",
+  "model_key": "g45a",
+  "build": "v19d8c",
+  "srt": "6882a1b7cf59d2d0",
+  "measured": false,
+  "runtime_pending": false,
+  "reason": "Measure the final protected pool and host-store footprint before clearing this prerequisite",
+  "capacity_pending": true
+}
